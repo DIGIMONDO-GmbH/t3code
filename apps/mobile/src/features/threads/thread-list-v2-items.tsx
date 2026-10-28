@@ -1429,6 +1429,8 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
     thread.branch,
     titleMenuItems,
   ]);
+  // A step is part of its run: no archive, delete, settle or auto-settle of its own.
+  const nestedMenuActions = titleMenuItems;
   const handleMenuAction = useCallback(
     ({ nativeEvent }: { readonly nativeEvent: { readonly event: string } }) => {
       if (nativeEvent.event === "new-thread-on-branch") onNewThreadOnBranch(thread);
@@ -1596,11 +1598,12 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
   );
   const canSwipe =
     canOperateThread || (triageOnly && TRIAGE_MENU_ACTION_IDS.has(swipeActions.primary));
-  const swipeAccessibilityHint = !canSwipe
-    ? gt`Opens the thread`
-    : secondaryAction === null
-      ? primaryAction.swipeHint
-      : primaryAction.swipeSnoozeHint;
+  const swipeAccessibilityHint =
+    !canSwipe || nested
+      ? gt`Opens the thread`
+      : secondaryAction === null
+        ? primaryAction.swipeHint
+        : primaryAction.swipeSnoozeHint;
 
   const rowItemContent: ThreadRowItemContent = {
     environmentId: thread.environmentId,
@@ -1893,6 +1896,33 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
 
   if (!canSwipe)
     return <View style={rowAppearance.swipeContainerStyle}>{rowContent(() => {})}</View>;
+
+  // Steps never swipe to a destructive action; the row only opens the step.
+  if (nested)
+    return (
+      <View style={rowAppearance.swipeContainerStyle}>
+        <Menu
+          actions={[
+            ...(thread.branch
+              ? [
+                  {
+                    id: "new-thread-on-branch",
+                    title: getThreadListV2NewBranchMenuTitle(thread.branch),
+                    image: "square.and.pencil",
+                  },
+                ]
+              : []),
+            { id: "copy-thread", title: "Copy thread", image: "text.bubble" },
+            { id: "copy-thread-id", title: "Copy thread ID", image: "doc.on.doc" },
+            ...nestedMenuActions,
+          ]}
+          onPressAction={handleMenuAction}
+          shouldOpenOnLongPress
+        >
+          {rowContent(() => {})}
+        </Menu>
+      </View>
+    );
 
   return (
     <View collapsable={false}>
