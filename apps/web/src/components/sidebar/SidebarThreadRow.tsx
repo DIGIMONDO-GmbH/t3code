@@ -32,7 +32,6 @@ import { toServerClock } from "@t3tools/client-runtime/clock";
 import {
   type PipelineStepStatus,
   mergePipelineParentStatus,
-  nestedPipelineStepLabel,
 } from "@t3tools/client-runtime/state/pipeline-nesting";
 import {
   AuthOrchestrationOperateScope,
@@ -714,6 +713,8 @@ type SidebarThreadRowProps = {
   layout: SidebarRowLayout;
   /** Aggregate of a pipeline parent's steps; replaces a quiet status of the parent's own. */
   stepStatus?: PipelineStepStatus | null | undefined;
+  /** A pipeline step's label under its parent; the thread title when unset. */
+  stepLabel?: string | undefined;
   /** Draws the closing connector on the last step of a pipeline. */
   isLastStep?: boolean | undefined;
   /**
@@ -1367,10 +1368,10 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
       )}
       dir={textDirection(thread.title)}
     >
-      {variant === "step" ? nestedPipelineStepLabel(thread.title) : thread.title}
+      {variant === "step" ? (props.stepLabel ?? thread.title) : thread.title}
       {isRegeneratingTitle ? (
         <ActivityShimmerOverlay className="truncate">
-          {variant === "step" ? nestedPipelineStepLabel(thread.title) : thread.title}
+          {variant === "step" ? (props.stepLabel ?? thread.title) : thread.title}
         </ActivityShimmerOverlay>
       ) : null}
     </span>
