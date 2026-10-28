@@ -5,6 +5,10 @@ import {
   resolveThreadConnectionStatus,
   resolveThreadWorkingStartedAt,
 } from "@t3tools/client-runtime/state/models";
+import {
+  aggregatePipelineStepStatus,
+  type PipelineStepStatus,
+} from "@t3tools/client-runtime/state/pipeline-nesting";
 import { isShownUnderParent, movedThreadCopyKeys } from "@t3tools/client-runtime/state/threads";
 import { backgroundWorkHoldsCompletion } from "@t3tools/shared/orchestrationV2PendingBackgroundWork";
 import { threadPullRequestSearchTerms } from "@t3tools/shared/threadPullRequests";
@@ -1049,6 +1053,13 @@ export function resolveWindowTitleThreadStatus(
     default:
       return null;
   }
+}
+
+/** What a pipeline's parent row shows for its steps; see `mergePipelineParentStatus`. */
+export function resolveSidebarPipelineStepStatus(
+  steps: ReadonlyArray<SidebarThreadStatusInput>,
+): PipelineStepStatus | null {
+  return aggregatePipelineStepStatus(steps.map(resolveSidebarThreadStatus));
 }
 
 /**
