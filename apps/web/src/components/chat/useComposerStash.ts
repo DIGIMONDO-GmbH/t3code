@@ -74,7 +74,12 @@ import {
   useRef,
   useState,
 } from "react";
-import { BackgroundThreadContext, HiddenThreadContext } from "./backgroundThread";
+import {
+  BackgroundThreadContext,
+  EmbeddedChatContext,
+  HiddenThreadContext,
+  isFromEmbeddedChat,
+} from "./backgroundThread";
 import { isInsideRestingComposerControlScope } from "./composerEventScope";
 import { isEditableFocused } from "../../lib/editableFocus";
 import { isSideChatCommandTarget, isSideChatShortcutTarget } from "./useChatShortcuts";
@@ -902,6 +907,7 @@ export function useComposerStash(input: {
   // Capture phase while the composer is mounted, so Mod+S never reaches the browser's save
   // dialog even when a focused widget (the model picker search) stops the key.
   const hiddenThread = use(HiddenThreadContext);
+  const embeddedChat = use(EmbeddedChatContext);
   const readShortcutContext = useStableCallback(() => ({
     terminalOpen: Boolean(
       selectThreadTerminalUiState(
@@ -918,11 +924,17 @@ export function useComposerStash(input: {
       {
         capture: true,
         context: readShortcutContext,
-        // A side chat's composer claims the keys pressed in its pane or its popups; the main one takes the rest.
-        when: (event) => isSideChatShortcutTarget(event.target) === embedded,
+        // A side chat's composer claims the keys pressed in its pane or its popups, the pipeline
+        // coordinator's the keys pressed in it (both are marked embedded); the main one takes the rest.
+        when: (event) => {
+          const inSideChatPane = isSideChatShortcutTarget(event.target);
+          if (embeddedChat) return !inSideChatPane && isFromEmbeddedChat(event);
+          if (embedded) return inSideChatPane;
+          return !inSideChatPane && !isFromEmbeddedChat(event);
+        },
       },
     );
-  }, [embedded, hiddenThread, handleStashShortcut, readShortcutContext]);
+  }, [embedded, hiddenThread, embeddedChat, handleStashShortcut, readShortcutContext]);
 
   return {
     stashQueue,

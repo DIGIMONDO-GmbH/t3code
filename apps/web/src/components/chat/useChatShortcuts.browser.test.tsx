@@ -27,6 +27,11 @@ const shortcutContext = {
   modelPickerOpen: false,
 };
 
+const keybindings = compileResolvedKeybindingsConfig([
+  { key: "ctrl+b", command: "rightPanel.toggle" },
+  { key: "ctrl+.", command: "thread.stop" },
+]);
+
 const focusOnMount = (element: HTMLElement | null) => element?.focus();
 
 const ctrl = (key: string, command: KeybindingCommand, shiftKey = false) => ({
@@ -71,10 +76,13 @@ function Chat(props: {
   scriptKeybindings?: ResolvedKeybindingsConfig;
   scriptsRan?: string[];
   queued?: string[];
+  embeddedChatFocused?: boolean;
+  commandsRun?: string[];
 }) {
   useChatShortcuts({
     enabled: true,
     keybindings: [
+      ...keybindings,
       ctrl("f", "chat.find"),
       ctrl("m", "modelPicker.toggle", true),
       ctrl("x", "thread.stop", true),
@@ -101,13 +109,24 @@ function Chat(props: {
     closeThreadFind: () => void props.findCloses?.push("main"),
     commands: {
       "chat.find": () => void props.finds?.push("main"),
-      "thread.stop": () => void props.stops?.push("main"),
+      "rightPanel.toggle": () => void props.commandsRun?.push("rightPanel.toggle"),
+      "thread.stop": () => {
+        props.stops?.push("main");
+        props.commandsRun?.push("thread.stop");
+      },
       "thread.steerQueuedMessage": () => void props.queued?.push("main steer"),
       "thread.editQueuedMessage": () => void props.queued?.push("main edit"),
     },
     fallback: (command) =>
       props.scriptsRan ? () => void props.scriptsRan?.push(command) : undefined,
   });
+  if (props.embeddedChatFocused) {
+    return (
+      <div data-embedded-chat="true">
+        <div ref={focusOnMount} tabIndex={0} aria-label="Embedded chat" />
+      </div>
+    );
+  }
   return props.launcher ? <Launcher {...props.launcher} /> : null;
 }
 
@@ -666,6 +685,32 @@ it("leaves keys alone while a fallback context menu is open", async () => {
   await screen.rerender(<Chat composerKeys={composerKeys} />);
   await userEvent.keyboard("a");
   expect(composerKeys).toEqual(["a"]);
+});
+
+it("leaves typing and the focused chat's commands to an embedded chat", async () => {
+  const composerKeys: string[] = [];
+  const commandsRun: string[] = [];
+  await using _screen = await render(
+    <Chat composerKeys={composerKeys} commandsRun={commandsRun} embeddedChatFocused />,
+    options,
+  );
+
+  await userEvent.keyboard("a{Control>}.{/Control}");
+
+  expect(composerKeys).toEqual([]);
+  expect(commandsRun).toEqual([]);
+});
+
+it("still runs page commands such as the right panel toggle from an embedded chat", async () => {
+  const commandsRun: string[] = [];
+  await using _screen = await render(
+    <Chat composerKeys={[]} commandsRun={commandsRun} embeddedChatFocused />,
+    options,
+  );
+
+  await userEvent.keyboard("{Control>}b{/Control}");
+
+  expect(commandsRun).toEqual(["rightPanel.toggle"]);
 });
 
 it("leaves project-script shortcuts alone inside a keybinding capture field", async () => {
