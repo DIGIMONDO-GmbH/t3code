@@ -1351,7 +1351,7 @@ export const ThreadListV2Row = memo(function ThreadListV2Row(props: {
               : { id: "pin", title: gt({ context: "verb, thread action" })`Pin`, image: "pin" },
           ]
         : [],
-    [gt, props.pinningSupported, nested, thread.pinnedAt],
+    [gt, pinningSupported, thread.pinnedAt],
   );
   const autoSettleMenuItems = useMemo<MenuAction[]>(
     () =>
