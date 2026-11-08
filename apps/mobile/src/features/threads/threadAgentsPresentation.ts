@@ -24,7 +24,7 @@ import { msg } from "gt-react-native";
 
 import { m, type MessageResolver } from "../../i18n/messages";
 
-export type SubagentRowTone = "working" | "completed" | "failed" | "stopped";
+export type SubagentRowTone = "queued" | "working" | "completed" | "failed" | "stopped";
 
 export function orderAgentsSheetRows<T extends Pick<OrchestrationV2Subagent, "status">>(
   subagents: ReadonlyArray<T>,
@@ -96,6 +96,7 @@ function rowTitle(
 }
 
 function rowTone(status: OrchestrationV2Subagent["status"]): SubagentRowTone {
+  if (status === "pending") return "queued";
   if (isActiveSubagentStatus(status)) return "working";
   if (status === "completed") return "completed";
   if (status === "failed") return "failed";
@@ -108,6 +109,7 @@ function rowStatusLabel(
 ): string {
   switch (status) {
     case "pending":
+      return "Queued";
     case "running":
       return resolve(msg({ context: "agent status" })`Working`);
     case "waiting":
@@ -146,7 +148,7 @@ export function resolveSubagentRowPresentation(
   };
 }
 
-export type WorkflowRailTone = SubagentRowTone | "queued";
+export type WorkflowRailTone = SubagentRowTone;
 
 export interface WorkflowRailItem {
   readonly key: string;

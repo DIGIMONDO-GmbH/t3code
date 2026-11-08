@@ -139,7 +139,7 @@ import {
   ThreadSearchPullRequestNumber,
 } from "../ThreadStatusIndicators";
 import { pickSnoozePreset, resolveSnoozePresets, type SnoozePreset } from "../Sidebar.snooze";
-import { useThreadShell, useThreadWaitingForHostAdmission } from "../../state/entities";
+import { useThreadShell } from "../../state/entities";
 import { ProjectFavicon, type ProjectFaviconProject } from "../ProjectFavicon";
 import { ThreadSearchMatchExcerpt } from "../ThreadSearchMatch";
 import { makeWorkspaceFileDropHandlers } from "../chat/workspaceFileDrop";
@@ -1158,12 +1158,8 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
 
   const isUnread =
     props.suppressUnseenDone !== true && hasUnseenCompletion({ ...thread, lastVisitedAt });
-  const waitingForHostAdmission = useThreadWaitingForHostAdmission(threadRef);
   const status = mergePipelineParentStatus(
-    resolveSidebarRowStatus(
-      { ...thread, lastVisitedAt, waitingForHostAdmission },
-      props.possiblyStuck === true,
-    ),
+    resolveSidebarRowStatus({ ...thread, lastVisitedAt }, props.possiblyStuck === true),
     props.stepStatus ?? null,
   );
   // A run's attention badge opens the step that needs the user, or the parent when it has no thread yet.
