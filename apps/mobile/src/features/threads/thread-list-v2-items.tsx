@@ -1155,30 +1155,6 @@ const ThreadListV2ThreadRow = memo(function ThreadListV2ThreadRow(props: {
   const timeLabel = pendingSync ? gt`Waiting to sync` : props.timeLabel;
   const { snoozeWakeLabelText } = props;
   const hostPressure = useThreadHostPressureNote(thread.environmentId, thread.id);
-  const baseAccessibilityLabel = threadListV2RowAccessibilityLabel(
-    {
-      title: thread.title,
-      variant,
-      woke: showsWoke,
-      // Working and waiting rows show only an icon and a duration, so name them for speech.
-      statusLabel:
-        statusLabel &&
-        (statusLabel.label ??
-          (status === "waiting"
-            ? gt({ context: "thread status" })`Waiting`
-            : gt({ context: "thread status" })`Working`)),
-      timeLabel,
-      snoozeWakeLabel: snoozedRow && !pendingSync ? snoozeWakeLabelText : undefined,
-      providerNameLabel,
-      hasQueuedMessages: props.hasQueuedMessages === true,
-      regeneratingTitle: isRegeneratingTitle,
-    },
-    m,
-  );
-  const rowAccessibilityLabel =
-    hostPressure === null
-      ? baseAccessibilityLabel
-      : `${baseAccessibilityLabel}, ${hostPressure.title}`;
 
   const visitThread = useAtomCommand(threadEnvironment.visit, { reportFailure: false });
   const markThreadUnread = useAtomCommand(threadEnvironment.markUnread, { reportFailure: false });
@@ -1245,20 +1221,38 @@ const ThreadListV2ThreadRow = memo(function ThreadListV2ThreadRow(props: {
     ],
   );
   const rowAccessibilityLabel = [
-    earlierAttemptLabel === null
-      ? thread.title
-      : `${earlierAttemptLabel}, attempt ${props.earlierAttempt}`,
-    providerNameLabel || null,
+    threadListV2RowAccessibilityLabel(
+      {
+        title:
+          earlierAttemptLabel === null
+            ? thread.title
+            : `${earlierAttemptLabel}, attempt ${props.earlierAttempt}`,
+        variant,
+        woke: showsWoke,
+        // Working and waiting rows show only an icon and a duration, so name them for speech.
+        statusLabel:
+          statusLabel &&
+          (statusLabel.label ??
+            (status === "waiting"
+              ? gt({ context: "thread status" })`Waiting`
+              : gt({ context: "thread status" })`Working`)),
+        timeLabel,
+        snoozeWakeLabel: snoozedRow && !pendingSync ? snoozeWakeLabelText : undefined,
+        providerNameLabel,
+        hasQueuedMessages: props.hasQueuedMessages === true,
+        regeneratingTitle: isRegeneratingTitle,
+      },
+      m,
+    ),
     attentionBadge
       ? props.attentionLabel === undefined
         ? "needs your attention"
         : attentionBadgeLabel
       : null,
-    props.hasQueuedMessages ? "messages queued to send" : null,
-    isRegeneratingTitle ? "regenerating title" : null,
     pipelineProgress
       ? `${countFinishedPipelineSegments(pipelineProgress)} of ${pipelineProgress.length} steps done`
       : null,
+    hostPressure === null ? null : hostPressure.title,
   ]
     .filter((part) => part !== null)
     .join(", ");
