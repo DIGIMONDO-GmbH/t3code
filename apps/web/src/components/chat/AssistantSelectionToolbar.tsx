@@ -242,13 +242,13 @@ export function AssistantSelectionToolbar({
           type="button"
           size="xs"
           variant="glass"
-          aria-label="Send selection as feedback to the pipeline"
+          aria-label={gt("Send selection as feedback to the pipeline")}
           onPointerDown={(event) => event.preventDefault()}
           onClick={sendFeedback}
           onKeyDown={handleKeyDown}
         >
           <MessageSquareIcon aria-hidden="true" className="size-3.5" />
-          Send feedback
+          {gt("Send feedback")}
         </Button>
       ) : null}
     </div>,
