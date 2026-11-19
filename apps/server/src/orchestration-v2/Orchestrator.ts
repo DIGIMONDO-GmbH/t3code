@@ -1322,7 +1322,13 @@ function queuedRunCancellationEvents(
       ...(run.rootNodeId === null ? {} : { nodeId: run.rootNodeId }),
       providerInstanceId: run.providerInstanceId,
       occurredAt: now,
-      payload: { ...run, status: "cancelled", queuePosition: null, completedAt: now },
+      payload: {
+        ...run,
+        admissionWait: undefined,
+        status: "cancelled",
+        queuePosition: null,
+        completedAt: now,
+      },
     },
   ];
   if (attempt !== undefined && rootNode !== undefined) {
@@ -18384,6 +18390,9 @@ const makeOrchestrator = Effect.fn("orchestrationV2.Orchestrator.layer")(functio
         Effect.logWarning("Failed to inspect unread steers during recovery", { cause }),
       ),
     );
+    // A run left waiting by the previous process gets no run event. Pumping before recovery
+    // finishes would start it into a reconcile that cancels unstarted runs.
+    if (hostAdmission._tag === "Some") yield* hostAdmission.value.requestPump;
   });
 
   const delegatedTaskResultPending = Effect.fn("Orchestrator.delegatedTaskResultPending")(
