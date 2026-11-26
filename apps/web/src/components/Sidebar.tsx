@@ -3895,10 +3895,10 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                         scopeThreadRef(thread.environmentId, thread.id),
                       );
                       const isCard =
-                          section === "active" ||
-                          section === "pinned" ||
-                          section === "working" ||
-                          section === "stuck";
+                        section === "active" ||
+                        section === "pinned" ||
+                        section === "working" ||
+                        section === "stuck";
                       const rowVariant = folderRow
                         ? folderRowsMultiline
                           ? "folder-multiline"
@@ -3986,26 +3986,27 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                             onFileDropThreads: handleThreadFileDrop,
                           };
                         };
-                        const steps = pipelineStepsByParentKey.get(threadKey);
-                        const liveRun = livePipelineRunOf(pipelineLiveRuns, thread);
-                        const isPipelineParent =
-                          thread.pipeline != null && thread.pipeline.stepId === null;
-                        const attention = isPipelineParent
-                          ? resolveSidebarPipelineAttention(liveRun, steps ?? EMPTY_THREADS, waitOf)
-                          : undefined;
-                        const attemptInfo = pipelineAttemptsByParentKey.get(threadKey);
-                        const stepRowProps = (step: EnvironmentThreadShell) => {
-                          const stepKey = threadShellKey(step);
-                          const earlier = attemptInfo?.attempts.earlier.find(
-                            (entry) => threadShellKey(entry.thread) === stepKey,
-                          );
-                          return {
-                            ...rowProps(step, true),
-                            stepStatus: attention?.attentionThreads.get(stepKey) ?? null,
-                            suppressUnseenDone: attemptInfo?.attempts.redoKeys.has(stepKey),
-                            earlierAttempt: earlier?.attempt,
-                          };
+                      };
+                      const steps = pipelineStepsByParentKey.get(threadKey);
+                      const liveRun = livePipelineRunOf(pipelineLiveRuns, thread);
+                      const isPipelineParent =
+                        thread.pipeline != null && thread.pipeline.stepId === null;
+                      const attention = isPipelineParent
+                        ? resolveSidebarPipelineAttention(liveRun, steps ?? EMPTY_THREADS, waitOf)
+                        : undefined;
+                      const attemptInfo = pipelineAttemptsByParentKey.get(threadKey);
+                      const stepRowProps = (step: EnvironmentThreadShell) => {
+                        const stepKey = threadShellKey(step);
+                        const earlier = attemptInfo?.attempts.earlier.find(
+                          (entry) => threadShellKey(entry.thread) === stepKey,
+                        );
+                        return {
+                          ...rowProps(step, true),
+                          stepStatus: attention?.attentionThreads.get(stepKey) ?? null,
+                          suppressUnseenDone: attemptInfo?.attempts.redoKeys.has(stepKey),
+                          earlierAttempt: earlier?.attempt,
                         };
+                      };
                       return (
                         <SortableThreadRow
                           key={threadKey}
@@ -4027,36 +4028,36 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                               ? `shelf:${section}`
                               : undefined)
                           }
-                            stepStatus={resolveSidebarPipelineStepStatus(
-                              steps ?? EMPTY_THREADS,
-                              liveRun,
-                              waitOf,
-                            )}
-                            pipelineSteps={shownPipelineStepsByParentKey
-                              .get(threadKey)
-                              ?.map(stepRowProps)}
-                            attentionThreadId={
-                              attention === undefined ? undefined : (attention.target?.id ?? null)
-                            }
-                            attentionLabel={
-                              attention?.target == null
-                                ? undefined
-                                : pipelineStepLabel(pipelineLiveRuns, attention.target)
-                            }
-                            pipelineEarlierCount={attemptInfo?.foldCount}
-                            pipelineEarlierExpanded={attemptInfo?.earlierExpanded}
-                            pipelineEarlierIndex={attemptInfo?.currentShown}
-                            pipelineProgress={
-                              thread.pipeline != null && thread.pipeline.stepId === null
-                                ? resolveSidebarPipelineProgress(
-                                    liveRun,
-                                    steps ?? EMPTY_THREADS,
-                                    waitOf,
-                                  )
-                                : undefined
-                            }
-                            pipelineExpanded={expandedPipelines.has(threadKey)}
-                            onPipelineExpandedChange={setPipelineExpanded}
+                          stepStatus={resolveSidebarPipelineStepStatus(
+                            steps ?? EMPTY_THREADS,
+                            liveRun,
+                            waitOf,
+                          )}
+                          pipelineSteps={shownPipelineStepsByParentKey
+                            .get(threadKey)
+                            ?.map(stepRowProps)}
+                          attentionThreadId={
+                            attention === undefined ? undefined : (attention.target?.id ?? null)
+                          }
+                          attentionLabel={
+                            attention?.target == null
+                              ? undefined
+                              : pipelineStepLabel(pipelineLiveRuns, attention.target)
+                          }
+                          pipelineEarlierCount={attemptInfo?.foldCount}
+                          pipelineEarlierExpanded={attemptInfo?.earlierExpanded}
+                          pipelineEarlierIndex={attemptInfo?.currentShown}
+                          pipelineProgress={
+                            thread.pipeline != null && thread.pipeline.stepId === null
+                              ? resolveSidebarPipelineProgress(
+                                  liveRun,
+                                  steps ?? EMPTY_THREADS,
+                                  waitOf,
+                                )
+                              : undefined
+                          }
+                          pipelineExpanded={expandedPipelines.has(threadKey)}
+                          onPipelineExpandedChange={setPipelineExpanded}
                         />
                       );
                     };
@@ -4192,29 +4193,29 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                             />,
                           );
                           break;
-                          case "stuck-header":
-                            items.push(
-                              <SidebarSectionHeader
-                                key="stuck-shelf-header"
-                                marker="stuck-header"
-                                className={cn(workingThreads.length === 0 && "mt-auto")}
-                                label={gt("Possibly stuck", { $context: "sidebar section" })}
-                                count={stuckThreads.length}
-                                toggle={{
-                                  expanded: stuckShelfExpanded,
-                                  onToggle: toggleStuckShelf,
-                                }}
-                              />,
-                            );
-                            break;
+                        case "stuck-header":
+                          items.push(
+                            <SidebarSectionHeader
+                              key="stuck-shelf-header"
+                              marker="stuck-header"
+                              className={cn(workingThreads.length === 0 && "mt-auto")}
+                              label={gt("Possibly stuck", { $context: "sidebar section" })}
+                              count={stuckThreads.length}
+                              toggle={{
+                                expanded: stuckShelfExpanded,
+                                onToggle: toggleStuckShelf,
+                              }}
+                            />,
+                          );
+                          break;
                         case "snoozed-header":
                           items.push(
                             <SidebarSectionHeader
                               key="snoozed-shelf-header"
                               marker="snoozed-header"
-                                className={cn(
-                                  workingThreads.length + stuckThreads.length === 0 && "mt-auto",
-                                )}
+                              className={cn(
+                                workingThreads.length + stuckThreads.length === 0 && "mt-auto",
+                              )}
                               label={gt({ context: "sidebar section" })`Snoozed`}
                               count={snoozedThreads.length}
                               toggle={{
@@ -4230,10 +4231,10 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                               key="settled-shelf-header"
                               marker="settled-header"
                               className={cn(
-                                  workingThreads.length +
-                                    stuckThreads.length +
-                                    snoozedThreads.length ===
-                                    0 && "mt-auto",
+                                workingThreads.length +
+                                  stuckThreads.length +
+                                  snoozedThreads.length ===
+                                  0 && "mt-auto",
                               )}
                               label={gt({ context: "sidebar section" })`Settled`}
                               count={settledCount}

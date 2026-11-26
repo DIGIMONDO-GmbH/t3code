@@ -155,6 +155,7 @@ import {
   SidebarThreadHostPressureIcon,
   SidebarThreadHostPressureLine,
 } from "./SidebarThreadHostPressure";
+import { PipelineProgressBar } from "../PipelineProgressBar";
 import { MiddleTruncate } from "../ui/middle-truncate";
 import {
   resolveSidebarRowLines,
@@ -1275,30 +1276,28 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
         }
       : runStatus;
   const attentionBadgeButton = (badge: NonNullable<typeof topStatus>, iconClassName: string) => (
-    <Tooltip>
-      <TooltipTrigger
-        render={
-          <button
-            type="button"
-            data-sidebar-action-for={threadKey}
-            aria-label={attentionBadgeLabel}
-            onClick={handleAttentionClick}
-            className={cn(
-              "inline-flex cursor-pointer items-center gap-1 rounded-sm font-medium outline-none hover:underline focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring",
-              badge.className,
-            )}
-          >
-            <TopStatusIcon icon={badge.icon} className={iconClassName} />
-            {badge.label}
-          </button>
-        }
-      />
-      <TooltipPopup side="top">
-        {props.attentionLabel === undefined
+    <SharedTooltipTrigger
+      render={
+        <button
+          type="button"
+          data-sidebar-action-for={threadKey}
+          aria-label={attentionBadgeLabel}
+          onClick={handleAttentionClick}
+          className={cn(
+            "inline-flex cursor-pointer items-center gap-1 rounded-sm font-medium outline-none hover:underline focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring",
+            badge.className,
+          )}
+        >
+          <TopStatusIcon icon={badge.icon} className={iconClassName} />
+          {badge.label}
+        </button>
+      }
+      label={
+        props.attentionLabel === undefined
           ? gt("Open thread")
-          : gt("Open {step}", { step: props.attentionLabel })}
-      </TooltipPopup>
-    </Tooltip>
+          : gt("Open {step}", { step: props.attentionLabel })
+      }
+    />
   );
   const isWokeStatus = topStatus?.icon === "woke";
 
@@ -2105,14 +2104,14 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
               data-sidebar-parent={props.navigationParent}
               aria-label={accessibility.label}
               aria-current={accessibility.current}
-                {...stepGroupProps}
+              {...stepGroupProps}
               data-testid={inFolder ? "sidebar-row-folder" : "sidebar-row-slim"}
               aria-busy={isRegeneratingTitle || undefined}
               className={cn(
                 rowSurfaceClassName,
                 multiline
                   ? "flex flex-col justify-center px-2.5 py-1.5"
-                    : cn("flex items-center gap-2.5 px-2.5", isStep ? "h-8" : "h-9"),
+                  : cn("flex items-center gap-2.5 px-2.5", isStep ? "h-8" : "h-9"),
                 // Lines titles up with the folder name, past its chevron and icon.
                 inFolder && "ps-9",
               )}
@@ -2358,7 +2357,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
             data-sidebar-parent={props.navigationParent}
             aria-label={accessibility.label}
             aria-current={accessibility.current}
-              {...stepGroupProps}
+            {...stepGroupProps}
             data-testid="sidebar-row-card"
             aria-busy={isRegeneratingTitle || undefined}
             className={rowSurfaceClassName}
@@ -2478,11 +2477,11 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
                             aria-label={gt`Settle thread`}
                             onClick={handleSettleClick}
                             onPointerDown={handleActionPointerDown}
-                                className={cn(
-                                  "inline-flex cursor-pointer items-center gap-1 rounded-md bg-transparent px-1.5 text-xs text-muted-foreground hover:text-foreground",
-                                  // The badge sits after Settle, so Settle no longer reaches into the edge.
-                                  !attentionBadge && "-mr-1",
-                                )}
+                            className={cn(
+                              "inline-flex cursor-pointer items-center gap-1 rounded-md bg-transparent px-1.5 text-xs text-muted-foreground hover:text-foreground",
+                              // The badge sits after Settle, so Settle no longer reaches into the edge.
+                              !attentionBadge && "-mr-1",
+                            )}
                           />
                         }
                         label={
@@ -2518,7 +2517,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
             </div>
           )}
           {metaLine}
-            {pipelineProgress("mt-1")}
+          {pipelineProgress("mt-1")}
         </div>
       </ThreadHoverCardTrigger>
       {pipelineStepGroup}
