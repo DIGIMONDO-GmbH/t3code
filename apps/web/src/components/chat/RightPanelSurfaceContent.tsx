@@ -30,6 +30,9 @@ import { PullRequestDetailPanel } from "../pullRequest/PullRequestDetailPanel";
 import { PullRequestDetailGhost } from "../pullRequest/PullRequestGhosts";
 import { PullRequestsUnavailableState } from "../pullRequest/PullRequestsUnavailableState";
 import { ThreadPullRequestsPanel } from "../pullRequest/ThreadPullRequestsPanel";
+import type { ChatFileAttachment } from "../../types";
+import type { ExpandedImagePreview } from "./ExpandedImagePreview";
+import { PipelineRunPanel } from "./PipelineRunView";
 
 const PreviewPanel = lazy(() =>
   import("../preview/PreviewPanel").then((module) => ({ default: module.PreviewPanel })),
@@ -58,6 +61,12 @@ interface RightPanelPullRequestProps {
   readonly linkedPullRequest: ThreadLinkedPullRequest | null;
   readonly branchPullRequest: ThreadLinkedPullRequest | null | undefined;
   readonly onBack: (() => void) | undefined;
+}
+
+interface RightPanelPipelineRunProps {
+  readonly cwd: string | undefined;
+  readonly onImageExpand: (preview: ExpandedImagePreview) => void;
+  readonly onFileOpen: (attachment: ChatFileAttachment) => void;
 }
 
 interface RightPanelFileProps {
@@ -92,6 +101,7 @@ export function RightPanelSurfaceContent(props: {
   readonly pullRequest: RightPanelPullRequestProps;
   readonly issuesSupported: boolean;
   readonly files: RightPanelFileProps;
+  readonly pipelineRun: RightPanelPipelineRunProps;
   readonly sideChatParentPanel: SideChatParentPanel;
 }) {
   const { surface, threadRef, visible, onCloseSurface } = props;
@@ -268,6 +278,8 @@ export function RightPanelSurfaceContent(props: {
           />
         </Suspense>
       );
+    case "pipeline-run":
+      return <PipelineRunPanel threadRef={threadRef} {...props.pipelineRun} />;
     case "device":
       return (
         <Suspense fallback={null}>

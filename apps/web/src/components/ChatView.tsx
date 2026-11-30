@@ -3787,6 +3787,11 @@ export default function ChatView(props: ChatViewProps) {
         onOpenFile: openFileSurfaceStable,
         onPendingChange: handleFilePendingChangeStable,
       }}
+      pipelineRun={{
+        cwd: gitCwd ?? undefined,
+        onImageExpand: onExpandTimelineImageStable,
+        onFileOpen: openFileAttachmentStable,
+      }}
     />
   ) : null;
   const panelToggleControlProps = {
@@ -3963,13 +3968,14 @@ export default function ChatView(props: ChatViewProps) {
               className="relative flex min-h-0 flex-1 flex-col bg-background"
             >
               <WorkspaceMutationIdContext value={workspaceMutationId}>
-                {isPipelineParent && !embedded && threadPipeline !== null ? (
+                {isPipelineParent &&
+                !embedded &&
+                threadPipeline !== null &&
+                activeThreadRef !== null ? (
                   <PipelineRunView
                     environmentId={activeThread.environmentId}
+                    threadRef={activeThreadRef}
                     runId={threadPipeline.runId}
-                    cwd={gitCwd ?? undefined}
-                    onImageExpand={onExpandTimelineImageStable}
-                    onFileOpen={openFileAttachmentStable}
                   />
                 ) : null}
                 {
