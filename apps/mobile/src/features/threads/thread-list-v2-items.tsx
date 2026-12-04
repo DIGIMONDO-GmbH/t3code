@@ -177,7 +177,7 @@ const STATUS_LABEL_BY_STATUS: Partial<Record<ThreadListV2Status, StatusLabel>> =
     iconTintClassName: "accent-foreground-muted",
   },
   stuck: {
-    label: msg("Possibly stuck", { $context: "thread status" }),
+    label: msg({ context: "thread status" })`Possibly stuck`,
     icon: "exclamationmark.circle",
     className: "text-warning-foreground",
     iconTintClassName: "accent-warning-foreground",
@@ -397,7 +397,7 @@ function PipelineProgressLine(props: {
       // Padding cancelled by negative margin grows the touch target without moving the bar.
       className="-my-1.5 flex-row items-center gap-1.5 py-1.5"
       accessibilityRole="button"
-      accessibilityLabel={props.expanded ? gt("Hide pipeline steps") : gt("Show pipeline steps")}
+      accessibilityLabel={props.expanded ? gt`Hide pipeline steps` : gt`Show pipeline steps`}
       accessibilityState={{ expanded: props.expanded }}
       onPress={props.onToggle}
       // Handle long-press so opening the iOS row menu cannot also toggle the steps on release.
@@ -569,10 +569,15 @@ const SHELF_COPY = {
     expand: msg("Expands the working threads."),
   },
   stuck: {
-    label: msg("Possibly stuck", { $context: "thread list section" }),
-    count: msg(
-      "{count, plural, one {{count} possibly stuck thread} other {{count} possibly stuck threads}}",
-    ),
+    label: msg({ context: "thread list section" })`Possibly stuck`,
+    count: ({ count }: { count: number }) =>
+      msg`${plural(
+        { count },
+        {
+          one: part`${{ count }} possibly stuck thread`,
+          other: part`${{ count }} possibly stuck threads`,
+        },
+      )}`,
     collapse: msg("Collapses the possibly stuck threads."),
     expand: msg("Expands the possibly stuck threads."),
   },
@@ -1218,7 +1223,7 @@ const ThreadListV2ThreadRow = memo(function ThreadListV2ThreadRow(props: {
         : [
             {
               name: "togglePipelineSteps",
-              label: pipelineExpanded ? gt("Hide pipeline steps") : gt("Show pipeline steps"),
+              label: pipelineExpanded ? gt`Hide pipeline steps` : gt`Show pipeline steps`,
             },
           ],
     [gt, pipelineExpanded],
@@ -1226,7 +1231,7 @@ const ThreadListV2ThreadRow = memo(function ThreadListV2ThreadRow(props: {
   const rowAccessibilityActions = useMemo(
     () => [
       ...(attentionBadge && props.attentionLabel !== undefined
-        ? [{ name: "openAttention", label: gt("Open {name}", { name: props.attentionLabel }) }]
+        ? [{ name: "openAttention", label: gt`Open ${{ name: props.attentionLabel }}` }]
         : []),
       ...(prBadgeLabel ? [{ name: "openPullRequests", label: prBadgeLabel }] : []),
       ...(showsWoke ? [{ name: "dismissWoke", label: gt`Dismiss Woke notification` }] : []),
@@ -1249,10 +1254,7 @@ const ThreadListV2ThreadRow = memo(function ThreadListV2ThreadRow(props: {
         title:
           earlierAttemptLabel === null
             ? thread.title
-            : gt("{label}, attempt {attempt}", {
-                label: earlierAttemptLabel,
-                attempt: props.earlierAttempt,
-              }),
+            : gt`${{ label: earlierAttemptLabel }}, attempt ${{ attempt: props.earlierAttempt }}`,
         variant,
         woke: showsWoke,
         // Working and waiting rows show only an icon and a duration, so name them for speech.
@@ -2066,7 +2068,7 @@ const ThreadListV2ThreadRow = memo(function ThreadListV2ThreadRow(props: {
                   {earlierAttemptLabel}
                 </Text>
                 <Text className={cn(titleClassName, "shrink-0")} numberOfLines={1}>
-                  {` · ${gt("attempt {attempt}", { attempt: props.earlierAttempt })}`}
+                  {` · ${gt`attempt ${{ attempt: props.earlierAttempt }}`}`}
                 </Text>
               </View>
             )}
@@ -2162,8 +2164,8 @@ const ThreadListV2ThreadRow = memo(function ThreadListV2ThreadRow(props: {
                   },
                 ]
               : []),
-            { id: "copy-thread", title: gt("Copy thread"), image: "text.bubble" },
-            { id: "copy-thread-id", title: gt("Copy thread ID"), image: "doc.on.doc" },
+            { id: "copy-thread", title: gt`Copy thread`, image: "text.bubble" },
+            { id: "copy-thread-id", title: gt`Copy thread ID`, image: "doc.on.doc" },
             ...nestedMenuActions,
           ]}
           onPressAction={handleMenuAction}

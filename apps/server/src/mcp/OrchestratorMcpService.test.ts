@@ -2962,6 +2962,7 @@ describe("OrchestratorMcpService provider resolution", () => {
               resolveCommit: ({ cwd }) => Effect.fail(notARepository(cwd)),
             }),
           ),
+          Layer.provide(Layer.mock(PipelineService.PipelineService)({})),
           Layer.provide(dependencies),
         );
         yield* Effect.gen(function* () {
@@ -5588,6 +5589,7 @@ describe("OrchestratorMcpService provider resolution", () => {
         Layer.mock(ProjectService.ProjectService)({ getById: () => Effect.succeedNone }),
         Layer.mock(SecretRequests.SecretRequests)({}),
         Layer.mock(RemoteDelegation.RemoteDelegation)({}),
+        Layer.mock(PipelineService.PipelineService)({}),
         Layer.mock(ScheduledTaskService.ScheduledTaskService)({}),
       );
       yield* Effect.gen(function* () {

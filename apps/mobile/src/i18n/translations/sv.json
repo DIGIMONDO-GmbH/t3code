@@ -298,6 +298,87 @@
   "ecc6d3027eee509d": "Normal",
   "4d4fa2e9cff279f9": [["label"], " på"],
   "c3ebf54d06929c29": [["label"], " av"],
+  "8f3a63af6e304780": ["Använd högst ", ["max"], " tecken."],
+  "ba34a15332b07d3f": "Ge pipelinen ett namn.",
+  "65bff35152f2c7f2": "Lägg till minst ett steg.",
+  "cf48053347c364f4": ["En pipeline har högst ", ["max"], " steg."],
+  "61d076c55f6de18b": ["Steg ", ["number"]],
+  "6518503a1ef0a5ba": [["step"], ": ", ["message"]],
+  "caad822e7a76de05": "Ge steget ett namn.",
+  "071338604d80a4c3": ["Använd högst ", ["max"], " tecken för namnet."],
+  "aaf4bc5da2c3e4a3": "Välj en modell.",
+  "69dba10669cb16ad": ["Leverantören ", ["instance"], " är inte tillgänglig här."],
+  "28d7ff0af35dd1f3": "Skriv en promptmall.",
+  "108de6cb23975efd": ["Ett steg har högst ", ["max"], " färdigheter."],
+  "10d6e91487d90f53": "Ett färdighetsnamn innehåller ett ogiltigt tecken.",
+  "4101f92b3ad7578c": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " step"],
+        "other": [["count"], " steps"]
+      }
+    ]
+  ],
+  "2dbde0a693cc2390": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " step: ", ["names"]],
+        "other": [["count"], " steps: ", ["names"]]
+      }
+    ]
+  ],
+  "594037c30db366ad": "Väntar på pull request",
+  "de5632f3f00ebeeb": "Väntar på bakgrundsarbete",
+  "f2e1b8a4ffba45d3": "Kan ha fastnat",
+  "b9f6eea51152513f": [["name"], " kan ha fastnat: bakgrundsarbetet har pågått länge"],
+  "543408275ad52020": [
+    ["name"],
+    " kan ha fastnat: bakgrundsarbetet har pågått i över ",
+    ["hours"],
+    " h"
+  ],
+  "8d626089423fb1cc": ["Slutför ", ["name"]],
+  "9f5a95fada206f82": ["Startar ", ["name"]],
+  "7b4c37f9c837bfcb": ["Kör steg ", ["number"], " av ", ["total"], " · ", ["name"]],
+  "4a2d7e34e993ec68": ["Pausad före ", ["name"]],
+  "a910c8ff89ae8d96": [["name"], " väntar på en pull request"],
+  "ac6cfd6ee51f6e4a": [["name"], " väntar på bakgrundsarbete"],
+  "570b3d70b0a25841": [["name"], " avslutades utan överlämning"],
+  "32596d0ff1a91ed4": ["Steget ", ["name"], " misslyckades"],
+  "f45e2ae20a26b243": ["Steget ", ["name"], " stoppades"],
+  "8cc07fe4b685cc16": "Pausad",
+  "1ebc1e8298c4112b": "Slutförd",
+  "3585c374cf00916d": "Avbruten",
+  "1dbaafe9dc97b301": "Unknown",
+  "8ea341bc1e9c6c0b": "Körs",
+  "cacd35b165de3144": "Bakgrundsarbete",
+  "998615a30e26b57e": "Ingen överlämning",
+  "d4ce1ec255f93728": "Failed",
+  "293df1d850fa5743": "Stoppad",
+  "e3adba0d06084831": "Väntar",
+  "4b196017ed7d6f92": "Körs",
+  "75d7ee66ea65dba0": "Slutförd",
+  "71a4b9541828d1fa": "Failed",
+  "69546099becfa06b": "Stoppad",
+  "794488eaca67c383": "Överhoppad",
+  "498fda8d8ad0e301": "Avbruten",
+  "d03f21f91977522f": "Unknown",
+  "0af50b00fbb1863e": ["Pipeline: ", ["name"], " · steg ", ["number"], "/", ["total"]],
+  "f44870d420af31ef": ["Pipeline: ", ["name"]],
+  "93a0be2f29c2dad0": "Skriv direkt till det här steget",
+  "429ab85671b685f1": "Du",
+  "b36080294561ffd3": "Koordinator",
+  "73bdc4322cf858f2": "Agent",
+  "42dbca27c98aae36": [["name"], " ber om godkännande"],
+  "2f369fd378e0baa4": [["name"], " ber om indata"],
+  "2c75ba4c4b336da3": [["name"], " väntar på ditt svar"],
+  "f051542b6fdfc6f6": [["name"], " misslyckades"],
+  "1b46a3057d86ce8c": [["name"], " stoppades"],
+  "74dab5b7510a6b80": [["name"], " behöver dig"],
   "a4656c0da1840e7b": [
     ["names"],
     " kräver ",
@@ -590,6 +671,206 @@
       {
         "one": ["Försökte ta bort ", ["count"], " schemalagd uppgift"],
         "other": ["Försökte ta bort ", ["count"], " schemalagda uppgifter"]
+      }
+    ]
+  ],
+  "9b41d3e771e6147d": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Listed pipelines ", ["count"], " time"],
+        "other": ["Listed pipelines ", ["count"], " times"]
+      }
+    ]
+  ],
+  "c150a5d43623906f": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to list pipelines ", ["count"], " time"],
+        "other": ["Tried to list pipelines ", ["count"], " times"]
+      }
+    ]
+  ],
+  "4153e49ca1517ac0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Read ", ["count"], " pipeline"],
+        "other": ["Read ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "4b629620e21ad430": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to read ", ["count"], " pipeline"],
+        "other": ["Tried to read ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "71bdf938f50cb5f1": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Saved ", ["count"], " pipeline"],
+        "other": ["Saved ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "ba1d642d9d6c7a02": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to save ", ["count"], " pipeline"],
+        "other": ["Tried to save ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "26616e59d56f2756": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Deleted ", ["count"], " pipeline"],
+        "other": ["Deleted ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "7869ea067463c65c": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to delete ", ["count"], " pipeline"],
+        "other": ["Tried to delete ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "0513f1ff4fedd40c": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Started ", ["count"], " pipeline"],
+        "other": ["Started ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "ee90ca49e93c8cb4": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to start ", ["count"], " pipeline"],
+        "other": ["Tried to start ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "ebdd4b636d2b5c5d": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Checked pipeline status ", ["count"], " time"],
+        "other": ["Checked pipeline status ", ["count"], " times"]
+      }
+    ]
+  ],
+  "f3bf1cf68a7fb14e": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to check pipeline status ", ["count"], " time"],
+        "other": ["Tried to check pipeline status ", ["count"], " times"]
+      }
+    ]
+  ],
+  "777b78c41e8ae9e4": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Listed pipeline runs ", ["count"], " time"],
+        "other": ["Listed pipeline runs ", ["count"], " times"]
+      }
+    ]
+  ],
+  "7760192626f9dace": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to list pipeline runs ", ["count"], " time"],
+        "other": ["Tried to list pipeline runs ", ["count"], " times"]
+      }
+    ]
+  ],
+  "bc5e09af571f9f86": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Continued ", ["count"], " pipeline run"],
+        "other": ["Continued ", ["count"], " pipeline runs"]
+      }
+    ]
+  ],
+  "2eeb823d819b38d3": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to continue ", ["count"], " pipeline run"],
+        "other": ["Tried to continue ", ["count"], " pipeline runs"]
+      }
+    ]
+  ],
+  "6abd81b3da75f6b4": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "Passed a request to the pipeline coordinator",
+        "other": ["Passed ", ["count"], " requests to the pipeline coordinator"]
+      }
+    ]
+  ],
+  "5b7d4906e8e27bf1": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "Tried to pass a request to the pipeline coordinator",
+        "other": ["Tried to pass ", ["count"], " requests to the pipeline coordinator"]
+      }
+    ]
+  ],
+  "e07881b1fc7f64f1": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Requested cancellation of ", ["count"], " pipeline run"],
+        "other": ["Requested cancellation of ", ["count"], " pipeline runs"]
+      }
+    ]
+  ],
+  "ae25db46397d52aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to cancel ", ["count"], " pipeline run"],
+        "other": ["Tried to cancel ", ["count"], " pipeline runs"]
       }
     ]
   ],
@@ -2997,8 +3278,8 @@
   "e64a058cde21bcdc": "Uppdatera klienten och servern till kompatibla versioner.",
   "2682ac8c9cb59733": "Uppladdningen misslyckades. Tryck för att försöka igen.",
   "e8e07f50232cd188": "0 byte",
-  "afdd4f7405c2b82b": [["size"], " MB"],
   "355422b3b11276a5": [["size"], " kB"],
+  "afdd4f7405c2b82b": [["size"], " MB"],
   "de748d475a22455f": [["count"], " MB"],
   "6cb5e268412dbce5": [["count"], " kB"],
   "8393d630bdc22274": [
@@ -5731,6 +6012,9 @@
   "e16a5f04ad34bea6": "Redigera schemalagd uppgift",
   "53bd5713144c647c": "Basgren",
   "1a1bbef01a4c2aaf": "Mål",
+  "30cfb4875e1e5b7a": "Pipelines",
+  "81223ebd975295d0": "Ny pipeline",
+  "70fee398705956e7": "Redigera pipeline",
   "b6d8055f0ebe5dbc": "Klientlagring",
   "eca8f0f5e82dca02": "Diagnostik",
   "fc4d22d805be5987": "Konto",
@@ -7269,11 +7553,6 @@
   "4999654db9f660b2": "Tillbaka till dokumentet",
   "5957c075ecbc3906": "Förhandsvisningen misslyckades",
   "c93f1b3dfbe58a92": "För stor för att bläddra i här",
-  "c1d2d725cc63205d": [
-    "Bläddring fungerar upp till ",
-    ["size"],
-    ". Spara ZIP-filen för att öppna den i en annan app."
-  ],
   "ea130b171ebcb8cd": "Nedladdningen avbröts",
   "bde787813659d239": "ZIP-filen laddades inte ned. Försök igen för att lista dess filer.",
   "b401dc3c2f7e61bb": "Kunde inte ladda ned ZIP-filen",
@@ -7293,6 +7572,11 @@
     " med den här anslutningen."
   ],
   "38c6c6f018794713": "Laddar ned ZIP-filen så att dess filer kan listas.",
+  "c1d2d725cc63205d": [
+    "Bläddring fungerar upp till ",
+    ["size"],
+    ". Spara ZIP-filen för att öppna den i en annan app."
+  ],
   "d54c1e5dcbd19298": "Filtrera filer i ZIP",
   "1b3dad9b33723237": [
     [
@@ -7683,6 +7967,7 @@
   "e5303c69b96c06dc": "Granska ändringar",
   "d06b4f34bb41ab30": "Kopiera PR-länk eller tråd",
   "ee6c5844f9bfa854": "Dela med en gäst",
+  "37217296b2d03faf": "Flytta till projekt…",
   "338147cdb95ab166": "Fortsätt på en annan dator",
   "4e5476e3ca5fb3ab": ["Ny tråd · ", ["environment"]],
   "f101ed3586e8039c": "Stäng kommandopaletten",
@@ -7725,6 +8010,7 @@
   "b7dc7d87177ab427": "Projektet skapades men har inte nått den här enheten än. Det visas i projektlistan när anslutningen har kommit ikapp.",
   "f547f83be0bbe900": "Skapat utan en första commit",
   "9311d191093f2b50": ["Kunde inte skapa ", ["provider"], "-repot"],
+  "3b89afbe41e33667": "Sökväg till mappen",
   "ea5758af01cd62b9": "Starta eller återanslut en miljö innan du lägger till ett projekt.",
   "e0d8f72e5eb2c0a9": [["provider"], "-repo"],
   "50202720d8a9c7b6": "Klona från en fjärr-URL",
@@ -7748,6 +8034,9 @@
   "47d6ff1f1ce9259b": "Skapa projekt",
   "773b27e0db18f18e": "Lägg till befintligt projekt",
   "ba013365eeb16a3c": "Öppna en mapp eller klona ett repo",
+  "a2b6a9bf7a33afb7": "Byt projektmapp",
+  "e7bd97e7e42f893c": "Välj en arbetsmapp",
+  "39db243430e8a76e": "Använd mapp",
   "a0f6a0dbc5d114e1": "Ett meddelande väntar fortfarande på att skickas från den här enheten. Skicka eller kasta det först.",
   "36ece9a6a959f73c": "Det gick inte att starta kloningen.",
   "314c0ce228e82d6e": "Mål för kloning",
@@ -9336,6 +9625,8 @@
   "785d723afe13e35d": "Sök efter uppdateringar",
   "a6fb12d3c1a0859c": "Försök uppdatera igen",
   "72dea87608e4858d": ["Uppdatera till ", ["version"]],
+  "09cc6879720aa926": "Pipeline",
+  "fabdfa2b5f314899": "Öppna ett pipelineformulär först.",
   "b752d257b98e76e8": "Git-repo",
   "bf3283f05a785a2d": "Mapp",
   "e9e59cea46148bff": "Saknas",
@@ -9547,6 +9838,98 @@
   "dfabc4c20ab78d41": "Inga licenser matchar sökningen.",
   "3cb585534932b731": "Licensmeddelandet är inte tillgängligt.",
   "df2361ee48971150": "Projektkälla",
+  "a24d19fb446705f6": "Inga modeller tillgängliga",
+  "c41cac14c21d9d51": "Tom pipeline",
+  "275b2158266964eb": "Anslut en miljö för att visa och skapa pipelines.",
+  "88811154ed734369": "Inga miljöer matchar de här filtren. Ändra filtret ovan.",
+  "e94f22b3aac799e7": "Sparar pipeline",
+  "6826a8f3499a83ee": "Vänta tills pipelinen har sparats innan du lämnar.",
+  "1019f7f4e0084b01": "Kasta ändringarna?",
+  "93ba9bd4e6aea7c1": "Dina osparade ändringar går förlorade.",
+  "30276660969a337e": "Fortsätt redigera",
+  "a96c8598ac960564": "Kasta ändringar",
+  "73ba10d58e391306": "Back",
+  "7b7478a5fc76d23b": ["Spara på ", ["name"], "?"],
+  "18e0e18997b95947": "Stegens modeller hör till datorn, så de återställs till dess standard.",
+  "2a5e2c29b945ee1d": "Återställ modeller",
+  "a04e6522b9d52cd1": "Ofullständig pipeline",
+  "2398a809440c8c1c": "Åtgärda de markerade problemen först.",
+  "b1bbac75c4393b7e": "Kunde inte spara pipelinen",
+  "77c4c36fd187472b": "Sparad på",
+  "80ac169019a2c20c": "Namn",
+  "5925b940c825ac47": "Planera, bygg, granska",
+  "3ce33ec3997388e9": ["Upp till ", ["count"], " steg"],
+  "1b185d218cbf434e": "Lägg till steg",
+  "bfea440b9c1f4c9d": "Spara ändringar",
+  "254e8e77af3b85db": "Skapa pipeline",
+  "11c14645e0183af7": ["Flytta steg ", ["number"], " uppåt"],
+  "d1636626c93b0592": ["Flytta steg ", ["number"], " nedåt"],
+  "6b6afe8e2ec86b86": ["Ta bort steg ", ["number"]],
+  "81bf992266aa2a72": "Stegnamn",
+  "ee89a753c13ae3ff": "Modell",
+  "83e6e573046bd9cd": "Behörigheter",
+  "067c47a17588f43d": ["Ta bort färdigheten ", ["skill"]],
+  "d5f8ae0410c40d70": "Lägg till färdighet",
+  "aeda01b6de02944d": "Lägg till ett färdighetsnamn",
+  "b9c61463b18d45db": ["Promptmall för steg ", ["number"]],
+  "6a18ec852fc33eae": [
+    "Variabler: ",
+    ["input"],
+    ", ",
+    ["stepOutput"],
+    ". Stegets id är ",
+    ["id"],
+    "."
+  ],
+  "a7d584a5aa5c0020": [
+    "Variabler: ",
+    ["input"],
+    ", ",
+    ["previousOutput"],
+    ", ",
+    ["stepOutput"],
+    ". Stegets id är ",
+    ["id"],
+    "."
+  ],
+  "c3e206b114384f99": ["Pausa före steg ", ["number"]],
+  "344d2b9aa94c78c0": ["Komprimera steg ", ["number"], " efter överlämning"],
+  "6c296fe688b3c67d": "Ta bort pipelinen?",
+  "5c55d40b25eae703": "Ta bort",
+  "125579f9a9f93016": "Kunde inte ta bort pipelinen",
+  "3245c3d5a462059a": ["Redigera ", ["name"]],
+  "c838407958b030ac": "Redigera",
+  "263a68303cccdf1c": ["Åtgärder för ", ["name"]],
+  "8bccadfd4cdcd277": "Anslut en miljö som stöder pipelines, eller uppdatera dess server, för att skapa en.",
+  "7010528119a8e8ed": "Den här pipelinen finns inte längre.",
+  "34e8e102b661e145": "Miljön är frånkopplad eller stöder inte pipelines. Återanslut innan du sparar.",
+  "ea782d064dc38162": [
+    "All steps run in the same workspace, one after another. Each prompt template can use",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " (the text you start the pipeline with),",
+    " ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " and ",
+    {
+      "i": 3,
+      "v": "v"
+    },
+    "."
+  ],
+  "4ebad3a0708124a9": "Färdigheter",
+  "75cc0cb840c0b2c3": "Promptmall",
+  "714f96591220a12f": "Pausa före det här steget",
+  "9e5bcb5fa1af931c": "Komprimera efter överlämning",
+  "f810afe8a63a1b8c": "Den här servern stöder inte pipelines än. Uppdatera den för att använda dem.",
+  "199145c6a44dbf64": "Läser in pipelines…",
+  "7d0982e123664637": "Inga pipelines än.",
   "e98b74aba820f414": "Gruppera efter repo",
   "ce4805a94237702f": "Matchande repon visas som ett projekt.",
   "fb8cee9666e6d0f8": "Gruppera efter repo-sökväg",
@@ -9683,13 +10066,8 @@
   "0b1a5063ffd91314": "Värden, kommaseparerade",
   "3bcdb4aa83c99ebf": "Värde",
   "ef53234e7822c472": "Anslut en miljö för att visa och skapa schemalagda uppgifter.",
-  "88811154ed734369": "Inga miljöer matchar de här filtren. Ändra filtret ovan.",
   "a4a6198c6841fb28": "Sparar uppgiften",
   "2b79cc41a1d0bc6a": "Vänta tills uppgiften har sparats innan du lämnar.",
-  "1019f7f4e0084b01": "Kasta ändringarna?",
-  "93ba9bd4e6aea7c1": "Dina osparade ändringar går förlorade.",
-  "30276660969a337e": "Fortsätt redigera",
-  "a96c8598ac960564": "Kasta ändringar",
   "ca125bcb6f054c11": "Anslut en miljö för att skapa en schemalagd uppgift.",
   "6736b8861264ef69": "Inga miljöer matchar de aktuella filtren. Ändra filtren för att skapa en uppgift.",
   "cc10e21581cfcf1b": "Ogiltig åldersgräns",
@@ -9714,7 +10092,6 @@
   "fcfef3208e148d3c": "Leta efter problem",
   "0311ab4e64a48fbf": "Kontext",
   "614cb7779d6932a5": "Inga projekt tillgängliga",
-  "a24d19fb446705f6": "Inga modeller tillgängliga",
   "2103f4975328c00d": "Varje körning startar en ny tråd.",
   "afe23b12c7029da3": "Körningar fortsätter en konversation. Den första körningen startar tråden. Om den tas bort tas även den här uppgiften bort.",
   "7727e51950850a6e": "Körningar fortsätter en konversation. Om den tas bort tas även den här uppgiften bort.",
@@ -9751,7 +10128,6 @@
   "c5e83111413c49b7": "Minuter mellan körningar",
   "c1f15438a2629bc7": "Aktiverad",
   "6fd2a4b4beb6fdc4": "Uppgiften är aktiverad",
-  "bfea440b9c1f4c9d": "Spara ändringar",
   "732147fca729ea83": "Skapa uppgift",
   "97bbd19475dc182c": [
     "Prompten kan använda ",
@@ -10013,6 +10389,8 @@
   "0c642bfe7530bfda": "När du ber om det visas en kort rapport som du kan godkänna och skicka.",
   "7649181bd2173f19": "Automatisk",
   "1c3550ca6f3e631a": "Agenter rapporterar även problem med T3 Code som de själva stöter på.",
+  "370fd16685755f55": "Visa trådar under Kan ha fastnat efter",
+  "16e8c4831b2f5382": "En tråd där bakgrundsarbetet har fortsatt så här länge efter att den senaste omgången avslutades visas under Kan ha fastnat. Bevakningar av pull requests räknas aldrig. 0 stänger av det.",
   "c8c52fccfab3ed12": "Inaktiva dagar",
   "bd1801b4c1402c9f": "Standardvärdena för automatisk markering som klar skiljer sig åt",
   "a39859173ceced06": "Fäll in arbetande och övervakande trådar i avsnittet Arbetar. De återvänder överst i listan när de behöver dig. När detta är på sorteras aktiva trådar efter tid och kan inte flyttas.",
@@ -10708,6 +11086,19 @@
     ["owner"],
     " eller ta bort den från utkastet."
   ],
+  "90f0335196a4ee36": "Pipelinen är inte tillgänglig",
+  "807ff809ab622aa9": "Den här pipelinen finns inte på den anslutna datorn. Välj en annan pipeline eller Ingen pipeline.",
+  "903713a09c93122a": "Återanslut till datorn för att starta en pipeline, eller välj Ingen pipeline.",
+  "056cbd4decd6db9b": "Pipelines tar bara emot text",
+  "e79a675f9918ef25": "Den här servern tar bara emot text för pipelines. Uppdatera T3 Code där för att bifoga filer, eller ta bort bilagor och kontext.",
+  "70f8fe3cf6db6c41": "Pipelines kan inte starta från en pull request",
+  "0ee15eedf10efbc8": "Välj en gren i stället för en pull request för att starta en pipeline.",
+  "6aa9290b92d074a1": "Kunde inte ladda upp bilagor",
+  "6977f360fad09092": "En bild laddades inte upp till servern.",
+  "25d28e3c8809987a": "Kunde inte starta pipelinen",
+  "ed0c251300043946": "Pipelinekörningen kunde inte startas.",
+  "39dc57efd22eff02": "Pipelinen har startat",
+  "0276d7d2ca4ab15c": "Körningen visas snart i din trådlista.",
   "355c1fda8a1cc178": "Kunde inte köa uppgiften",
   "5ed58f4bd714f5b2": "Uppgiften kunde inte sparas i utkorgen.",
   "7787148f1b8bc2dd": "Vänta tills kloningen av projektet är klar.",
@@ -10717,6 +11108,9 @@
   "90f531e74be9f1ea": ["Vad ska vi bygga i ", ["project"], "?"],
   "e6c73e602ae27cbf": "Öppnar projektväljaren",
   "55c1f1fbda09abfe": ["Projekt: ", ["project"]],
+  "30ef54990a253d28": "Vald pipeline",
+  "a5fd85b1b623ba73": "Ingen pipeline",
+  "13960596f7a6c85e": "Pipeline: ingen",
   "38b8880647a409b9": "Byter till en ny worktree",
   "7c5f3c52380bc996": "Byter till den aktuella utcheckningen",
   "53d01f19a9e8e793": "Väljer vilka repon den nya worktreen innehåller",
@@ -10846,6 +11240,96 @@
   },
   "a5ab121035166e53": "Fyll i de väntande svaren",
   "545e67cafc32dc6b": "Den här anslutningen kan inte skicka svar.",
+  "03f9ee0490528717": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          "Feedback is ",
+          ["excess"],
+          " character over the ",
+          ["limit"],
+          "-character limit. Shorten it before sending."
+        ],
+        "other": [
+          "Feedback is ",
+          ["excess"],
+          " characters over the ",
+          ["limit"],
+          "-character limit. Shorten it before sending."
+        ]
+      }
+    ]
+  ],
+  "181d8fbcd9b44621": "Kunde inte skicka feedback",
+  "6c31bb19bccb685a": "Du kan inte skicka meddelanden till den här pipelinen.",
+  "1a15e3a79d2a9a23": "Feedback skickad",
+  "8a3b2b5faee96216": [["step"], " reviderar sitt arbete. Senare steg gör om sitt arbete efteråt."],
+  "1c9b7e94746b8384": "Öppna steg",
+  "9591df8eac563cc8": "Skicka feedback",
+  "22056a64cd335714": "Avbryt feedback",
+  "616b808061f76b56": "Skicka",
+  "0f45a94d1e5bf59b": "Läser in pipeline…",
+  "b57308b82592ebdd": "Feedback",
+  "f37060b3ad39d329": "Vad ska ändras?",
+  "783402a2acbe5715": "Koordinatorn bestämmer",
+  "230919de00f17f04": "Koordinatorn väljer vilket steg som ska revideras.",
+  "131ec10d645a6b66": "Citerat",
+  "59d19cf027794f10": [
+    "To step ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "d77b08435ad26753": "Din feedback",
+  "56a6cea252256bc1": "Skicka till",
+  "b4d0ec39174cd45b": "Senare steg gör om sitt arbete efter den här feedbacken. Ett senare steg som körs stoppas.",
+  "36ea0935f84c316c": "Väntar",
+  "75aec1dd0c685b40": "Behöver uppmärksamhet",
+  "4d95cc43e6fe513b": ["Steg ", ["number"], "/", ["total"]],
+  "2a4d8ef630feeac3": "Visa pipelinesteg",
+  "20654aab8d0c26d0": "Fortsätt",
+  "8a2c9613dd56bd10": ["Kör ", ["name"]],
+  "9c174cc5a6d08aee": "Kunde inte fortsätta pipelinen",
+  "7bfaef17e62587d4": "Kör steget igen",
+  "1518e5cfcac600ae": ["Kör ", ["name"], " igen"],
+  "5752f07b346736df": "Kunde inte köra steget igen",
+  "21ef54c9ca91c869": ["Försök igen med ", ["name"]],
+  "a9a5851a675e2546": "Försök igen från stegets start ångrar stegets filändringar och kör det sedan igen. Commits stannar kvar på grenen.",
+  "ffae7a93970e25d9": "Försök igen från stegets start",
+  "81b5e062c0892483": "Försök igen med nuvarande filer",
+  "b02499a1c61b9a66": "Avbryt",
+  "d0f4286a4f3e5549": "Hoppa över steget",
+  "3e69afde4417760e": ["Går förbi ", ["name"], " utan att köra det"],
+  "494aca1a47fe8531": "Kunde inte hoppa över steget",
+  "653d4c0672c71cf7": "Avbryt körningen",
+  "bbc2a9fbc8d82fe6": "Avbryta den här pipelinen?",
+  "1faff748b269f37f": "Det aktuella steget stoppas och återstående steg körs inte. Slutförda steg behåller sina trådar.",
+  "d5a57aa645485471": "Fortsätt köra",
+  "296556b6d809532b": "Kunde inte avbryta pipelinen",
+  "267faac4998663c8": "Kunde inte uppdatera pipelinen",
+  "7d258664a6f62f98": "Fäll ihop startprompten",
+  "351aa06e597cdc65": "Fäll ut startprompten",
+  "2b70fd8b64d43b4d": "Ingen överlämning",
+  "8d6c7105cc042170": ["Försök ", ["attempt"]],
+  "4047e7ef7852e49c": ["Öppna tråden för ", ["name"]],
+  "83b49ece734e891b": "Fäll ihop utdata",
+  "099cc59edc817b2d": "Fäll ut utdata",
+  "0d0ebe731397aaf5": "Utdata",
+  "c7df13c37e65b02f": "Förhandsgranskning av utdata",
+  "3bf6f6b7997aafba": ["Senare steg gör om sitt arbete efter ", ["name"]],
+  "1a99b32c3c53d497": ["Pausa före ", ["name"]],
+  "36f8f764f04b68ed": ["Pipeline · steg ", ["number"], "/", ["total"]],
+  "af183b0aac8d2961": "Koordinator",
+  "4dd190aca447c2e7": "Koordinatorn svarade",
+  "dabbb68878b90af2": "Chatta med pipelinekoordinatorn",
+  "55e87b9db375bc3b": "Open",
+  "5112731a778f3eb0": "Öppna pipeline",
+  "2fcf7d972977aab2": "Startprompt",
+  "346a631821a181ae": "Väntar på ditt svar i det här steget",
+  "ebd7588e0a661ef9": "Feedback",
   "870b48c4ace8376f": ["Avbröt kloningen av ", ["name"]],
   "0d56a11efaf66ce6": ["Det gick inte att klona ", ["name"]],
   "24072b0c95f5549b": [
@@ -10996,9 +11480,11 @@
   "3dc87739c7bec663": "Kunde inte redigera meddelandet",
   "38a21c63de1daf72": "Det gick inte att lägga till citatet",
   "ec3d4812e6db0664": "Citatet gör meddelandet för långt för att skickas. Korta ned utkastet eller markera mindre text.",
+  "a837cdb0e52e5799": "Pipelinen kunde inte visas",
   "2d70e3b344c65591": "Konversationen kunde inte visas",
   "84f4cf2931251360": "Skicka feedback för att avböja den här begäran",
   "071b8c1c6ac06f60": "Skicka ett meddelande för att avböja och styra om agenten",
+  "4cf9f622f256004d": "Arbetsmappen saknas",
   "3931dd33281646aa": "Startar uppgiften…",
   "1e4799a24780496c": "Kopiera promptlänk",
   "c8b554791f39f200": [["title"], " ", ["before"], " → ", ["after"], " token"],
@@ -11359,6 +11845,16 @@
   ],
   "ad759f5617a56aad": "Dess tråd är inte tillgänglig än",
   "2a61b633ec5035a5": "Inga agenter än",
+  "16b4c53c12aac779": "Välj mapp",
+  "73ec94623d406aa9": "Fortsätt utan projekt",
+  "82bae19370780d87": "Kontrollera igen",
+  "498701a5b08b60f0": "Flytta tråden till ett projekt",
+  "fcd156036dc2d6e9": "Det gick inte att byta arbetsyta.",
+  "6984eaf8ef935d1e": "Flytta tråd",
+  "0ee67c40e79362f8": "Arbetsmappen saknas",
+  "2df76011417604dd": "Tråden fortsätter i en tom mapp. Konversationen finns kvar här.",
+  "9ed416604a3e6a5f": "Konversationen följer med tråden. Filerna ligger kvar i den nuvarande mappen.",
+  "6837963e9a802a65": "Nuvarande mapp",
   "d78f456d2f703d4b": ["Återupptas ", ["date"], "."],
   "d9bd02973d2041d5": ["Återställdes ", ["date"], "."],
   "08dda9f2f412fd4b": ["Återställs ", ["date"], "."],
@@ -11469,6 +11965,7 @@
   "eaea9892f463184a": "Godkännande",
   "6e1d559a3856612e": "Indata",
   "9c1bd163f5d267d7": "Förfrågan",
+  "52526cf71920963d": "Kan ha fastnat",
   "f2c2d92538d121a6": "Misslyckades",
   "9a8534c8e2ca9b28": "Begränsad",
   "52faf41995975ee3": "Klar",
@@ -11490,6 +11987,19 @@
   ],
   "ef26178bd63b5b75": "Fäller ihop de arbetande trådarna.",
   "59f956b4745a8a17": "Fäller ut de arbetande trådarna.",
+  "f7e1f745aa6d2f27": "Kan ha fastnat",
+  "d97efbb9384324f0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " possibly stuck thread"],
+        "other": [["count"], " possibly stuck threads"]
+      }
+    ]
+  ],
+  "5ec88e5999a45808": "Fäller ihop trådarna som kan ha fastnat.",
+  "aad4a58b050cfb8e": "Fäller ut trådarna som kan ha fastnat.",
   "e590a7ed65dffcee": [
     [
       "count",
@@ -11517,12 +12027,14 @@
   "e7de49df44a55333": "Kasta",
   "4eee0e126aaba815": "Stäng aviseringen Väckt",
   "3b5b5a99c61ce092": "Väckt",
+  "2c1a9db4b5c138f6": "Dölj pipelinesteg",
   "eb9aaa1c6dc69dd7": [["label"], " (", ["count"], ")"],
   "2901319785f41e37": ["Kasta ", ["title"]],
   "70989c70aca57392": "Ej skickade",
   "6ca37631ec036fbf": "Öppnar utkastet i inmatningsfältet för ny uppgift. Svep åt vänster för att kasta.",
   "2e185af8a72e4ed3": "Skickas när miljön återansluter. Öppnar uppgiften för redigering. Svep åt vänster för att ta bort.",
   "9391c14f43d2300f": "Väntar på synkronisering",
+  "6cd87907aa27f980": [["label"], ", försök ", ["attempt"]],
   "9842880493c5d4b3": "Väntar",
   "a64bf8a49e0b84ca": "Arbetar",
   "9b51a3499fc09585": "Anpassat…",
@@ -11555,6 +12067,7 @@
   "b24786c2d168ef2b": "Öppnar tråden. Svep åt vänster för att markera som klar eller snooza.",
   "b457763e63509c34": ["Välj när ", ["title"], " ska snoozas"],
   "898d04352debc06e": "Öppnar tråden",
+  "fe3f31c14de7c45b": ["försök ", ["attempt"]],
   "a94f4f487f873c7c": "Utkast",
   "79e1c2414afe8ab5": "Skickas vid återanslutning",
   "b0ee53f27b5d15c8": ["Ny tråd på ", ["branch"]],
@@ -12040,7 +12553,6 @@
   "bb53c53d1ef3df5f": "Avbryta den här körningen?",
   "0b82e56a1396f9d4": "Dess agenter stoppas och körningen kan inte återupptas.",
   "21237eb6b59ebd67": "Behåll",
-  "653d4c0672c71cf7": "Avbryt körningen",
   "74f297a7ce3240b7": "Kunde inte avbryta körningen",
   "bba28cfada090552": "Ett steg misslyckades.",
   "c5b5baa12282ba8b": "Den kan inte fortsätta förrän dess arbetsflödesversion registreras igen.",
@@ -12348,6 +12860,8 @@
   "ff4857d648aecb3d": "Anslut",
   "15c195c21d74e854": [["scope"], " i ", ["tracker"], " för ", ["project"]],
   "08cbda46f4044edb": "Inte kopplad",
+  "f582e6adf2947066": "Timmar innan en tråd visas under Kan ha fastnat",
+  "74dc3956b380d314": "Av",
   "86d681e02962bb29": "Prompt",
   "386970de589b9a12": "Vad ska agenten göra varje gång?",
   "3c6e7b02cb4c62de": "Prompt",
@@ -12671,21 +13185,5 @@
   "729aee320c60dae6": "Dölj alla",
   "85e05be6a9ae3c23": "Zen",
   "9ef3a733ac26bb62": "Verktygsanrop i chatten",
-  "8d545d54c0a9e950": "Dölj kommandon, redigeringar och sökningar som agenter kör. Dölj lyckade behåller misslyckanden. Zen visar bara slutliga svar. Godkännanden, frågor och fel visas alltid.",
-  "37217296b2d03faf": "Flytta till projekt…",
-  "3b89afbe41e33667": "Sökväg till mappen",
-  "a2b6a9bf7a33afb7": "Byt projektmapp",
-  "e7bd97e7e42f893c": "Välj en arbetsmapp",
-  "39db243430e8a76e": "Använd mapp",
-  "4cf9f622f256004d": "Arbetsmappen saknas",
-  "16b4c53c12aac779": "Välj mapp",
-  "73ec94623d406aa9": "Fortsätt utan projekt",
-  "82bae19370780d87": "Kontrollera igen",
-  "498701a5b08b60f0": "Flytta tråden till ett projekt",
-  "fcd156036dc2d6e9": "Det gick inte att byta arbetsyta.",
-  "6984eaf8ef935d1e": "Flytta tråd",
-  "0ee67c40e79362f8": "Arbetsmappen saknas",
-  "2df76011417604dd": "Tråden fortsätter i en tom mapp. Konversationen finns kvar här.",
-  "9ed416604a3e6a5f": "Konversationen följer med tråden. Filerna ligger kvar i den nuvarande mappen.",
-  "6837963e9a802a65": "Nuvarande mapp"
+  "8d545d54c0a9e950": "Dölj kommandon, redigeringar och sökningar som agenter kör. Dölj lyckade behåller misslyckanden. Zen visar bara slutliga svar. Godkännanden, frågor och fel visas alltid."
 }

@@ -714,7 +714,7 @@ function SidebarPipelineProgress(props: {
           data-sidebar-action-for={props.threadKey}
           data-sidebar-toggle-for={props.threadKey}
           aria-expanded={props.expanded}
-          aria-label={props.expanded ? gt("Hide pipeline steps") : gt("Show pipeline steps")}
+          aria-label={props.expanded ? gt`Hide pipeline steps` : gt`Show pipeline steps`}
           onClick={handleToggleClick}
           className="-ms-0.5 inline-flex size-4 shrink-0 cursor-pointer items-center justify-center rounded-sm text-muted-foreground outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
         >
@@ -1209,7 +1209,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
         }
       : status === "stuck"
         ? {
-            label: gt("Possibly stuck", { $context: "thread status" }),
+            label: gt({ context: "thread status" })`Possibly stuck`,
             icon: "waiting" as const,
             className: "text-warning-foreground",
           }
@@ -1294,8 +1294,8 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
       }
       label={
         props.attentionLabel === undefined
-          ? gt("Open thread")
-          : gt("Open {step}", { step: props.attentionLabel })
+          ? gt`Open thread`
+          : gt`Open ${{ step: props.attentionLabel }}`
       }
     />
   );
@@ -1596,7 +1596,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
           <>
             <span className="min-w-0 truncate">{earlierAttemptLabel}</span>
             <span className="shrink-0 whitespace-pre">
-              {` · ${gt("attempt {number}", { $context: "pipeline step retry", number: props.earlierAttempt })}`}
+              {` · ${gt({ context: "pipeline step retry" })`attempt ${{ number: props.earlierAttempt }}`}`}
             </span>
           </>
         )

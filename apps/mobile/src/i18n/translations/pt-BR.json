@@ -300,6 +300,90 @@
   "ecc6d3027eee509d": "Normal",
   "4d4fa2e9cff279f9": [["label"], " ativado"],
   "c3ebf54d06929c29": [["label"], " desativado"],
+  "8f3a63af6e304780": ["Use no máximo ", ["max"], " caracteres."],
+  "ba34a15332b07d3f": "Dê um nome ao pipeline.",
+  "65bff35152f2c7f2": "Adicione pelo menos uma etapa.",
+  "cf48053347c364f4": ["Um pipeline tem no máximo ", ["max"], " etapas."],
+  "61d076c55f6de18b": ["Etapa ", ["number"]],
+  "6518503a1ef0a5ba": [["step"], ": ", ["message"]],
+  "caad822e7a76de05": "Dê um nome à etapa.",
+  "071338604d80a4c3": ["Use no máximo ", ["max"], " caracteres no nome."],
+  "aaf4bc5da2c3e4a3": "Escolha um modelo.",
+  "69dba10669cb16ad": ["O provedor ", ["instance"], " não está disponível aqui."],
+  "28d7ff0af35dd1f3": "Escreva um template de prompt.",
+  "108de6cb23975efd": ["Uma etapa tem no máximo ", ["max"], " skills."],
+  "10d6e91487d90f53": "Um nome de skill tem um caractere inválido.",
+  "4101f92b3ad7578c": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " step"],
+        "other": [["count"], " steps"]
+      }
+    ]
+  ],
+  "2dbde0a693cc2390": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " step: ", ["names"]],
+        "other": [["count"], " steps: ", ["names"]]
+      }
+    ]
+  ],
+  "594037c30db366ad": "Aguardando o pull request",
+  "de5632f3f00ebeeb": "Aguardando o trabalho em segundo plano",
+  "f2e1b8a4ffba45d3": "Possivelmente travada",
+  "b9f6eea51152513f": [
+    ["name"],
+    " pode ter travado: o trabalho em segundo plano está em execução há muito tempo"
+  ],
+  "543408275ad52020": [
+    ["name"],
+    " pode ter travado: o trabalho em segundo plano está em execução há mais de ",
+    ["hours"],
+    " h"
+  ],
+  "8d626089423fb1cc": ["Concluindo ", ["name"]],
+  "9f5a95fada206f82": ["Iniciando ", ["name"]],
+  "7b4c37f9c837bfcb": ["Executando a etapa ", ["number"], " de ", ["total"], " · ", ["name"]],
+  "4a2d7e34e993ec68": ["Pausada antes de ", ["name"]],
+  "a910c8ff89ae8d96": [["name"], " está aguardando um pull request"],
+  "ac6cfd6ee51f6e4a": [["name"], " está aguardando o trabalho em segundo plano"],
+  "570b3d70b0a25841": [["name"], " terminou sem fazer a transferência"],
+  "32596d0ff1a91ed4": ["A etapa ", ["name"], " falhou"],
+  "f45e2ae20a26b243": ["A etapa ", ["name"], " parou"],
+  "8cc07fe4b685cc16": "Pausada",
+  "1ebc1e8298c4112b": "Concluído",
+  "3585c374cf00916d": "Cancelled",
+  "1dbaafe9dc97b301": "Desconhecido",
+  "8ea341bc1e9c6c0b": "Em execução",
+  "cacd35b165de3144": "Trabalho em segundo plano",
+  "998615a30e26b57e": "Sem transferência",
+  "d4ce1ec255f93728": "Failed",
+  "293df1d850fa5743": "Stopped",
+  "e3adba0d06084831": "Pendente",
+  "4b196017ed7d6f92": "Em execução",
+  "75d7ee66ea65dba0": "Concluído",
+  "71a4b9541828d1fa": "Failed",
+  "69546099becfa06b": "Stopped",
+  "794488eaca67c383": "Skipped",
+  "498fda8d8ad0e301": "Cancelled",
+  "d03f21f91977522f": "Desconhecido",
+  "0af50b00fbb1863e": ["Pipeline: ", ["name"], " · etapa ", ["number"], "/", ["total"]],
+  "f44870d420af31ef": ["Pipeline: ", ["name"]],
+  "93a0be2f29c2dad0": "Envie uma mensagem diretamente para esta etapa",
+  "429ab85671b685f1": "Você",
+  "b36080294561ffd3": "Coordenador",
+  "73bdc4322cf858f2": "Agente",
+  "42dbca27c98aae36": [["name"], " está pedindo aprovação"],
+  "2f369fd378e0baa4": [["name"], " está pedindo uma resposta"],
+  "2c75ba4c4b336da3": [["name"], " está aguardando sua resposta"],
+  "f051542b6fdfc6f6": [["name"], " falhou"],
+  "1b46a3057d86ce8c": [["name"], " parou"],
+  "74dab5b7510a6b80": [["name"], " precisa de você"],
   "a4656c0da1840e7b": [
     "Usar ",
     ["names"],
@@ -595,6 +679,206 @@
       {
         "one": ["Tentou excluir ", ["count"], " tarefa agendada"],
         "other": ["Tentou excluir ", ["count"], " tarefas agendadas"]
+      }
+    ]
+  ],
+  "9b41d3e771e6147d": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Listed pipelines ", ["count"], " time"],
+        "other": ["Listed pipelines ", ["count"], " times"]
+      }
+    ]
+  ],
+  "c150a5d43623906f": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to list pipelines ", ["count"], " time"],
+        "other": ["Tried to list pipelines ", ["count"], " times"]
+      }
+    ]
+  ],
+  "4153e49ca1517ac0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Read ", ["count"], " pipeline"],
+        "other": ["Read ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "4b629620e21ad430": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to read ", ["count"], " pipeline"],
+        "other": ["Tried to read ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "71bdf938f50cb5f1": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Saved ", ["count"], " pipeline"],
+        "other": ["Saved ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "ba1d642d9d6c7a02": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to save ", ["count"], " pipeline"],
+        "other": ["Tried to save ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "26616e59d56f2756": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Deleted ", ["count"], " pipeline"],
+        "other": ["Deleted ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "7869ea067463c65c": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to delete ", ["count"], " pipeline"],
+        "other": ["Tried to delete ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "0513f1ff4fedd40c": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Started ", ["count"], " pipeline"],
+        "other": ["Started ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "ee90ca49e93c8cb4": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to start ", ["count"], " pipeline"],
+        "other": ["Tried to start ", ["count"], " pipelines"]
+      }
+    ]
+  ],
+  "ebdd4b636d2b5c5d": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Checked pipeline status ", ["count"], " time"],
+        "other": ["Checked pipeline status ", ["count"], " times"]
+      }
+    ]
+  ],
+  "f3bf1cf68a7fb14e": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to check pipeline status ", ["count"], " time"],
+        "other": ["Tried to check pipeline status ", ["count"], " times"]
+      }
+    ]
+  ],
+  "777b78c41e8ae9e4": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Listed pipeline runs ", ["count"], " time"],
+        "other": ["Listed pipeline runs ", ["count"], " times"]
+      }
+    ]
+  ],
+  "7760192626f9dace": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to list pipeline runs ", ["count"], " time"],
+        "other": ["Tried to list pipeline runs ", ["count"], " times"]
+      }
+    ]
+  ],
+  "bc5e09af571f9f86": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Continued ", ["count"], " pipeline run"],
+        "other": ["Continued ", ["count"], " pipeline runs"]
+      }
+    ]
+  ],
+  "2eeb823d819b38d3": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to continue ", ["count"], " pipeline run"],
+        "other": ["Tried to continue ", ["count"], " pipeline runs"]
+      }
+    ]
+  ],
+  "6abd81b3da75f6b4": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "Passed a request to the pipeline coordinator",
+        "other": ["Passed ", ["count"], " requests to the pipeline coordinator"]
+      }
+    ]
+  ],
+  "5b7d4906e8e27bf1": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "Tried to pass a request to the pipeline coordinator",
+        "other": ["Tried to pass ", ["count"], " requests to the pipeline coordinator"]
+      }
+    ]
+  ],
+  "e07881b1fc7f64f1": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Requested cancellation of ", ["count"], " pipeline run"],
+        "other": ["Requested cancellation of ", ["count"], " pipeline runs"]
+      }
+    ]
+  ],
+  "ae25db46397d52aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Tried to cancel ", ["count"], " pipeline run"],
+        "other": ["Tried to cancel ", ["count"], " pipeline runs"]
       }
     ]
   ],
@@ -3008,8 +3292,8 @@
   "e64a058cde21bcdc": "Atualize o cliente e o servidor para versões compatíveis.",
   "2682ac8c9cb59733": "Falha no envio. Toque para tentar novamente.",
   "e8e07f50232cd188": "0 bytes",
-  "afdd4f7405c2b82b": [["size"], " MB"],
   "355422b3b11276a5": [["size"], " KB"],
+  "afdd4f7405c2b82b": [["size"], " MB"],
   "de748d475a22455f": [["count"], " MB"],
   "6cb5e268412dbce5": [["count"], " KB"],
   "8393d630bdc22274": [
@@ -5770,6 +6054,9 @@
   "e16a5f04ad34bea6": "Editar tarefa agendada",
   "53bd5713144c647c": "Branch base",
   "1a1bbef01a4c2aaf": "Destino",
+  "30cfb4875e1e5b7a": "Pipelines",
+  "81223ebd975295d0": "Novo pipeline",
+  "70fee398705956e7": "Editar pipeline",
   "b6d8055f0ebe5dbc": "Armazenamento do cliente",
   "eca8f0f5e82dca02": "Diagnóstico",
   "fc4d22d805be5987": "Conta",
@@ -7316,11 +7603,6 @@
   "4999654db9f660b2": "Voltar ao documento",
   "5957c075ecbc3906": "A pré-visualização falhou",
   "c93f1b3dfbe58a92": "Grande demais para navegar aqui",
-  "c1d2d725cc63205d": [
-    "A navegação funciona até ",
-    ["size"],
-    ". Salve o ZIP para abri-lo em outro app."
-  ],
   "ea130b171ebcb8cd": "Download cancelado",
   "bde787813659d239": "O ZIP não foi baixado. Tente novamente para listar os arquivos dele.",
   "b401dc3c2f7e61bb": "Não foi possível baixar este ZIP",
@@ -7340,6 +7622,11 @@
     " nesta conexão."
   ],
   "38c6c6f018794713": "Baixando o ZIP para listar os arquivos dele.",
+  "c1d2d725cc63205d": [
+    "A navegação funciona até ",
+    ["size"],
+    ". Salve o ZIP para abri-lo em outro app."
+  ],
   "d54c1e5dcbd19298": "Filtrar arquivos no ZIP",
   "1b3dad9b33723237": [
     [
@@ -7735,6 +8022,7 @@
   "e5303c69b96c06dc": "Revisar alterações",
   "d06b4f34bb41ab30": "Copiar link do PR ou thread",
   "ee6c5844f9bfa854": "Compartilhar com convidado",
+  "37217296b2d03faf": "Mover para projeto…",
   "338147cdb95ab166": "Continuar em outra máquina",
   "4e5476e3ca5fb3ab": ["Nova thread · ", ["environment"]],
   "f101ed3586e8039c": "Fechar paleta de comandos",
@@ -7777,6 +8065,7 @@
   "b7dc7d87177ab427": "O projeto foi criado, mas ainda não chegou a este dispositivo. Ele aparecerá na lista de projetos quando a conexão se atualizar.",
   "f547f83be0bbe900": "Criado sem um primeiro commit",
   "9311d191093f2b50": ["Não foi possível criar o repositório no ", ["provider"]],
+  "3b89afbe41e33667": "Caminho da pasta",
   "ea5758af01cd62b9": "Inicie ou reconecte um ambiente antes de adicionar um projeto.",
   "e0d8f72e5eb2c0a9": ["Repositório do ", ["provider"]],
   "50202720d8a9c7b6": "Clonar a partir de uma URL remota",
@@ -7800,6 +8089,9 @@
   "47d6ff1f1ce9259b": "Criar projeto",
   "773b27e0db18f18e": "Adicionar projeto existente",
   "ba013365eeb16a3c": "Abra uma pasta ou clone um repositório",
+  "a2b6a9bf7a33afb7": "Alterar pasta do projeto",
+  "e7bd97e7e42f893c": "Escolher uma pasta de trabalho",
+  "39db243430e8a76e": "Usar pasta",
   "a0f6a0dbc5d114e1": "Ainda há uma mensagem aguardando envio neste dispositivo. Envie ou descarte-a primeiro.",
   "36ece9a6a959f73c": "Não foi possível iniciar a clonagem.",
   "314c0ce228e82d6e": "Destino do clone",
@@ -9420,6 +9712,8 @@
   "785d723afe13e35d": "Verificar atualizações",
   "a6fb12d3c1a0859c": "Tentar atualizar novamente",
   "72dea87608e4858d": ["Atualizar para ", ["version"]],
+  "09cc6879720aa926": "Pipeline",
+  "fabdfa2b5f314899": "Abra primeiro um formulário de pipeline.",
   "b752d257b98e76e8": "Repositório Git",
   "bf3283f05a785a2d": "Pasta",
   "e9e59cea46148bff": "Ausente",
@@ -9631,6 +9925,98 @@
   "dfabc4c20ab78d41": "Nenhuma licença corresponde a essa pesquisa.",
   "3cb585534932b731": "Este aviso de licença não está disponível.",
   "df2361ee48971150": "Código-fonte do projeto",
+  "a24d19fb446705f6": "Nenhum modelo disponível",
+  "c41cac14c21d9d51": "Pipeline em branco",
+  "275b2158266964eb": "Conecte um ambiente para ver e criar pipelines.",
+  "88811154ed734369": "Nenhum ambiente corresponde a estes filtros. Altere o filtro acima.",
+  "e94f22b3aac799e7": "Salvando o pipeline",
+  "6826a8f3499a83ee": "Aguarde o pipeline terminar de salvar antes de sair.",
+  "1019f7f4e0084b01": "Descartar alterações?",
+  "93ba9bd4e6aea7c1": "Suas alterações não salvas serão perdidas.",
+  "30276660969a337e": "Continuar editando",
+  "a96c8598ac960564": "Descartar alterações",
+  "73ba10d58e391306": "Voltar",
+  "7b7478a5fc76d23b": ["Salvar em ", ["name"], "?"],
+  "18e0e18997b95947": "Os modelos das etapas pertencem à máquina, então voltam ao padrão dela.",
+  "2a5e2c29b945ee1d": "Redefinir modelos",
+  "a04e6522b9d52cd1": "Pipeline incompleto",
+  "2398a809440c8c1c": "Corrija primeiro os problemas destacados.",
+  "b1bbac75c4393b7e": "Não foi possível salvar o pipeline",
+  "77c4c36fd187472b": "Salvo em",
+  "80ac169019a2c20c": "Nome",
+  "5925b940c825ac47": "Planejar, construir, revisar",
+  "3ce33ec3997388e9": ["Até ", ["count"], " etapas"],
+  "1b185d218cbf434e": "Adicionar etapa",
+  "bfea440b9c1f4c9d": "Salvar alterações",
+  "254e8e77af3b85db": "Criar pipeline",
+  "11c14645e0183af7": ["Mover a etapa ", ["number"], " para cima"],
+  "d1636626c93b0592": ["Mover a etapa ", ["number"], " para baixo"],
+  "6b6afe8e2ec86b86": ["Remover a etapa ", ["number"]],
+  "81bf992266aa2a72": "Nome da etapa",
+  "ee89a753c13ae3ff": "Modelo",
+  "83e6e573046bd9cd": "Permissões",
+  "067c47a17588f43d": ["Remover a skill ", ["skill"]],
+  "d5f8ae0410c40d70": "Adicionar skill",
+  "aeda01b6de02944d": "Adicione o nome de uma skill",
+  "b9c61463b18d45db": ["Template de prompt da etapa ", ["number"]],
+  "6a18ec852fc33eae": [
+    "Variáveis: ",
+    ["input"],
+    ", ",
+    ["stepOutput"],
+    ". O id desta etapa é ",
+    ["id"],
+    "."
+  ],
+  "a7d584a5aa5c0020": [
+    "Variáveis: ",
+    ["input"],
+    ", ",
+    ["previousOutput"],
+    ", ",
+    ["stepOutput"],
+    ". O id desta etapa é ",
+    ["id"],
+    "."
+  ],
+  "c3e206b114384f99": ["Pausar antes da etapa ", ["number"]],
+  "344d2b9aa94c78c0": ["Compactar a etapa ", ["number"], " após a transferência"],
+  "6c296fe688b3c67d": "Excluir o pipeline?",
+  "5c55d40b25eae703": "Excluir",
+  "125579f9a9f93016": "Não foi possível excluir o pipeline",
+  "3245c3d5a462059a": ["Editar ", ["name"]],
+  "c838407958b030ac": "Editar",
+  "263a68303cccdf1c": ["Ações de ", ["name"]],
+  "8bccadfd4cdcd277": "Conecte um ambiente que suporte pipelines, ou atualize o servidor dele, para criar um.",
+  "7010528119a8e8ed": "Este pipeline não existe mais.",
+  "34e8e102b661e145": "Este ambiente está desconectado ou não suporta pipelines. Reconecte antes de salvar.",
+  "ea782d064dc38162": [
+    "All steps run in the same workspace, one after another. Each prompt template can use",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " (the text you start the pipeline with),",
+    " ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " and ",
+    {
+      "i": 3,
+      "v": "v"
+    },
+    "."
+  ],
+  "4ebad3a0708124a9": "Skills",
+  "75cc0cb840c0b2c3": "Template de prompt",
+  "714f96591220a12f": "Pausar antes desta etapa",
+  "9e5bcb5fa1af931c": "Compactar após a transferência",
+  "f810afe8a63a1b8c": "Este servidor ainda não suporta pipelines. Atualize-o para usá-los.",
+  "199145c6a44dbf64": "Carregando pipelines…",
+  "7d0982e123664637": "Ainda não há pipelines.",
   "e98b74aba820f414": "Agrupar por repositório",
   "ce4805a94237702f": "Repositórios correspondentes aparecem como um único projeto.",
   "fb8cee9666e6d0f8": "Agrupar por caminho do repositório",
@@ -9763,13 +10149,8 @@
   "0b1a5063ffd91314": "Valores, separados por vírgula",
   "3bcdb4aa83c99ebf": "Valor",
   "ef53234e7822c472": "Conecte um ambiente para ver e criar tarefas agendadas.",
-  "88811154ed734369": "Nenhum ambiente corresponde a estes filtros. Altere o filtro acima.",
   "a4a6198c6841fb28": "Salvando tarefa",
   "2b79cc41a1d0bc6a": "Aguarde a tarefa terminar de salvar antes de sair.",
-  "1019f7f4e0084b01": "Descartar alterações?",
-  "93ba9bd4e6aea7c1": "Suas alterações não salvas serão perdidas.",
-  "30276660969a337e": "Continuar editando",
-  "a96c8598ac960564": "Descartar alterações",
   "ca125bcb6f054c11": "Conecte um ambiente para criar uma tarefa agendada.",
   "6736b8861264ef69": "Nenhum ambiente corresponde aos filtros atuais. Altere os filtros para criar uma tarefa.",
   "cc10e21581cfcf1b": "Limite de idade inválido",
@@ -9794,7 +10175,6 @@
   "fcfef3208e148d3c": "Verificar issues",
   "0311ab4e64a48fbf": "Contexto",
   "614cb7779d6932a5": "Nenhum projeto disponível",
-  "a24d19fb446705f6": "Nenhum modelo disponível",
   "2103f4975328c00d": "Cada execução inicia uma nova thread.",
   "afe23b12c7029da3": "As execuções continuam uma única conversa. A primeira execução inicia a thread. Excluí-la também exclui esta tarefa.",
   "7727e51950850a6e": "As execuções continuam uma única conversa. Excluí-la também exclui esta tarefa.",
@@ -9828,7 +10208,6 @@
   "c5e83111413c49b7": "Minutos entre execuções",
   "c1f15438a2629bc7": "Ativada",
   "6fd2a4b4beb6fdc4": "Tarefa ativada",
-  "bfea440b9c1f4c9d": "Salvar alterações",
   "732147fca729ea83": "Criar tarefa",
   "97bbd19475dc182c": [
     "O prompt pode usar ",
@@ -10090,6 +10469,8 @@
   "0c642bfe7530bfda": "Quando você pede, vê um breve relatório e o envia se aprovar.",
   "7649181bd2173f19": "Automático",
   "1c3550ca6f3e631a": "Os agentes também relatam por conta própria os problemas que encontram no T3 Code.",
+  "370fd16685755f55": "Marcar threads como possivelmente travadas após",
+  "16e8c4831b2f5382": "Uma thread cujo último turno terminou enquanto o trabalho em segundo plano continuou em execução por esse tempo aparece em Possivelmente travada. O acompanhamento de pull requests nunca conta. 0 desativa.",
   "c8c52fccfab3ed12": "Dias inativos",
   "bd1801b4c1402c9f": "Os padrões de conclusão automática diferem",
   "a39859173ceced06": "Agrupa as threads em andamento e em monitoramento em uma seção Trabalhando. Elas voltam ao topo da lista quando precisam de você. Enquanto isso estiver ativado, as threads ativas são ordenadas por tempo e não podem ser movidas.",
@@ -10793,6 +11174,19 @@
     ["owner"],
     " ou remova-a do rascunho."
   ],
+  "90f0335196a4ee36": "Pipeline indisponível",
+  "807ff809ab622aa9": "Este pipeline não está disponível na máquina conectada. Escolha outro pipeline ou Sem pipeline.",
+  "903713a09c93122a": "Reconecte-se à máquina para iniciar um pipeline ou escolha Sem pipeline.",
+  "056cbd4decd6db9b": "Pipelines aceitam apenas texto",
+  "e79a675f9918ef25": "Este servidor aceita apenas texto em pipelines. Atualize o T3 Code nele para anexar arquivos ou remova os anexos e o contexto.",
+  "70f8fe3cf6db6c41": "Pipelines não podem começar a partir de um pull request",
+  "0ee15eedf10efbc8": "Escolha um branch em vez de um pull request para iniciar um pipeline.",
+  "6aa9290b92d074a1": "Não foi possível enviar os anexos",
+  "6977f360fad09092": "Uma imagem não foi enviada ao servidor.",
+  "25d28e3c8809987a": "Não foi possível iniciar o pipeline",
+  "ed0c251300043946": "Não foi possível iniciar a execução do pipeline.",
+  "39dc57efd22eff02": "Pipeline iniciado",
+  "0276d7d2ca4ab15c": "A execução aparecerá na sua lista de threads em breve.",
   "355c1fda8a1cc178": "Não foi possível enfileirar a tarefa",
   "5ed58f4bd714f5b2": "Não foi possível salvar a tarefa na caixa de saída.",
   "7787148f1b8bc2dd": "Aguarde a clonagem do projeto terminar.",
@@ -10802,6 +11196,9 @@
   "90f531e74be9f1ea": ["O que vamos construir em ", ["project"], "?"],
   "e6c73e602ae27cbf": "Abre o seletor de projetos",
   "55c1f1fbda09abfe": ["Projeto: ", ["project"]],
+  "30ef54990a253d28": "Pipeline selecionado",
+  "a5fd85b1b623ba73": "Sem pipeline",
+  "13960596f7a6c85e": "Pipeline: nenhum",
   "38b8880647a409b9": "Muda para um novo worktree",
   "7c5f3c52380bc996": "Muda para o checkout atual",
   "53d01f19a9e8e793": "Escolhe os repositórios que o novo worktree contém",
@@ -10931,6 +11328,99 @@
   },
   "a5ab121035166e53": "Preencha as respostas pendentes",
   "545e67cafc32dc6b": "Esta conexão não pode enviar respostas.",
+  "03f9ee0490528717": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          "Feedback is ",
+          ["excess"],
+          " character over the ",
+          ["limit"],
+          "-character limit. Shorten it before sending."
+        ],
+        "other": [
+          "Feedback is ",
+          ["excess"],
+          " characters over the ",
+          ["limit"],
+          "-character limit. Shorten it before sending."
+        ]
+      }
+    ]
+  ],
+  "181d8fbcd9b44621": "Não foi possível enviar o feedback",
+  "6c31bb19bccb685a": "Você não pode enviar mensagens para este pipeline.",
+  "1a15e3a79d2a9a23": "Feedback enviado",
+  "8a3b2b5faee96216": [
+    ["step"],
+    " está revisando o próprio trabalho. Depois, as etapas seguintes refazem o delas."
+  ],
+  "1c9b7e94746b8384": "Abrir etapa",
+  "9591df8eac563cc8": "Enviar feedback",
+  "22056a64cd335714": "Cancelar feedback",
+  "616b808061f76b56": "Enviar",
+  "0f45a94d1e5bf59b": "Carregando o pipeline…",
+  "b57308b82592ebdd": "Feedback",
+  "f37060b3ad39d329": "O que deve mudar?",
+  "783402a2acbe5715": "O coordenador decide",
+  "230919de00f17f04": "O coordenador escolhe qual etapa revisar.",
+  "131ec10d645a6b66": "Citação",
+  "59d19cf027794f10": [
+    "To step ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
+  "d77b08435ad26753": "Seu feedback",
+  "56a6cea252256bc1": "Enviar para",
+  "b4d0ec39174cd45b": "As etapas seguintes refazem o trabalho após este feedback. Uma etapa seguinte em execução é parada.",
+  "36ea0935f84c316c": "Aguardando",
+  "75aec1dd0c685b40": "Precisa de atenção",
+  "4d95cc43e6fe513b": ["Etapa ", ["number"], "/", ["total"]],
+  "2a4d8ef630feeac3": "Mostrar as etapas do pipeline",
+  "20654aab8d0c26d0": "Continuar",
+  "8a2c9613dd56bd10": ["Executa ", ["name"]],
+  "9c174cc5a6d08aee": "Não foi possível continuar o pipeline",
+  "7bfaef17e62587d4": "Tentar etapa novamente",
+  "1518e5cfcac600ae": ["Executa ", ["name"], " novamente"],
+  "5752f07b346736df": "Não foi possível tentar a etapa novamente",
+  "21ef54c9ca91c869": ["Tentar ", ["name"], " novamente"],
+  "a9a5851a675e2546": "Tentar novamente desde o início da etapa desfaz as alterações de arquivos desta etapa e depois a executa novamente. Os commits permanecem no branch.",
+  "ffae7a93970e25d9": "Tentar novamente desde o início da etapa",
+  "81b5e062c0892483": "Tentar novamente com os arquivos atuais",
+  "b02499a1c61b9a66": "Cancelar",
+  "d0f4286a4f3e5549": "Pular etapa",
+  "3e69afde4417760e": ["Avança sem executar ", ["name"]],
+  "494aca1a47fe8531": "Não foi possível pular a etapa",
+  "653d4c0672c71cf7": "Cancelar execução",
+  "bbc2a9fbc8d82fe6": "Cancelar este pipeline?",
+  "1faff748b269f37f": "A etapa atual é parada e as etapas restantes não serão executadas. As etapas concluídas mantêm suas threads.",
+  "d5a57aa645485471": "Continuar executando",
+  "296556b6d809532b": "Não foi possível cancelar o pipeline",
+  "267faac4998663c8": "Não foi possível atualizar o pipeline",
+  "7d258664a6f62f98": "Recolher o prompt inicial",
+  "351aa06e597cdc65": "Expandir o prompt inicial",
+  "2b70fd8b64d43b4d": "Sem transferência",
+  "8d6c7105cc042170": ["Tentativa ", ["attempt"]],
+  "4047e7ef7852e49c": ["Abrir a thread de ", ["name"]],
+  "83b49ece734e891b": "Recolher a saída",
+  "099cc59edc817b2d": "Expandir a saída",
+  "0d0ebe731397aaf5": "Saída",
+  "c7df13c37e65b02f": "Prévia da saída",
+  "3bf6f6b7997aafba": ["As etapas seguintes refazem o trabalho depois de ", ["name"]],
+  "1a99b32c3c53d497": ["Pausar antes de ", ["name"]],
+  "36f8f764f04b68ed": ["Pipeline · etapa ", ["number"], "/", ["total"]],
+  "af183b0aac8d2961": "Coordenador",
+  "4dd190aca447c2e7": "O coordenador respondeu",
+  "dabbb68878b90af2": "Converse com o coordenador do pipeline",
+  "55e87b9db375bc3b": "Open",
+  "5112731a778f3eb0": "Abrir pipeline",
+  "2fcf7d972977aab2": "Prompt inicial",
+  "346a631821a181ae": "Aguardando sua resposta nesta etapa",
+  "ebd7588e0a661ef9": "Feedback",
   "870b48c4ace8376f": ["Clone de ", ["name"], " cancelado"],
   "0d56a11efaf66ce6": ["Falha ao clonar ", ["name"]],
   "24072b0c95f5549b": [
@@ -11092,9 +11582,11 @@
   "3dc87739c7bec663": "Não foi possível editar a mensagem",
   "38a21c63de1daf72": "Não foi possível adicionar a citação",
   "ec3d4812e6db0664": "Esta citação deixa a mensagem longa demais para enviar. Encurte o rascunho ou selecione menos texto.",
+  "a837cdb0e52e5799": "Não foi possível exibir o pipeline",
   "2d70e3b344c65591": "Não foi possível exibir a conversa",
   "84f4cf2931251360": "Envie um feedback para recusar esta solicitação",
   "071b8c1c6ac06f60": "Envie uma mensagem para recusar e redirecionar o agente",
+  "4cf9f622f256004d": "Pasta de trabalho ausente",
   "3931dd33281646aa": "Iniciando a tarefa…",
   "1e4799a24780496c": "Copiar link do prompt",
   "c8b554791f39f200": [["title"], " ", ["before"], " → ", ["after"], " tokens"],
@@ -11455,6 +11947,16 @@
   ],
   "ad759f5617a56aad": "A thread dele ainda não está disponível",
   "2a61b633ec5035a5": "Nenhum agente ainda",
+  "16b4c53c12aac779": "Escolher pasta",
+  "73ec94623d406aa9": "Continuar sem projeto",
+  "82bae19370780d87": "Verificar novamente",
+  "498701a5b08b60f0": "Mover conversa para projeto",
+  "fcd156036dc2d6e9": "Não foi possível alterar o espaço de trabalho.",
+  "6984eaf8ef935d1e": "Mover conversa",
+  "0ee67c40e79362f8": "Pasta de trabalho ausente",
+  "2df76011417604dd": "Esta conversa continuará em uma pasta vazia. O histórico permanece aqui.",
+  "9ed416604a3e6a5f": "O histórico da conversa é mantido. Os arquivos ficam na pasta atual.",
+  "6837963e9a802a65": "Pasta atual",
   "d78f456d2f703d4b": ["Retoma ", ["date"], "."],
   "d9bd02973d2041d5": ["Redefinido em ", ["date"], "."],
   "08dda9f2f412fd4b": ["Redefine ", ["date"], "."],
@@ -11568,6 +12070,7 @@
   "eaea9892f463184a": "Aprovação",
   "6e1d559a3856612e": "Resposta",
   "9c1bd163f5d267d7": "Pedido",
+  "52526cf71920963d": "Possivelmente travada",
   "f2c2d92538d121a6": "Falhou",
   "9a8534c8e2ca9b28": "Limitada",
   "52faf41995975ee3": "Pronta",
@@ -11589,6 +12092,19 @@
   ],
   "ef26178bd63b5b75": "Recolhe as threads em andamento.",
   "59f956b4745a8a17": "Expande as threads em andamento.",
+  "f7e1f745aa6d2f27": "Possivelmente travada",
+  "d97efbb9384324f0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " possibly stuck thread"],
+        "other": [["count"], " possibly stuck threads"]
+      }
+    ]
+  ],
+  "5ec88e5999a45808": "Recolhe as threads possivelmente travadas.",
+  "aad4a58b050cfb8e": "Expande as threads possivelmente travadas.",
   "e590a7ed65dffcee": [
     [
       "count",
@@ -11616,12 +12132,14 @@
   "e7de49df44a55333": "Descartar",
   "4eee0e126aaba815": "Dispensar notificação de despertar",
   "3b5b5a99c61ce092": "Despertou",
+  "2c1a9db4b5c138f6": "Ocultar as etapas do pipeline",
   "eb9aaa1c6dc69dd7": [["label"], " (", ["count"], ")"],
   "2901319785f41e37": ["Descartar ", ["title"]],
   "70989c70aca57392": "Não enviadas",
   "6ca37631ec036fbf": "Abre o rascunho no editor de nova tarefa. Deslize para a esquerda para descartar.",
   "2e185af8a72e4ed3": "Envia quando o ambiente se reconectar. Abre a tarefa para edição. Deslize para a esquerda para excluir.",
   "9391c14f43d2300f": "Aguardando sincronização",
+  "6cd87907aa27f980": [["label"], ", tentativa ", ["attempt"]],
   "9842880493c5d4b3": "Aguardando",
   "a64bf8a49e0b84ca": "Trabalhando",
   "9b51a3499fc09585": "Personalizado…",
@@ -11654,6 +12172,7 @@
   "b24786c2d168ef2b": "Abre a thread. Deslize para a esquerda para concluir e adiar.",
   "b457763e63509c34": ["Escolha até quando adiar ", ["title"]],
   "898d04352debc06e": "Abre a thread",
+  "fe3f31c14de7c45b": ["tentativa ", ["attempt"]],
   "a94f4f487f873c7c": "Rascunho",
   "79e1c2414afe8ab5": "Envia ao reconectar",
   "b0ee53f27b5d15c8": ["Nova thread em ", ["branch"]],
@@ -12167,7 +12686,6 @@
   "bb53c53d1ef3df5f": "Cancelar esta execução?",
   "0b82e56a1396f9d4": "Os agentes param e a execução não pode ser retomada.",
   "21237eb6b59ebd67": "Manter",
-  "653d4c0672c71cf7": "Cancelar execução",
   "74f297a7ce3240b7": "Não foi possível cancelar a execução",
   "bba28cfada090552": "Uma etapa falhou.",
   "c5b5baa12282ba8b": "Ela não pode continuar até que a versão do workflow seja registrada novamente.",
@@ -12475,6 +12993,8 @@
   "ff4857d648aecb3d": "Conectar",
   "15c195c21d74e854": [["scope"], " do ", ["tracker"], " para ", ["project"]],
   "08cbda46f4044edb": "Não vinculado",
+  "f582e6adf2947066": "Horas até uma thread ser marcada como possivelmente travada",
+  "74dc3956b380d314": "Off",
   "86d681e02962bb29": "Prompt",
   "386970de589b9a12": "O que o agente deve fazer a cada vez?",
   "3c6e7b02cb4c62de": "Prompt",
@@ -12798,21 +13318,5 @@
   "729aee320c60dae6": "Ocultar todas",
   "85e05be6a9ae3c23": "Zen",
   "9ef3a733ac26bb62": "Chamadas de ferramentas no chat",
-  "8d545d54c0a9e950": "Oculta os comandos, edições e pesquisas que os agentes executam. \"Ocultar bem-sucedidas\" mantém as falhas. Zen mostra só as respostas finais. Aprovações, perguntas e erros sempre aparecem.",
-  "37217296b2d03faf": "Mover para projeto…",
-  "3b89afbe41e33667": "Caminho da pasta",
-  "a2b6a9bf7a33afb7": "Alterar pasta do projeto",
-  "e7bd97e7e42f893c": "Escolher uma pasta de trabalho",
-  "39db243430e8a76e": "Usar pasta",
-  "4cf9f622f256004d": "Pasta de trabalho ausente",
-  "16b4c53c12aac779": "Escolher pasta",
-  "73ec94623d406aa9": "Continuar sem projeto",
-  "82bae19370780d87": "Verificar novamente",
-  "498701a5b08b60f0": "Mover conversa para projeto",
-  "fcd156036dc2d6e9": "Não foi possível alterar o espaço de trabalho.",
-  "6984eaf8ef935d1e": "Mover conversa",
-  "0ee67c40e79362f8": "Pasta de trabalho ausente",
-  "2df76011417604dd": "Esta conversa continuará em uma pasta vazia. O histórico permanece aqui.",
-  "9ed416604a3e6a5f": "O histórico da conversa é mantido. Os arquivos ficam na pasta atual.",
-  "6837963e9a802a65": "Pasta atual"
+  "8d545d54c0a9e950": "Oculta os comandos, edições e pesquisas que os agentes executam. \"Ocultar bem-sucedidas\" mantém as falhas. Zen mostra só as respostas finais. Aprovações, perguntas e erros sempre aparecem."
 }

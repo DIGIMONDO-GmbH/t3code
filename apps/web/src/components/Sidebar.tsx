@@ -1134,8 +1134,8 @@ function checkThreadOperations(
   if (canOperateThreads(threads, triage)) return true;
   toastManager.add({
     type: "error",
-    title: m(msg`Thread action unavailable`),
-    description: m(msg`This connection cannot change one or more selected threads.`),
+    title: m(msg("Thread action unavailable")),
+    description: m(msg("This connection cannot change one or more selected threads.")),
   });
   return false;
 }
@@ -1219,8 +1219,8 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
   const { copyToClipboard: copyBranchToClipboard } = useCopyToClipboard<{ branch: string }>({
     target: {
       target: "branch name",
-      unavailableMessage: msg`Clipboard API is unavailable while copying branch name.`,
-      failureMessage: msg`Failed to copy branch name to the clipboard.`,
+      unavailableMessage: msg("Clipboard API is unavailable while copying branch name."),
+      failureMessage: msg("Failed to copy branch name to the clipboard."),
     },
     onError: (error) => {
       toastManager.add(
@@ -3906,85 +3906,78 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                         : isCard
                           ? "card"
                           : "slim";
-                        const rowProps = (row: EnvironmentThreadShell, isStep: boolean) => {
-                          const key = scopedThreadKey(scopeThreadRef(row.environmentId, row.id));
-                          return {
-                            thread: row,
-                            layout: rowLayout,
-                            possiblyStuck: isShellPossiblyStuck(
-                              row,
-                              stuckClockOf(row.environmentId),
-                            ),
-                            // Steps follow their parent's section, so they offer no settle, snooze or pin of their own.
-                            settlementSupported: !isStep && serverConfigs.has(row.environmentId),
-                            snoozeSupported: !isStep && serverConfigs.has(row.environmentId),
-                            pinningSupported: !isStep && serverConfigs.has(row.environmentId),
-                            multiplePullRequestsSupported: serverConfigs.has(row.environmentId),
-                            isPinned: !isStep && row.pinnedAt != null,
-                            variantAction:
-                              section === "snoozed"
-                                ? ("unsnooze" as const)
-                                : section === "settled"
-                                  ? ("unsettle" as const)
-                                  : ("settle" as const),
-                            navigationParent: isStep ? threadKey : undefined,
-                            dropVerb:
-                              !isStep && dragState?.activeKey === key
-                                ? resolveSidebarDropVerb(dragState.activeSection, dragTargetSection)
-                                : null,
-                            dragOverPinned:
-                              !isStep &&
-                              dragState?.activeKey === key &&
-                              dragTargetSection === "pinned",
-                            sweepAction: actionSweep?.keys.has(key) ? actionSweep.action : null,
-                            snoozeWakeLabelText:
-                              !isStep && section === "snoozed" && row.snoozedUntil != null
-                                ? snoozeWakeLabel(
-                                    row.snoozedUntil,
-                                    { now: new Date().toISOString() },
-                                    messages,
-                                  )
-                                : null,
-                            stepLabel: isStep
-                              ? pipelineStepLabel(pipelineLiveRuns, row)
-                              : undefined,
-                            wokeAt: threadWokeAt(row, { now: snoozeNow }),
-                            isActive: routeRowThreadKey === key,
-                            revealRef: routeRowThreadKey === key ? revealActiveRow : undefined,
-                            isRouteThread: routeThreadKey === key,
-                            readOpensPullRequestsInRightPanel,
-                            jumpLabel: showJumpHints ? (jumpLabelByKey.get(key) ?? null) : null,
-                            environmentLabel: environmentLabelById.get(row.environmentId) ?? null,
-                            environmentMachine:
-                              environmentMachineById.get(row.environmentId) ?? ("server" as const),
-                            project:
-                              projectByKey.get(`${row.environmentId}:${row.projectId}`) ?? null,
-                            projectDisplayName:
-                              projectDisplayNameByKey.get(
-                                `${row.environmentId}:${row.projectId}`,
-                              ) ?? null,
-                            providerEntryByInstanceId:
-                              providerEntriesByEnvironment.get(row.environmentId) ??
-                              EMPTY_PROVIDER_ENTRIES,
-                            timestampFormat,
-                            onThreadClick: handleThreadClickStable,
-                            onThreadActivate: navigateToThread,
-                            onStartRename: startThreadRename,
-                            onRenameTitleChange: setRenamingTitle,
-                            onCommitRename: commitThreadRename,
-                            onCancelRename: cancelThreadRename,
-                            isRenaming: renamingThreadKey === key,
-                            renamingTitle: renamingThreadKey === key ? renamingTitle : "",
-                            onContextMenu: handleThreadContextMenu,
-                            onSettle: attemptSettleStable,
-                            onActionSweepStart: startActionSweep,
-                            onUnsettle: attemptUnsettle,
-                            onSnooze: attemptSnooze,
-                            onUnsnooze: attemptUnsnooze,
-                            onUnpin: attemptUnpin,
-                            onAcknowledgeWoke: acknowledgeWoke,
-                            onFileDropThreads: handleThreadFileDrop,
-                          };
+                      const rowProps = (row: EnvironmentThreadShell, isStep: boolean) => {
+                        const key = scopedThreadKey(scopeThreadRef(row.environmentId, row.id));
+                        return {
+                          thread: row,
+                          layout: rowLayout,
+                          possiblyStuck: isShellPossiblyStuck(row, stuckClockOf(row.environmentId)),
+                          // Steps follow their parent's section, so they offer no settle, snooze or pin of their own.
+                          settlementSupported: !isStep && serverConfigs.has(row.environmentId),
+                          snoozeSupported: !isStep && serverConfigs.has(row.environmentId),
+                          pinningSupported: !isStep && serverConfigs.has(row.environmentId),
+                          multiplePullRequestsSupported: serverConfigs.has(row.environmentId),
+                          isPinned: !isStep && row.pinnedAt != null,
+                          variantAction:
+                            section === "snoozed"
+                              ? ("unsnooze" as const)
+                              : section === "settled"
+                                ? ("unsettle" as const)
+                                : ("settle" as const),
+                          navigationParent: isStep ? threadKey : undefined,
+                          dropVerb:
+                            !isStep && dragState?.activeKey === key
+                              ? resolveSidebarDropVerb(dragState.activeSection, dragTargetSection)
+                              : null,
+                          dragOverPinned:
+                            !isStep &&
+                            dragState?.activeKey === key &&
+                            dragTargetSection === "pinned",
+                          sweepAction: actionSweep?.keys.has(key) ? actionSweep.action : null,
+                          snoozeWakeLabelText:
+                            !isStep && section === "snoozed" && row.snoozedUntil != null
+                              ? snoozeWakeLabel(
+                                  row.snoozedUntil,
+                                  { now: new Date().toISOString() },
+                                  messages,
+                                )
+                              : null,
+                          stepLabel: isStep ? pipelineStepLabel(pipelineLiveRuns, row) : undefined,
+                          wokeAt: threadWokeAt(row, { now: snoozeNow }),
+                          isActive: routeRowThreadKey === key,
+                          revealRef: routeRowThreadKey === key ? revealActiveRow : undefined,
+                          isRouteThread: routeThreadKey === key,
+                          readOpensPullRequestsInRightPanel,
+                          jumpLabel: showJumpHints ? (jumpLabelByKey.get(key) ?? null) : null,
+                          environmentLabel: environmentLabelById.get(row.environmentId) ?? null,
+                          environmentMachine:
+                            environmentMachineById.get(row.environmentId) ?? ("server" as const),
+                          project:
+                            projectByKey.get(`${row.environmentId}:${row.projectId}`) ?? null,
+                          projectDisplayName:
+                            projectDisplayNameByKey.get(`${row.environmentId}:${row.projectId}`) ??
+                            null,
+                          providerEntryByInstanceId:
+                            providerEntriesByEnvironment.get(row.environmentId) ??
+                            EMPTY_PROVIDER_ENTRIES,
+                          timestampFormat,
+                          onThreadClick: handleThreadClickStable,
+                          onThreadActivate: navigateToThread,
+                          onStartRename: startThreadRename,
+                          onRenameTitleChange: setRenamingTitle,
+                          onCommitRename: commitThreadRename,
+                          onCancelRename: cancelThreadRename,
+                          isRenaming: renamingThreadKey === key,
+                          renamingTitle: renamingThreadKey === key ? renamingTitle : "",
+                          onContextMenu: handleThreadContextMenu,
+                          onSettle: attemptSettleStable,
+                          onActionSweepStart: startActionSweep,
+                          onUnsettle: attemptUnsettle,
+                          onSnooze: attemptSnooze,
+                          onUnsnooze: attemptUnsnooze,
+                          onUnpin: attemptUnpin,
+                          onAcknowledgeWoke: acknowledgeWoke,
+                          onFileDropThreads: handleThreadFileDrop,
                         };
                       };
                       const steps = pipelineStepsByParentKey.get(threadKey);
@@ -4199,7 +4192,7 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
                               key="stuck-shelf-header"
                               marker="stuck-header"
                               className={cn(workingThreads.length === 0 && "mt-auto")}
-                              label={gt("Possibly stuck", { $context: "sidebar section" })}
+                              label={gt({ context: "sidebar section" })`Possibly stuck`}
                               count={stuckThreads.length}
                               toggle={{
                                 expanded: stuckShelfExpanded,
