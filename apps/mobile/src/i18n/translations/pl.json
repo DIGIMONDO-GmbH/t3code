@@ -223,6 +223,49 @@
   "883d489d2c10e9c0": ["Zaakceptowano dla ", ["machine"]],
   "9438f05ee269d191": "Odrzucono",
   "d507ee6caf81d7fd": "Zamknięto",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["zamknął to jako ", ["reason"]],
   "37e7b53aa3d58048": "zamknął to",
   "1dde5015333c008e": "otworzył to ponownie",
@@ -8597,6 +8640,17 @@
   "ab2bc227a65b87d3": "Wybierz inne środowisko albo utwórz nowe zadanie.",
   "2451a27fb2dd15e8": "Nie ma jeszcze wątków",
   "d9f2653c30769c69": "Utwórz zadanie, aby rozpocząć nową sesję kodowania.",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "6882a996f86c1b0f": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["and ", ["count"], " more"]
+      }
+    ]
+  ],
+  "cdb305d7c5065a39": "Wątek",
   "48fd5559566d388a": "Odrzuć powiadomienie",
   "0f504cbe523e5f00": "Do ustąpienia problemu",
   "51bc0e376d49308f": "1 godzina",
@@ -11291,7 +11345,6 @@
   "73c678900f43eb97": "Uruchomienia współdzielą jeden wątek, każde w świeżej sesji bez kontekstu wcześniejszych uruchomień. Pierwsze uruchomienie rozpoczyna wątek. Jego usunięcie usuwa też to zadanie.",
   "5e40373706a2f8cd": "Uruchomienia współdzielą jeden wątek, każde w świeżej sesji bez kontekstu wcześniejszych uruchomień. Usunięcie go usuwa też to zadanie.",
   "77a5ed2fca169850": "Uruchomienia trafiają do",
-  "cdb305d7c5065a39": "Wątek",
   "9d1b5fc49478c312": "Rozpoczęty przez pierwsze uruchomienie",
   "a7b5526677a20ae6": "Uruchom w",
   "40c306c1398a9180": "Checkout projektu",
@@ -11565,6 +11618,11 @@
   "2cbe9321e5d8acd4": "Automatycznie dokańczaj nieaktywne wątki",
   "330452831840724c": "We wszystkich środowiskach",
   "5c596848e31e0797": "Zastosuj domyślne automatyczne dokańczanie",
+  "aa0b0f6686698c7f": "Host capacity",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "e70e488b400ecb48": "Limit running turns",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
   "6274c9c302ffafc6": "Pasek boczny",
   "557a6e22489fb58d": "Sekcja robocza",
   "bd96d1be6b0a3e4e": "Nowe wątki",
@@ -11584,6 +11642,7 @@
   "16e8c4831b2f5382": "Wątek, w którym po zakończeniu ostatniej tury praca w tle trwa już tak długo, trafia do grupy Potencjalnie zawieszone. Obserwowanie pull requestów nigdy się nie liczy. 0 wyłącza tę funkcję.",
   "c8c52fccfab3ed12": "Dni bezczynności",
   "bd1801b4c1402c9f": "Domyślne automatyczne dokańczanie różni się",
+  "b6f4d6bdc8b20709": "Maximum running turns",
   "a39859173ceced06": "Składaj wątki robocze i monitorujące do Sekcji roboczej. Wracają na górę listy, gdy Cię potrzebują. Gdy to jest włączone, aktywne wątki są uporządkowane według czasu i nie można ich przenosić.",
   "3a260203f2c67208": "Raporty trafiają do zespołu T3. Raport, o który poprosisz, jest najpierw pokazywany Tobie w karcie, wraz ze zarysami ostatnich tur. Włącz tam Dołącz rozmowę, aby dodać wiadomości tur, których dotyczy raport.",
   "dd96626316161779": ["Pobrać ", ["model"], "?"],
@@ -11853,6 +11912,11 @@
   "c574c9ec59fa6145": "limity użycia",
   "0fd8b9a4441ca901": "automatyczne wznawianie",
   "4fa5f8de74277060": "zachowanie wątków",
+  "f2cb766e2d55b749": "host capacity",
+  "bb888bd0d817240b": "pace new turns",
+  "e3ba282534580e98": "host load",
+  "704cbb9bff536463": "limit running turns",
+  "e0c314f08b01696d": "maximum running turns",
   "4089d455429d86eb": "kontynuacje",
   "b20b211e83d282ce": "kolejka",
   "70e10e8240b25752": "steruj",
@@ -12974,15 +13038,18 @@
   "4fb2612d7b539d95": "Nie udało się wznowić kolejki",
   "509a461bc24d0107": "Załączniki",
   "a4a5a4c55a65e00d": ["Działania dla wiadomości w kolejce ", ["number"]],
+  "fcc33dabec2335ed": "Start now",
   "30acc752519ca54c": "Wyślij teraz",
   "d6b87a22ba495d54": "Edytuj",
   "7e1dfa006cfc266b": "Usuń",
   "88fd7892a67d9bac": "Otwiera tę wiadomość w composerze do edycji",
   "79dc8f0e03d92a29": "Edytowanie",
+  "f7462280eb0958cf": ["Start now, queued message ", ["number"]],
   "b5e9dcc6e500bf20": ["Wyślij teraz, wiadomość w kolejce ", ["number"]],
   "9ebb6f7648b9bd30": "W kolejce",
   "2ef0a0cae25e2ffd": "Kolejka wstrzymana",
   "62180f6d3648fd2f": "Brak wiadomości czekających w tej kolejce.",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "Wyślij teraz",
   "93588122692ad0be": "Otwieranie wątku…",
   "9950fe1527269349": "Nie dodano środowiska",
@@ -13225,6 +13292,7 @@
   "eaea9892f463184a": "Zatwierdzenie",
   "6e1d559a3856612e": "Dane",
   "9c1bd163f5d267d7": "Żądanie",
+  "30f41c93c9685968": "Queued",
   "52526cf71920963d": "Potencjalnie zawieszone",
   "f2c2d92538d121a6": "Niepowodzenie",
   "9a8534c8e2ca9b28": "Ograniczone",
@@ -13401,6 +13469,7 @@
   "fb0dd04bced1d557": "Pokaż mniej",
   "44ac2acedecb3119": "Pokaż pełny skrypt",
   "24eea689f67a94a3": "Workflow uruchomiony",
+  "e5a415ec6e6134ad": "Queued",
   "9ee59ea32d0005e8": "Działa",
   "f138564b2bda6c10": "Czeka",
   "63cba75f47f3e20a": "Bezczynny",
@@ -14162,6 +14231,17 @@
   "e476c7992bc7bd3e": "Odzyskaj miejsce w bazie danych",
   "60edca873aeab5aa": "Te bazy danych wciąż zajmują miejsce zwolnione przez czyszczenie historii. Uruchom polecenie na każdej maszynie, aby je odzyskać. Uruchamia ono ponownie usługę w tle. Najpierw zamknij aplikację desktopową, jeśli to ona hostuje to środowisko.",
   "4bc26e3e2f357d11": [["size"], " GiB"],
+  "bd590b2ae12decb2": "Maximum running turns",
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
   "288deff2475e5b17": ["Trackery zgłoszeń · ", ["environment"]],
   "a7c420e54506ca34": "Trackery zgłoszeń",
   "4a2528bddfc4b083": "Żądanie nie powiodło się.",

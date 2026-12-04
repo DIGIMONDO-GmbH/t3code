@@ -182,6 +182,49 @@
   "883d489d2c10e9c0": [["machine"], "(으)로 이동 수락됨"],
   "9438f05ee269d191": "거부됨",
   "d507ee6caf81d7fd": "닫힘",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": [["reason"], "(으)로 닫음"],
   "37e7b53aa3d58048": "닫음",
   "1dde5015333c008e": "다시 엶",
@@ -7164,6 +7207,17 @@
   "ab2bc227a65b87d3": "다른 환경을 선택하거나 새 작업을 만드세요.",
   "2451a27fb2dd15e8": "아직 스레드가 없습니다",
   "d9f2653c30769c69": "새 코딩 세션을 시작하려면 작업을 만드세요.",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "6882a996f86c1b0f": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["and ", ["count"], " more"]
+      }
+    ]
+  ],
+  "cdb305d7c5065a39": "스레드",
   "48fd5559566d388a": "알림 닫기",
   "0f504cbe523e5f00": "해소될 때까지",
   "51bc0e376d49308f": "1시간",
@@ -9639,7 +9693,6 @@
   "73c678900f43eb97": "실행이 하나의 스레드를 공유하며, 매번 이전 실행의 컨텍스트 없이 새 세션으로 진행됩니다. 첫 실행에서 스레드를 시작합니다. 스레드를 삭제하면 이 작업도 삭제됩니다.",
   "5e40373706a2f8cd": "실행이 하나의 스레드를 공유하며, 매번 이전 실행의 컨텍스트 없이 새 세션으로 진행됩니다. 스레드를 삭제하면 이 작업도 삭제됩니다.",
   "77a5ed2fca169850": "실행 대상",
-  "cdb305d7c5065a39": "스레드",
   "9d1b5fc49478c312": "첫 실행에서 시작됨",
   "a7b5526677a20ae6": "실행 위치",
   "40c306c1398a9180": "프로젝트 체크아웃",
@@ -9911,6 +9964,11 @@
   "2cbe9321e5d8acd4": "비활성 스레드 자동 정리",
   "330452831840724c": "여러 환경에 걸쳐",
   "5c596848e31e0797": "자동 정리 기본값 적용",
+  "aa0b0f6686698c7f": "Host capacity",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "e70e488b400ecb48": "Limit running turns",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
   "6274c9c302ffafc6": "사이드바",
   "557a6e22489fb58d": "작업 중 섹션",
   "bd96d1be6b0a3e4e": "새 스레드",
@@ -9930,6 +9988,7 @@
   "16e8c4831b2f5382": "마지막 턴이 끝난 뒤에도 백그라운드 작업이 이만큼 계속 실행된 스레드는 멈춤 의심에 표시됩니다. 풀 리퀘스트 지켜보기는 포함되지 않습니다. 0이면 꺼집니다.",
   "c8c52fccfab3ed12": "비활성 일수",
   "bd1801b4c1402c9f": "자동 정리 기본값이 서로 다릅니다",
+  "b6f4d6bdc8b20709": "Maximum running turns",
   "a39859173ceced06": "작업 중이거나 모니터링 중인 스레드를 작업 중 섹션으로 접어 둡니다. 응답이 필요해지면 목록 맨 위로 다시 올라옵니다. 켜져 있는 동안 활성 스레드는 시간순으로 정렬되며 이동할 수 없습니다.",
   "3a260203f2c67208": "보고서는 T3 팀에 전송됩니다. 요청한 보고서는 최근 턴의 개요와 함께 먼저 카드로 표시됩니다. 보고서와 관련된 턴의 메시지 본문을 추가하려면 카드에서 '대화 포함'을 켜세요.",
   "dd96626316161779": [["model"], "을(를) 다운로드할까요?"],
@@ -10174,6 +10233,11 @@
   "c574c9ec59fa6145": "사용량 한도",
   "0fd8b9a4441ca901": "자동 재개",
   "4fa5f8de74277060": "스레드 동작",
+  "f2cb766e2d55b749": "host capacity",
+  "bb888bd0d817240b": "pace new turns",
+  "e3ba282534580e98": "host load",
+  "704cbb9bff536463": "limit running turns",
+  "e0c314f08b01696d": "maximum running turns",
   "4089d455429d86eb": "후속 메시지",
   "b20b211e83d282ce": "대기열",
   "70e10e8240b25752": "방향 조정",
@@ -11240,15 +11304,18 @@
   "4fb2612d7b539d95": "대기열을 재개할 수 없습니다",
   "509a461bc24d0107": "첨부 파일",
   "a4a5a4c55a65e00d": ["대기 메시지 ", ["number"], " 작업"],
+  "fcc33dabec2335ed": "Start now",
   "30acc752519ca54c": "지금 보내기",
   "d6b87a22ba495d54": "편집",
   "7e1dfa006cfc266b": "제거",
   "88fd7892a67d9bac": "이 메시지를 입력창에서 열어 편집합니다",
   "79dc8f0e03d92a29": "편집 중",
+  "f7462280eb0958cf": ["Start now, queued message ", ["number"]],
   "b5e9dcc6e500bf20": ["지금 보내기, 대기 메시지 ", ["number"]],
   "9ebb6f7648b9bd30": "대기 중",
   "2ef0a0cae25e2ffd": "대기열 일시 중지됨",
   "62180f6d3648fd2f": "이 대기열에 대기 중인 메시지가 없습니다.",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "지금 보내기",
   "93588122692ad0be": "스레드 여는 중…",
   "9950fe1527269349": "환경이 추가되지 않음",
@@ -11470,6 +11537,7 @@
   "eaea9892f463184a": "승인",
   "6e1d559a3856612e": "입력",
   "9c1bd163f5d267d7": "요청",
+  "30f41c93c9685968": "Queued",
   "52526cf71920963d": "멈춤 의심",
   "f2c2d92538d121a6": "실패",
   "9a8534c8e2ca9b28": "한도 도달",
@@ -11631,6 +11699,7 @@
   "fb0dd04bced1d557": "간략히 보기",
   "44ac2acedecb3119": "전체 스크립트 표시",
   "24eea689f67a94a3": "워크플로 시작됨",
+  "e5a415ec6e6134ad": "Queued",
   "9ee59ea32d0005e8": "작업 중",
   "f138564b2bda6c10": "대기 중",
   "63cba75f47f3e20a": "유휴",
@@ -12335,6 +12404,17 @@
   "e476c7992bc7bd3e": "데이터베이스 공간 회수",
   "60edca873aeab5aa": "이 데이터베이스에는 기록 정리로 확보된 공간이 아직 남아 있습니다. 각 머신에서 명령을 실행해 공간을 회수하세요. 백그라운드 서비스가 다시 시작됩니다. 데스크톱 앱이 환경을 호스팅한다면 먼저 앱을 종료하세요.",
   "4bc26e3e2f357d11": [["size"], "GiB"],
+  "bd590b2ae12decb2": "Maximum running turns",
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
   "288deff2475e5b17": ["이슈 트래커 · ", ["environment"]],
   "a7c420e54506ca34": "이슈 트래커",
   "4a2528bddfc4b083": "요청에 실패했습니다.",

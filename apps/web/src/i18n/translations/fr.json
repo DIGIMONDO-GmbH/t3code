@@ -215,6 +215,49 @@
   "883d489d2c10e9c0": ["Accepté pour ", ["machine"]],
   "9438f05ee269d191": "Refusé",
   "d507ee6caf81d7fd": "Fermé",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["a fermé ce ticket comme ", ["reason"]],
   "37e7b53aa3d58048": "a fermé ce ticket",
   "1dde5015333c008e": "a rouvert ce ticket",
@@ -7973,6 +8016,7 @@
   "81637e5d81ca080e": "Connexion",
   "290697130e4e1406": "Reconnexion",
   "63017a5a1c6eb4e8": "Hors ligne",
+  "5fd3e9d8430ef53c": "Queued",
   "6268469827bc3657": "Plan prêt",
   "1afc6188772d29dd": "Impossible de reporter le fil",
   "feb74aaaa671c005": "Cette heure de report est passée. Choisissez-en une autre.",
@@ -10603,6 +10647,7 @@
   ],
   "5d10a3131a8d5949": "Automatisation",
   "5582011065039481": "Agent",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "Envoyer maintenant",
   "0a390286be34ef82": "Enregistrement",
   "aa48b4d278b7fae5": "Modification dans la zone de saisie",
@@ -19466,7 +19511,12 @@
   "921adb918d97c345": ["Seront réinitialisés : ", ["settings"], "."],
   "ca14743711c0ef6a": "Impossible de restaurer les paramètres du thème",
   "f582e6adf2947066": "Heures avant qu’un fil soit marqué comme peut-être bloqué",
-  "6fe6f36c8f891637": "Jours d’inactivité avant la clôture automatique",
+  "aa0b0f6686698c7f": "Host capacity",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
+  "e70e488b400ecb48": "Limit running turns",
+  "bd590b2ae12decb2": "Maximum running turns",
   "6274c9c302ffafc6": "Barre latérale",
   "d3fcfd3978110b84": "Réinitialiser le regroupement des projets à la valeur par défaut",
   "dc07aa37cbf0c321": "Regroupement des projets",
@@ -19571,6 +19621,7 @@
   "b15891e39aabdcdc": "Les fils de la barre latérale sans activité pendant cette durée sont clos automatiquement.",
   "f04a742044ab187f": "Réinitialiser la clôture automatique à la valeur par défaut",
   "35529621835469c0": "Toute nouvelle activité rouvre automatiquement un fil clos.",
+  "6fe6f36c8f891637": "Jours d’inactivité avant la clôture automatique",
   "a615ef88ebb1a9d0": "L’inactivité ne clôt pas les fils qui ont une pull request. La fusion et la fermeture le font toujours.",
   "2817cd8f9d90912d": "Génération de texte",
   "2853fd05d87932f7": "Pour les titres des fils et les autres textes générés. La gestion de versions a son propre paramètre. Les générateurs de texte des Fournisseurs apparaissent aussi ici.",
@@ -21458,6 +21509,9 @@
   "97159b8f9c3349a4": "utilisation quota limite de débit réinitialisation récupérer continuer",
   "e31c9644c2ed7106": "Marquer les fils comme peut-être bloqués après",
   "056fc5657820d5a4": "inactif bloqué coincé travail arrière-plan heures surveiller serveur dev barre latérale groupe",
+  "48d2a7f5ef1c224e": "host capacity memory cpu busy throttle admission queue",
+  "6929d0e8bd340366": "host capacity concurrent parallel agents maximum cap queue waiting",
+  "35790b6951dd1e35": "host capacity concurrent parallel agents cap number",
   "cac7d70a0cd22347": "masquer regrouper en cours surveillance fils boîte de réception barre latérale étagère",
   "743dda5e37bdd614": "bêta dossiers arborescence de projets barre latérale classique",
   "43eeee8c6cc810b8": "bêta barre latérale classique lignes de dossier multiligne branche détails pull request",
@@ -21720,6 +21774,9 @@
   "975137f883225ea8": "Seuls des dossiers peuvent être ajoutés comme projets",
   "b1334089f58d4000": "Déposez des fichiers sur un fil pour les joindre.",
   "ba96aa0a018ba351": "Déposez des dossiers pour ajouter des projets",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "b429d5d1680cba1b": "Start one now from its thread.",
+  "63bd3f1fc9341e05": [["reason"], ". Start one now from its thread."],
   "48fd5559566d388a": "Masquer l’avis",
   "8331636ba4228be0": [["agent"], " (partagé)"],
   "c153f5c952ec25fd": [["count"], " machines demandent votre attention"],
@@ -21793,6 +21850,7 @@
   "9d97a7f9e1151ede": "Objectif",
   "a64bf8a49e0b84ca": "En cours",
   "52526cf71920963d": "Peut-être bloqué",
+  "14782389558c1286": "Queued",
   "9842880493c5d4b3": "En attente",
   "4e36ecfa529e06a6": "Approbation",
   "853f8ef3cf7eddc8": "Réponse",

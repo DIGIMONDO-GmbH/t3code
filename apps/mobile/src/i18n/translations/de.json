@@ -215,6 +215,49 @@
   "883d489d2c10e9c0": ["Für ", ["machine"], " angenommen"],
   "9438f05ee269d191": "Abgelehnt",
   "d507ee6caf81d7fd": "Geschlossen",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["hat dies als ", ["reason"], " geschlossen"],
   "37e7b53aa3d58048": "hat dies geschlossen",
   "1dde5015333c008e": "hat dies wieder geöffnet",
@@ -7801,6 +7844,17 @@
   "ab2bc227a65b87d3": "Wähle eine andere Umgebung oder erstelle eine neue Aufgabe.",
   "2451a27fb2dd15e8": "Noch keine Threads",
   "d9f2653c30769c69": "Erstelle eine Aufgabe, um eine neue Coding-Sitzung zu starten.",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "6882a996f86c1b0f": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["and ", ["count"], " more"]
+      }
+    ]
+  ],
+  "cdb305d7c5065a39": "Thread",
   "48fd5559566d388a": "Hinweis ausblenden",
   "0f504cbe523e5f00": "Bis es behoben ist",
   "51bc0e376d49308f": "1 Stunde",
@@ -10337,7 +10391,6 @@
   "73c678900f43eb97": "Ausführungen teilen sich einen Thread, jeweils in einer neuen Sitzung ohne den Kontext früherer Ausführungen. Die erste Ausführung startet den Thread. Beim Löschen des Threads wird auch diese Aufgabe gelöscht.",
   "5e40373706a2f8cd": "Ausführungen teilen sich einen Thread, jeweils in einer neuen Sitzung ohne den Kontext früherer Ausführungen. Beim Löschen des Threads wird auch diese Aufgabe gelöscht.",
   "77a5ed2fca169850": "Ausführungen gehen an",
-  "cdb305d7c5065a39": "Thread",
   "9d1b5fc49478c312": "Wird bei der ersten Ausführung gestartet",
   "a7b5526677a20ae6": "Ausführen in",
   "40c306c1398a9180": "Projekt-Checkout",
@@ -10614,6 +10667,11 @@
   "2cbe9321e5d8acd4": "Inaktive Threads automatisch erledigen",
   "330452831840724c": "Umgebungsübergreifend",
   "5c596848e31e0797": "Standards für automatisches Erledigen anwenden",
+  "aa0b0f6686698c7f": "Host capacity",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "e70e488b400ecb48": "Limit running turns",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
   "6274c9c302ffafc6": "Seitenleiste",
   "557a6e22489fb58d": "Bereich „In Arbeit“",
   "bd96d1be6b0a3e4e": "Neue Threads",
@@ -10633,6 +10691,7 @@
   "16e8c4831b2f5382": "Ein Thread, dessen letzte Runde endete, während Hintergrundarbeit so lange weiterlief, wird unter „Hängt möglicherweise“ aufgeführt. Pull-Request-Überwachungen zählen nie. 0 schaltet es aus.",
   "c8c52fccfab3ed12": "Inaktive Tage",
   "bd1801b4c1402c9f": "Standards für automatisches Erledigen unterscheiden sich",
+  "b6f4d6bdc8b20709": "Maximum running turns",
   "a39859173ceced06": "Laufende und überwachende Threads im Bereich „In Arbeit“ bündeln. Sie rücken in der Liste wieder nach oben, sobald sie dich brauchen. Solange das aktiv ist, werden aktive Threads nach Zeit sortiert und können nicht verschoben werden.",
   "3a260203f2c67208": "Berichte gehen an das T3-Team. Ein von dir angeforderter Bericht wird dir zuerst in einer Karte mit einer Übersicht der letzten Runden angezeigt. Aktiviere dort „Unterhaltung mitsenden“, um die Nachrichten der Runden hinzuzufügen, um die es im Bericht geht.",
   "dd96626316161779": [["model"], " herunterladen?"],
@@ -10893,6 +10952,11 @@
   "c574c9ec59fa6145": "nutzungslimits",
   "0fd8b9a4441ca901": "automatisch fortsetzen",
   "4fa5f8de74277060": "thread-verhalten",
+  "f2cb766e2d55b749": "host capacity",
+  "bb888bd0d817240b": "pace new turns",
+  "e3ba282534580e98": "host load",
+  "704cbb9bff536463": "limit running turns",
+  "e0c314f08b01696d": "maximum running turns",
   "4089d455429d86eb": "folgenachrichten",
   "b20b211e83d282ce": "warteschlange",
   "70e10e8240b25752": "umlenken",
@@ -12001,15 +12065,18 @@
   "4fb2612d7b539d95": "Warteschlange konnte nicht fortgesetzt werden",
   "509a461bc24d0107": "Anhänge",
   "a4a5a4c55a65e00d": ["Aktionen für eingereihte Nachricht ", ["number"]],
+  "fcc33dabec2335ed": "Start now",
   "30acc752519ca54c": "Jetzt senden",
   "d6b87a22ba495d54": "Bearbeiten",
   "7e1dfa006cfc266b": "Entfernen",
   "88fd7892a67d9bac": "Öffnet diese Nachricht zum Bearbeiten im Eingabefeld",
   "79dc8f0e03d92a29": "Wird bearbeitet",
+  "f7462280eb0958cf": ["Start now, queued message ", ["number"]],
   "b5e9dcc6e500bf20": ["Jetzt senden, eingereihte Nachricht ", ["number"]],
   "9ebb6f7648b9bd30": "Eingereiht",
   "2ef0a0cae25e2ffd": "Warteschlange pausiert",
   "62180f6d3648fd2f": "Keine wartenden Nachrichten in dieser Warteschlange.",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "Jetzt senden",
   "93588122692ad0be": "Thread wird geöffnet…",
   "9950fe1527269349": "Umgebung nicht hinzugefügt",
@@ -12244,6 +12311,7 @@
   "eaea9892f463184a": "Genehmigung",
   "6e1d559a3856612e": "Eingabe",
   "9c1bd163f5d267d7": "Anfrage",
+  "30f41c93c9685968": "Queued",
   "52526cf71920963d": "Hängt möglicherweise",
   "f2c2d92538d121a6": "Fehlgeschlagen",
   "9a8534c8e2ca9b28": "Limitiert",
@@ -12410,6 +12478,7 @@
   "fb0dd04bced1d557": "Weniger anzeigen",
   "44ac2acedecb3119": "Vollständiges Skript anzeigen",
   "24eea689f67a94a3": "Workflow gestartet",
+  "e5a415ec6e6134ad": "Queued",
   "9ee59ea32d0005e8": "Arbeitet",
   "f138564b2bda6c10": "Wartet",
   "63cba75f47f3e20a": "Inaktiv",
@@ -13165,6 +13234,17 @@
   "e476c7992bc7bd3e": "Datenbankspeicher zurückgewinnen",
   "60edca873aeab5aa": "Diese Datenbanken belegen noch Speicher, der durch die Verlaufsbereinigung frei wurde. Führe den Befehl auf jedem Rechner aus, um ihn zurückzugewinnen. Dabei wird der Hintergrunddienst neu gestartet. Beende zuerst die Desktop-App, falls sie die Umgebung hostet.",
   "4bc26e3e2f357d11": [["size"], " GiB"],
+  "bd590b2ae12decb2": "Maximum running turns",
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
   "288deff2475e5b17": ["Issue-Tracker · ", ["environment"]],
   "a7c420e54506ca34": "Issue-Tracker",
   "4a2528bddfc4b083": "Die Anfrage ist fehlgeschlagen.",

@@ -215,6 +215,49 @@
   "883d489d2c10e9c0": ["Accepté pour ", ["machine"]],
   "9438f05ee269d191": "Refusé",
   "d507ee6caf81d7fd": "Fermé",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["a fermé ce ticket comme ", ["reason"]],
   "37e7b53aa3d58048": "a fermé ce ticket",
   "1dde5015333c008e": "a rouvert ce ticket",
@@ -7781,6 +7824,17 @@
   "ab2bc227a65b87d3": "Choisissez un autre environnement ou créez une nouvelle tâche.",
   "2451a27fb2dd15e8": "Aucun fil pour l’instant",
   "d9f2653c30769c69": "Créez une tâche pour démarrer une nouvelle session de code.",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "6882a996f86c1b0f": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["and ", ["count"], " more"]
+      }
+    ]
+  ],
+  "cdb305d7c5065a39": "Fil",
   "48fd5559566d388a": "Masquer l’avis",
   "0f504cbe523e5f00": "Jusqu’à résolution",
   "51bc0e376d49308f": "1 heure",
@@ -10371,7 +10425,6 @@
   "73c678900f43eb97": "Les exécutions partagent un même fil, chacune dans une nouvelle session sans le contexte des exécutions précédentes. La première exécution démarre le fil. Supprimer le fil supprime aussi cette tâche.",
   "5e40373706a2f8cd": "Les exécutions partagent un même fil, chacune dans une nouvelle session sans le contexte des exécutions précédentes. Supprimer le fil supprime aussi cette tâche.",
   "77a5ed2fca169850": "Les exécutions vont dans",
-  "cdb305d7c5065a39": "Fil",
   "9d1b5fc49478c312": "Démarré par la première exécution",
   "a7b5526677a20ae6": "Exécuter dans",
   "40c306c1398a9180": "Checkout du projet",
@@ -10648,6 +10701,11 @@
   "2cbe9321e5d8acd4": "Clore automatiquement les fils inactifs",
   "330452831840724c": "Entre environnements",
   "5c596848e31e0797": "Appliquer les valeurs par défaut de clôture automatique",
+  "aa0b0f6686698c7f": "Host capacity",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "e70e488b400ecb48": "Limit running turns",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
   "6274c9c302ffafc6": "Barre latérale",
   "557a6e22489fb58d": "Section En cours",
   "bd96d1be6b0a3e4e": "Nouveaux fils",
@@ -10667,6 +10725,7 @@
   "16e8c4831b2f5382": "Un fil dont le dernier tour s’est terminé alors que du travail en arrière-plan a continué aussi longtemps est listé sous Peut-être bloqué. La surveillance des pull requests ne compte jamais. 0 désactive cette option.",
   "c8c52fccfab3ed12": "Jours d’inactivité",
   "bd1801b4c1402c9f": "Les valeurs par défaut de clôture automatique diffèrent",
+  "b6f4d6bdc8b20709": "Maximum running turns",
   "a39859173ceced06": "Regroupe les fils en cours et en surveillance dans une section En cours. Ils reviennent en haut de la liste quand ils ont besoin de vous. Tant que l’option est activée, les fils actifs sont triés par date et ne peuvent pas être déplacés.",
   "3a260203f2c67208": "Les rapports sont envoyés à l'équipe T3. Un rapport demandé vous est d'abord présenté dans une carte, avec un résumé des derniers tours. Activez « Inclure la conversation » dans cette carte pour ajouter les messages des tours concernés par le rapport.",
   "dd96626316161779": ["Télécharger ", ["model"], " ?"],
@@ -10922,6 +10981,11 @@
   "c574c9ec59fa6145": "limites d’utilisation",
   "0fd8b9a4441ca901": "reprise automatique",
   "4fa5f8de74277060": "comportement des fils",
+  "f2cb766e2d55b749": "host capacity",
+  "bb888bd0d817240b": "pace new turns",
+  "e3ba282534580e98": "host load",
+  "704cbb9bff536463": "limit running turns",
+  "e0c314f08b01696d": "maximum running turns",
   "4089d455429d86eb": "relances",
   "b20b211e83d282ce": "file d’attente",
   "70e10e8240b25752": "réorienter",
@@ -12014,15 +12078,18 @@
   "4fb2612d7b539d95": "Impossible de reprendre la file d’attente",
   "509a461bc24d0107": "Pièces jointes",
   "a4a5a4c55a65e00d": ["Actions pour le message en file d’attente ", ["number"]],
+  "fcc33dabec2335ed": "Start now",
   "30acc752519ca54c": "Envoyer maintenant",
   "d6b87a22ba495d54": "Modifier",
   "7e1dfa006cfc266b": "Supprimer",
   "88fd7892a67d9bac": "Ouvre ce message dans la zone de saisie pour le modifier",
   "79dc8f0e03d92a29": "En cours de modification",
+  "f7462280eb0958cf": ["Start now, queued message ", ["number"]],
   "b5e9dcc6e500bf20": ["Envoyer maintenant le message en file d’attente ", ["number"]],
   "9ebb6f7648b9bd30": "En file d’attente",
   "2ef0a0cae25e2ffd": "File d’attente en pause",
   "62180f6d3648fd2f": "Aucun message en attente dans cette file.",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "Envoyer maintenant",
   "93588122692ad0be": "Ouverture du fil…",
   "9950fe1527269349": "Environnement non ajouté",
@@ -12257,6 +12324,7 @@
   "eaea9892f463184a": "Approbation",
   "6e1d559a3856612e": "Réponse",
   "9c1bd163f5d267d7": "Demande",
+  "30f41c93c9685968": "Queued",
   "52526cf71920963d": "Peut-être bloqué",
   "f2c2d92538d121a6": "Échec",
   "9a8534c8e2ca9b28": "Limité",
@@ -12423,6 +12491,7 @@
   "fb0dd04bced1d557": "Afficher moins",
   "44ac2acedecb3119": "Afficher le script complet",
   "24eea689f67a94a3": "Workflow démarré",
+  "e5a415ec6e6134ad": "Queued",
   "9ee59ea32d0005e8": "En cours",
   "f138564b2bda6c10": "En attente",
   "63cba75f47f3e20a": "Inactif",
@@ -13178,6 +13247,17 @@
   "e476c7992bc7bd3e": "Récupérer l’espace de la base de données",
   "60edca873aeab5aa": "Ces bases de données occupent encore l’espace libéré par le nettoyage de l’historique. Lancez la commande sur chaque machine pour le récupérer. Elle redémarre le service en arrière-plan. Quittez d’abord l’app de bureau si elle héberge l’environnement.",
   "4bc26e3e2f357d11": [["size"], " Gio"],
+  "bd590b2ae12decb2": "Maximum running turns",
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
   "288deff2475e5b17": ["Gestionnaires de tickets · ", ["environment"]],
   "a7c420e54506ca34": "Gestionnaires de tickets",
   "4a2528bddfc4b083": "La requête a échoué.",

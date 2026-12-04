@@ -206,6 +206,49 @@
   "883d489d2c10e9c0": ["Aceito para ", ["machine"]],
   "9438f05ee269d191": "Recusado",
   "d507ee6caf81d7fd": "Fechado",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["fechou esta issue como ", ["reason"]],
   "37e7b53aa3d58048": "fechou esta issue",
   "1dde5015333c008e": "reabriu esta issue",
@@ -7730,6 +7773,17 @@
   "ab2bc227a65b87d3": "Escolha outro ambiente ou crie uma nova tarefa.",
   "2451a27fb2dd15e8": "Nenhuma thread ainda",
   "d9f2653c30769c69": "Crie uma tarefa para iniciar uma nova sessão de programação.",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "6882a996f86c1b0f": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["and ", ["count"], " more"]
+      }
+    ]
+  ],
+  "cdb305d7c5065a39": "Thread",
   "48fd5559566d388a": "Dispensar aviso",
   "0f504cbe523e5f00": "Até resolver",
   "51bc0e376d49308f": "1 hora",
@@ -10320,7 +10374,6 @@
   "73c678900f43eb97": "As execuções compartilham uma thread, cada uma em uma sessão nova sem o contexto das execuções anteriores. A primeira execução inicia a thread. Excluí-la também exclui esta tarefa.",
   "5e40373706a2f8cd": "As execuções compartilham uma thread, cada uma em uma sessão nova sem o contexto das execuções anteriores. Excluí-la também exclui esta tarefa.",
   "77a5ed2fca169850": "As execuções vão para",
-  "cdb305d7c5065a39": "Thread",
   "9d1b5fc49478c312": "Iniciada pela primeira execução",
   "a7b5526677a20ae6": "Executar em",
   "40c306c1398a9180": "Checkout do projeto",
@@ -10594,6 +10647,11 @@
   "2cbe9321e5d8acd4": "Concluir automaticamente threads inativas",
   "330452831840724c": "Entre ambientes",
   "5c596848e31e0797": "Aplicar padrões de conclusão automática",
+  "aa0b0f6686698c7f": "Host capacity",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "e70e488b400ecb48": "Limit running turns",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
   "6274c9c302ffafc6": "Barra lateral",
   "557a6e22489fb58d": "Seção Trabalhando",
   "bd96d1be6b0a3e4e": "Novas threads",
@@ -10613,6 +10671,7 @@
   "16e8c4831b2f5382": "Uma thread cujo último turno terminou enquanto o trabalho em segundo plano continuou em execução por esse tempo aparece em Possivelmente travada. O acompanhamento de pull requests nunca conta. 0 desativa.",
   "c8c52fccfab3ed12": "Dias inativos",
   "bd1801b4c1402c9f": "Os padrões de conclusão automática diferem",
+  "b6f4d6bdc8b20709": "Maximum running turns",
   "a39859173ceced06": "Agrupa as threads em andamento e em monitoramento em uma seção Trabalhando. Elas voltam ao topo da lista quando precisam de você. Enquanto isso estiver ativado, as threads ativas são ordenadas por tempo e não podem ser movidas.",
   "3a260203f2c67208": "Os relatórios vão para a equipe do T3. Um relatório que você pede é mostrado primeiro para você em um cartão, com um resumo dos turnos recentes. Ative \"Incluir a conversa\" nele para adicionar as mensagens dos turnos de que o relatório trata.",
   "dd96626316161779": ["Baixar ", ["model"], "?"],
@@ -10872,6 +10931,11 @@
   "c574c9ec59fa6145": "limites de uso",
   "0fd8b9a4441ca901": "retomada automática",
   "4fa5f8de74277060": "comportamento das threads",
+  "f2cb766e2d55b749": "host capacity",
+  "bb888bd0d817240b": "pace new turns",
+  "e3ba282534580e98": "host load",
+  "704cbb9bff536463": "limit running turns",
+  "e0c314f08b01696d": "maximum running turns",
   "4089d455429d86eb": "mensagens de acompanhamento",
   "b20b211e83d282ce": "fila",
   "70e10e8240b25752": "direcionar",
@@ -11971,15 +12035,18 @@
   "4fb2612d7b539d95": "Não foi possível retomar a fila",
   "509a461bc24d0107": "Anexos",
   "a4a5a4c55a65e00d": ["Ações da mensagem da fila ", ["number"]],
+  "fcc33dabec2335ed": "Start now",
   "30acc752519ca54c": "Enviar agora",
   "d6b87a22ba495d54": "Editar",
   "7e1dfa006cfc266b": "Remover",
   "88fd7892a67d9bac": "Abre esta mensagem no editor de mensagens para edição",
   "79dc8f0e03d92a29": "Editando",
+  "f7462280eb0958cf": ["Start now, queued message ", ["number"]],
   "b5e9dcc6e500bf20": ["Enviar agora, mensagem da fila ", ["number"]],
   "9ebb6f7648b9bd30": "Na fila",
   "2ef0a0cae25e2ffd": "Fila pausada",
   "62180f6d3648fd2f": "Nenhuma mensagem aguardando nesta fila.",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "Enviar agora",
   "93588122692ad0be": "Abrindo thread…",
   "9950fe1527269349": "Ambiente não adicionado",
@@ -12209,6 +12276,7 @@
   "eaea9892f463184a": "Aprovação",
   "6e1d559a3856612e": "Resposta",
   "9c1bd163f5d267d7": "Pedido",
+  "30f41c93c9685968": "Queued",
   "52526cf71920963d": "Possivelmente travada",
   "f2c2d92538d121a6": "Falhou",
   "9a8534c8e2ca9b28": "Limitada",
@@ -12375,6 +12443,7 @@
   "fb0dd04bced1d557": "Mostrar menos",
   "44ac2acedecb3119": "Mostrar script completo",
   "24eea689f67a94a3": "Workflow iniciado",
+  "e5a415ec6e6134ad": "Queued",
   "9ee59ea32d0005e8": "Trabalhando",
   "f138564b2bda6c10": "Aguardando",
   "63cba75f47f3e20a": "Ocioso",
@@ -13129,6 +13198,17 @@
   "e476c7992bc7bd3e": "Recuperar espaço do banco de dados",
   "60edca873aeab5aa": "Estes bancos de dados ainda retêm o espaço liberado pela limpeza do histórico. Execute o comando em cada máquina para recuperá-lo. Isso reinicia o serviço em segundo plano. Feche o app desktop antes se ele hospedar o ambiente.",
   "4bc26e3e2f357d11": [["size"], " GiB"],
+  "bd590b2ae12decb2": "Maximum running turns",
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
   "288deff2475e5b17": ["Rastreadores de issues · ", ["environment"]],
   "a7c420e54506ca34": "Rastreadores de issues",
   "4a2528bddfc4b083": "A solicitação falhou.",

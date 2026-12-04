@@ -174,6 +174,49 @@
   "883d489d2c10e9c0": ["已接受，移至 ", ["machine"]],
   "9438f05ee269d191": "已拒绝",
   "d507ee6caf81d7fd": "已关闭",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["以“", ["reason"], "”关闭了此 issue"],
   "37e7b53aa3d58048": "关闭了此 issue",
   "1dde5015333c008e": "重新打开了此 issue",
@@ -6964,6 +7007,17 @@
   "ab2bc227a65b87d3": "请选择其他环境或创建新任务。",
   "2451a27fb2dd15e8": "暂无会话",
   "d9f2653c30769c69": "创建任务以开始新的编码会话。",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "6882a996f86c1b0f": [
+    [
+      "count",
+      "plural",
+      {
+        "other": ["and ", ["count"], " more"]
+      }
+    ]
+  ],
+  "cdb305d7c5065a39": "会话",
   "48fd5559566d388a": "关闭通知",
   "0f504cbe523e5f00": "直到恢复正常",
   "51bc0e376d49308f": "1 小时",
@@ -9384,7 +9438,6 @@
   "73c678900f43eb97": "多次运行共用一个会话，每次使用全新上下文，不带之前运行的内容。首次运行会启动会话。删除该会话也会删除此任务。",
   "5e40373706a2f8cd": "多次运行共用一个会话，每次使用全新上下文，不带之前运行的内容。删除该会话也会删除此任务。",
   "77a5ed2fca169850": "运行结果发送到",
-  "cdb305d7c5065a39": "会话",
   "9d1b5fc49478c312": "由首次运行创建",
   "a7b5526677a20ae6": "运行位置",
   "40c306c1398a9180": "项目工作副本",
@@ -9648,6 +9701,11 @@
   "2cbe9321e5d8acd4": "自动将不活跃的会话标为已搞定",
   "330452831840724c": "跨环境",
   "5c596848e31e0797": "应用自动搞定默认值",
+  "aa0b0f6686698c7f": "Host capacity",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "e70e488b400ecb48": "Limit running turns",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
   "6274c9c302ffafc6": "侧边栏",
   "557a6e22489fb58d": "运行中分组",
   "bd96d1be6b0a3e4e": "新会话",
@@ -9667,6 +9725,7 @@
   "16e8c4831b2f5382": "如果会话的最后一轮已结束，但后台任务持续运行达到此时长，该会话会列在“可能卡住”下。监视 pull request 不计入。设为 0 即关闭。",
   "c8c52fccfab3ed12": "不活跃天数",
   "bd1801b4c1402c9f": "自动搞定默认值不一致",
+  "b6f4d6bdc8b20709": "Maximum running turns",
   "a39859173ceced06": "将正在执行和监控的会话收起到“运行中”分组。需要你处理时，它们会回到列表顶部。开启后，活跃会话按时间排序，且无法移动。",
   "3a260203f2c67208": "报告会发送给 T3 团队。你要求的报告会先以卡片形式展示给你，并附上最近几轮的概要。在卡片中打开“包含对话”即可加入报告所涉及轮次的消息正文。",
   "dd96626316161779": ["下载 ", ["model"], "？"],
@@ -9900,6 +9959,11 @@
   "c574c9ec59fa6145": "用量限制",
   "0fd8b9a4441ca901": "自动继续",
   "4fa5f8de74277060": "会话行为",
+  "f2cb766e2d55b749": "host capacity",
+  "bb888bd0d817240b": "pace new turns",
+  "e3ba282534580e98": "host load",
+  "704cbb9bff536463": "limit running turns",
+  "e0c314f08b01696d": "maximum running turns",
   "4089d455429d86eb": "后续消息",
   "b20b211e83d282ce": "加入队列",
   "70e10e8240b25752": "引导当前执行",
@@ -10954,15 +11018,18 @@
   "4fb2612d7b539d95": "无法恢复队列",
   "509a461bc24d0107": "附件",
   "a4a5a4c55a65e00d": ["排队消息 ", ["number"], " 的操作"],
+  "fcc33dabec2335ed": "Start now",
   "30acc752519ca54c": "立即发送",
   "d6b87a22ba495d54": "编辑",
   "7e1dfa006cfc266b": "移除",
   "88fd7892a67d9bac": "在输入框中打开此消息进行编辑",
   "79dc8f0e03d92a29": "编辑中",
+  "f7462280eb0958cf": ["Start now, queued message ", ["number"]],
   "b5e9dcc6e500bf20": ["立即发送，排队消息 ", ["number"]],
   "9ebb6f7648b9bd30": "排队中",
   "2ef0a0cae25e2ffd": "队列已暂停",
   "62180f6d3648fd2f": "此队列中没有等待的消息。",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "立即发送",
   "93588122692ad0be": "正在打开会话…",
   "9950fe1527269349": "未添加环境",
@@ -11180,6 +11247,7 @@
   "eaea9892f463184a": "待批准",
   "6e1d559a3856612e": "待输入",
   "9c1bd163f5d267d7": "待响应",
+  "30f41c93c9685968": "Queued",
   "52526cf71920963d": "可能卡住",
   "f2c2d92538d121a6": "失败",
   "9a8534c8e2ca9b28": "受限",
@@ -11341,6 +11409,7 @@
   "fb0dd04bced1d557": "收起",
   "44ac2acedecb3119": "显示完整脚本",
   "24eea689f67a94a3": "工作流已开始",
+  "e5a415ec6e6134ad": "Queued",
   "9ee59ea32d0005e8": "工作中",
   "f138564b2bda6c10": "等待中",
   "63cba75f47f3e20a": "闲置",
@@ -12040,6 +12109,17 @@
   "e476c7992bc7bd3e": "回收数据库空间",
   "60edca873aeab5aa": "这些数据库仍占用历史清理后腾出的空间。在各机器上运行此命令即可回收。命令会重启后台服务。如果此环境由桌面应用托管，请先退出桌面应用。",
   "4bc26e3e2f357d11": [["size"], " GiB"],
+  "bd590b2ae12decb2": "Maximum running turns",
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
   "288deff2475e5b17": ["issue 跟踪器 · ", ["environment"]],
   "a7c420e54506ca34": "issue 跟踪器",
   "4a2528bddfc4b083": "请求失败。",

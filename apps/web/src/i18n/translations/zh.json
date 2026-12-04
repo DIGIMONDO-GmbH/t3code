@@ -174,6 +174,49 @@
   "883d489d2c10e9c0": ["已接受，移至 ", ["machine"]],
   "9438f05ee269d191": "已拒绝",
   "d507ee6caf81d7fd": "已关闭",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["以“", ["reason"], "”关闭了此 issue"],
   "37e7b53aa3d58048": "关闭了此 issue",
   "1dde5015333c008e": "重新打开了此 issue",
@@ -7265,6 +7308,7 @@
   "81637e5d81ca080e": "正在连接",
   "290697130e4e1406": "正在重新连接",
   "63017a5a1c6eb4e8": "离线",
+  "5fd3e9d8430ef53c": "Queued",
   "6268469827bc3657": "计划已就绪",
   "1afc6188772d29dd": "无法将会话设为稍后处理",
   "feb74aaaa671c005": "所选时间已过，请选择其他时间。",
@@ -9695,6 +9739,7 @@
   ],
   "5d10a3131a8d5949": "自动化",
   "5582011065039481": "智能体",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "立即发送",
   "0a390286be34ef82": "正在保存",
   "aa48b4d278b7fae5": "正在输入框中编辑",
@@ -18060,7 +18105,12 @@
   "921adb918d97c345": ["将重置：", ["settings"], "。"],
   "ca14743711c0ef6a": "无法恢复主题设置",
   "f582e6adf2947066": "会话被标记为可能卡住前的小时数",
-  "6fe6f36c8f891637": "标为已搞定前的闲置天数",
+  "aa0b0f6686698c7f": "Host capacity",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
+  "e70e488b400ecb48": "Limit running turns",
+  "bd590b2ae12decb2": "Maximum running turns",
   "6274c9c302ffafc6": "侧边栏",
   "d3fcfd3978110b84": "重置项目分组为默认值",
   "dc07aa37cbf0c321": "项目分组",
@@ -18165,6 +18215,7 @@
   "b15891e39aabdcdc": "侧边栏中闲置达到此时长的会话会自动标为已搞定。",
   "f04a742044ab187f": "重置自动搞定为默认值",
   "35529621835469c0": "会话有新活动时会自动恢复为活跃会话。",
+  "6fe6f36c8f891637": "标为已搞定前的闲置天数",
   "a615ef88ebb1a9d0": "有关联 pull request 的会话不会因为闲置而被标为已搞定。合并或关闭 pull request 仍会触发此操作。",
   "2817cd8f9d90912d": "文本生成",
   "2853fd05d87932f7": "用于生成会话标题和其他文本。版本控制有单独的设置。“智能体提供方”中添加的文本生成器也会显示在这里。",
@@ -19965,6 +20016,9 @@
   "97159b8f9c3349a4": "用量 配额 速率限制 重置 恢复 继续",
   "e31c9644c2ed7106": "多久后将会话标记为可能卡住",
   "056fc5657820d5a4": "卡住 停滞 后台 任务 小时 监视 开发服务器 侧边栏 分组 stale stuck background",
+  "48d2a7f5ef1c224e": "host capacity memory cpu busy throttle admission queue",
+  "6929d0e8bd340366": "host capacity concurrent parallel agents maximum cap queue waiting",
+  "35790b6951dd1e35": "host capacity concurrent parallel agents cap number",
   "cac7d70a0cd22347": "隐藏 收起 运行中 监控中 会话 收件箱 侧边栏 分组",
   "743dda5e37bdd614": "测试版 文件夹 项目 树 经典 侧边栏",
   "43eeee8c6cc810b8": "测试版 简洁侧边栏 文件夹 行 多行 分支 PR 详情",
@@ -20205,6 +20259,9 @@
   "975137f883225ea8": "只能将文件夹添加为项目",
   "b1334089f58d4000": "将文件拖入会话即可添加附件。",
   "ba96aa0a018ba351": "拖入文件夹以添加项目",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "b429d5d1680cba1b": "Start one now from its thread.",
+  "63bd3f1fc9341e05": [["reason"], ". Start one now from its thread."],
   "48fd5559566d388a": "关闭通知",
   "8331636ba4228be0": [["agent"], "（共享）"],
   "c153f5c952ec25fd": [["count"], " 台机器需要处理"],
@@ -20264,6 +20321,7 @@
   "9d97a7f9e1151ede": "目标",
   "a64bf8a49e0b84ca": "工作中",
   "52526cf71920963d": "可能卡住",
+  "14782389558c1286": "Queued",
   "9842880493c5d4b3": "等待中",
   "4e36ecfa529e06a6": "待批准",
   "853f8ef3cf7eddc8": "待输入",

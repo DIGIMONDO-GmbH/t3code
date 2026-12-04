@@ -223,6 +223,49 @@
   "883d489d2c10e9c0": ["Zaakceptowano dla ", ["machine"]],
   "9438f05ee269d191": "Odrzucono",
   "d507ee6caf81d7fd": "Zamknięto",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["zamknął to jako ", ["reason"]],
   "37e7b53aa3d58048": "zamknął to",
   "1dde5015333c008e": "ponownie otworzył to",
@@ -8674,6 +8717,7 @@
   "81637e5d81ca080e": "Łączenie",
   "290697130e4e1406": "Ponowne łączenie",
   "63017a5a1c6eb4e8": "Offline",
+  "5fd3e9d8430ef53c": "Queued",
   "6268469827bc3657": "Plan gotowy",
   "1afc6188772d29dd": "Nie udało się uśpić wątku",
   "feb74aaaa671c005": "Ten czas uśpienia już minął. Wybierz inny czas.",
@@ -11499,6 +11543,7 @@
   ],
   "5d10a3131a8d5949": "Automatyzacja",
   "5582011065039481": "Agent",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "Wyślij teraz",
   "0a390286be34ef82": "Zapisywanie",
   "aa48b4d278b7fae5": "Edytowanie w kompozytorze",
@@ -20791,7 +20836,12 @@
   "921adb918d97c345": ["To zresetuje: ", ["settings"], "."],
   "ca14743711c0ef6a": "Nie udało się przywrócić ustawień motywu",
   "f582e6adf2947066": "Liczba godzin, po której wątek jest oznaczany jako potencjalnie zawieszony",
-  "6fe6f36c8f891637": "Dni bezczynności przed automatycznym dokończeniem",
+  "aa0b0f6686698c7f": "Host capacity",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
+  "e70e488b400ecb48": "Limit running turns",
+  "bd590b2ae12decb2": "Maximum running turns",
   "6274c9c302ffafc6": "Pasek boczny",
   "d3fcfd3978110b84": "Zresetuj grupowanie projektów do domyślnego",
   "dc07aa37cbf0c321": "Grupowanie projektów",
@@ -20896,6 +20946,7 @@
   "b15891e39aabdcdc": "Wątki na pasku bocznym bez aktywności przez ten czas są dokańczane automatycznie.",
   "f04a742044ab187f": "Zresetuj automatyczne dokańczanie do domyślnego",
   "35529621835469c0": "Każda nowa aktywność automatycznie przywraca wątek.",
+  "6fe6f36c8f891637": "Dni bezczynności przed automatycznym dokończeniem",
   "a615ef88ebb1a9d0": "Bezczynność nie dokańcza wątków z pull requestem. Scalanie i zamykanie nadal to robią.",
   "2817cd8f9d90912d": "Generowanie tekstu",
   "2853fd05d87932f7": "Do tytułów wątków i innego generowanego tekstu. Kontrola wersji ma własne ustawienie. Generatory tekstu z sekcji Dostawcy też się tu pojawiają.",
@@ -22822,6 +22873,9 @@
   "97159b8f9c3349a4": "użycie limit limit zapytań reset odzyskaj kontynuuj",
   "e31c9644c2ed7106": "Oznaczaj wątki jako potencjalnie zawieszone po",
   "056fc5657820d5a4": "nieaktualne zawieszone utknięte praca w tle godziny monitor serwer deweloperski pasek boczny grupa stale stuck",
+  "48d2a7f5ef1c224e": "host capacity memory cpu busy throttle admission queue",
+  "6929d0e8bd340366": "host capacity concurrent parallel agents maximum cap queue waiting",
+  "35790b6951dd1e35": "host capacity concurrent parallel agents cap number",
   "cac7d70a0cd22347": "ukryj zwiń uruchomione monitorowane wątki skrzynka panel boczny półka",
   "743dda5e37bdd614": "beta foldery drzewo projektu klasyczny panel boczny",
   "43eeee8c6cc810b8": "beta nudny panel boczny foldery wiersze wielolinijkowe gałąź pull request szczegóły",
@@ -23106,6 +23160,9 @@
   "975137f883225ea8": "Tylko foldery można dodawać jako projekty",
   "b1334089f58d4000": "Upuść pliki na wątek, aby je załączyć.",
   "ba96aa0a018ba351": "Upuść foldery, aby dodać projekty",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "b429d5d1680cba1b": "Start one now from its thread.",
+  "63bd3f1fc9341e05": [["reason"], ". Start one now from its thread."],
   "48fd5559566d388a": "Odrzuć powiadomienie",
   "8331636ba4228be0": [["agent"], " (współdzielony)"],
   "c153f5c952ec25fd": [
@@ -23223,6 +23280,7 @@
   "9d97a7f9e1151ede": "Cel",
   "a64bf8a49e0b84ca": "Pracuje",
   "52526cf71920963d": "Potencjalnie zawieszone",
+  "14782389558c1286": "Queued",
   "9842880493c5d4b3": "Czeka",
   "4e36ecfa529e06a6": "Zatwierdzenie",
   "853f8ef3cf7eddc8": "Wejście",

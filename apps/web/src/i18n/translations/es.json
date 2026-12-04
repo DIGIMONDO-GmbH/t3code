@@ -206,6 +206,49 @@
   "883d489d2c10e9c0": ["Aceptado para ", ["machine"]],
   "9438f05ee269d191": "Rechazado",
   "d507ee6caf81d7fd": "Cerrado",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": ["cerró esta issue como ", ["reason"]],
   "37e7b53aa3d58048": "cerró esta issue",
   "1dde5015333c008e": "reabrió esta issue",
@@ -7926,6 +7969,7 @@
   "81637e5d81ca080e": "Conectando",
   "290697130e4e1406": "Reconectando",
   "63017a5a1c6eb4e8": "Sin conexión",
+  "5fd3e9d8430ef53c": "Queued",
   "6268469827bc3657": "Plan listo",
   "1afc6188772d29dd": "No se pudo posponer el hilo",
   "feb74aaaa671c005": "Esa hora para posponer ya pasó. Elige otra.",
@@ -10526,6 +10570,7 @@
   ],
   "5d10a3131a8d5949": "Automatización",
   "5582011065039481": "Agente",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "Enviar ahora",
   "0a390286be34ef82": "Guardando",
   "aa48b4d278b7fae5": "Editando en el cuadro de mensaje",
@@ -19366,7 +19411,12 @@
   "921adb918d97c345": ["Se restablecerá: ", ["settings"], "."],
   "ca14743711c0ef6a": "No se pudieron restaurar los ajustes del tema",
   "f582e6adf2947066": "Horas antes de marcar un hilo como posiblemente atascado",
-  "6fe6f36c8f891637": "Días de inactividad antes de resolver automáticamente",
+  "aa0b0f6686698c7f": "Host capacity",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
+  "e70e488b400ecb48": "Limit running turns",
+  "bd590b2ae12decb2": "Maximum running turns",
   "6274c9c302ffafc6": "Barra lateral",
   "d3fcfd3978110b84": "Restablecer la agrupación de proyectos al valor predeterminado",
   "dc07aa37cbf0c321": "Agrupación de proyectos",
@@ -19471,6 +19521,7 @@
   "b15891e39aabdcdc": "Los hilos de la barra lateral sin actividad durante este tiempo se resuelven automáticamente.",
   "f04a742044ab187f": "Restablecer la resolución automática al valor predeterminado",
   "35529621835469c0": "Cualquier actividad nueva quita automáticamente un hilo de resueltos.",
+  "6fe6f36c8f891637": "Días de inactividad antes de resolver automáticamente",
   "a615ef88ebb1a9d0": "La inactividad no resuelve los hilos con pull request. Fusionar y cerrar sí.",
   "2817cd8f9d90912d": "Generación de texto",
   "2853fd05d87932f7": "Para los títulos de hilos y otros textos generados. El control de versiones tiene su propio ajuste. Los generadores de texto de Proveedores también aparecen aquí.",
@@ -21328,6 +21379,9 @@
   "97159b8f9c3349a4": "uso cuota límite de uso restablecer recuperar continuar",
   "e31c9644c2ed7106": "Marcar hilos como posiblemente atascados tras",
   "056fc5657820d5a4": "inactivo atascado trabajo en segundo plano horas monitor servidor de desarrollo barra lateral grupo stale stuck",
+  "48d2a7f5ef1c224e": "host capacity memory cpu busy throttle admission queue",
+  "6929d0e8bd340366": "host capacity concurrent parallel agents maximum cap queue waiting",
+  "35790b6951dd1e35": "host capacity concurrent parallel agents cap number",
   "cac7d70a0cd22347": "ocultar agrupar en ejecución seguimiento hilos bandeja de entrada barra lateral estante en curso",
   "743dda5e37bdd614": "beta carpetas proyecto árbol barra lateral clásica",
   "43eeee8c6cc810b8": "beta barra lateral simple boring sidebar filas de carpetas multilínea rama pull request detalles",
@@ -21600,6 +21654,9 @@
   "975137f883225ea8": "Solo se pueden añadir carpetas como proyectos",
   "b1334089f58d4000": "Suelta archivos en un hilo para adjuntarlos.",
   "ba96aa0a018ba351": "Suelta carpetas para añadir proyectos",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "b429d5d1680cba1b": "Start one now from its thread.",
+  "63bd3f1fc9341e05": [["reason"], ". Start one now from its thread."],
   "48fd5559566d388a": "Descartar aviso",
   "8331636ba4228be0": [["agent"], " (compartido)"],
   "c153f5c952ec25fd": [["count"], " máquinas necesitan atención"],
@@ -21673,6 +21730,7 @@
   "9d97a7f9e1151ede": "Objetivo",
   "a64bf8a49e0b84ca": "Trabajando",
   "52526cf71920963d": "Posiblemente atascado",
+  "14782389558c1286": "Queued",
   "9842880493c5d4b3": "Esperando",
   "4e36ecfa529e06a6": "Aprobación",
   "853f8ef3cf7eddc8": "Respuesta",

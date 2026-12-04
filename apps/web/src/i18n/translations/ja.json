@@ -208,6 +208,49 @@
   "883d489d2c10e9c0": [["machine"], " への移動を承認"],
   "9438f05ee269d191": "拒否しました",
   "d507ee6caf81d7fd": "終了",
+  "ab1b76fec5caef69": ["Waiting for a free slot (", ["running"], "/", ["max"], " running)"],
+  "9cee7c0cadf0390f": "Waiting for a free slot",
+  "defb0388a3fc96e7": "Waiting for the host: memory is critically low",
+  "d9dd4fa852bcc548": "Starting turns one at a time while the host is busy",
+  "2856bd8cfd46cdec": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ]
+  ],
+  "8d6b47ec9ca990aa": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    " running"
+  ],
+  "66fdea0446b7d3d0": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn waiting"],
+        "other": [["count"], " turns waiting"]
+      }
+    ],
+    " · ",
+    ["running"],
+    "/",
+    ["max"],
+    " running"
+  ],
+  "2babc78ba287574b": [["running"], " running · ", ["waiting"], " waiting"],
   "cd1f04ec5213bc69": [["reason"], " としてクローズしました"],
   "37e7b53aa3d58048": "クローズしました",
   "1dde5015333c008e": "再オープンしました",
@@ -7558,6 +7601,7 @@
   "81637e5d81ca080e": "接続中",
   "290697130e4e1406": "再接続中",
   "63017a5a1c6eb4e8": "オフライン",
+  "5fd3e9d8430ef53c": "Queued",
   "6268469827bc3657": "プランの準備完了",
   "1afc6188772d29dd": "スレッドをスヌーズできませんでした",
   "feb74aaaa671c005": "そのスヌーズ時刻は過ぎています。別の時刻を選択してください。",
@@ -10035,6 +10079,7 @@
   ],
   "5d10a3131a8d5949": "自動化",
   "5582011065039481": "エージェント",
+  "3cbe2c0085e80233": "Start now",
   "d506b798402041ab": "今すぐ送信",
   "0a390286be34ef82": "保存中",
   "aa48b4d278b7fae5": "入力欄で編集中",
@@ -18487,7 +18532,12 @@
   "921adb918d97c345": ["リセットされる項目: ", ["settings"], "。"],
   "ca14743711c0ef6a": "テーマの設定を元に戻せませんでした",
   "f582e6adf2947066": "スレッドを停滞の可能性ありと判定するまでの時間",
-  "6fe6f36c8f891637": "自動的に対応済みにするまでの非アクティブ日数",
+  "aa0b0f6686698c7f": "Host capacity",
+  "e4e28c517cf1d4c2": "Holds new turns while memory is critically low and starts them one at a time while the host is busy.",
+  "ad461deedf57cba7": "Pace new turns by host load",
+  "fd2e587af3e6074f": "Further turns wait until a running one finishes. Running turns are never paused.",
+  "e70e488b400ecb48": "Limit running turns",
+  "bd590b2ae12decb2": "Maximum running turns",
   "6274c9c302ffafc6": "サイドバー",
   "d3fcfd3978110b84": "プロジェクトのグループ化をデフォルトにリセット",
   "dc07aa37cbf0c321": "プロジェクトのグループ化",
@@ -18592,6 +18642,7 @@
   "b15891e39aabdcdc": "この期間アクティビティがないサイドバーのスレッドは、自動的に対応済みになります。",
   "f04a742044ab187f": "「自動で対応済みにする」をデフォルトにリセット",
   "35529621835469c0": "新しいアクティビティがあると、スレッドの対応済みは自動的に解除されます。",
+  "6fe6f36c8f891637": "自動的に対応済みにするまでの非アクティブ日数",
   "a615ef88ebb1a9d0": "プルリクエストのあるスレッドは、非アクティブでも対応済みになりません。マージやクローズでは引き続き対応済みになります。",
   "2817cd8f9d90912d": "テキスト生成",
   "2853fd05d87932f7": "スレッドのタイトルなどの生成テキストに使用します。ソース管理には専用の設定があります。プロバイダーのテキスト生成もここに表示されます。",
@@ -20446,6 +20497,9 @@
   "97159b8f9c3349a4": "使用量 クォータ レート制限 リセット 復旧 続行 usage limit",
   "e31c9644c2ed7106": "スレッドを停滞の可能性ありと判定するまでの時間",
   "056fc5657820d5a4": "停滞 スタック 固まる バックグラウンド 作業 時間 監視 開発サーバー サイドバー グループ stale stuck background",
+  "48d2a7f5ef1c224e": "host capacity memory cpu busy throttle admission queue",
+  "6929d0e8bd340366": "host capacity concurrent parallel agents maximum cap queue waiting",
+  "35790b6951dd1e35": "host capacity concurrent parallel agents cap number",
   "cac7d70a0cd22347": "非表示 折りたたみ 実行中 監視中 スレッド 受信トレイ サイドバー 棚 作業中 working",
   "743dda5e37bdd614": "ベータ フォルダー プロジェクト ツリー クラシック サイドバー beta folders",
   "43eeee8c6cc810b8": "ベータ シンプルなサイドバー フォルダー 行 複数行 ブランチ プルリクエスト 詳細 beta boring sidebar",
@@ -20710,6 +20764,9 @@
   "975137f883225ea8": "プロジェクトとして追加できるのはフォルダーのみです",
   "b1334089f58d4000": "スレッドにファイルをドロップすると添付できます。",
   "ba96aa0a018ba351": "フォルダーをドロップしてプロジェクトを追加",
+  "37858d5238ee6966": [["environment"], ": ", ["status"]],
+  "b429d5d1680cba1b": "Start one now from its thread.",
+  "63bd3f1fc9341e05": [["reason"], ". Start one now from its thread."],
   "48fd5559566d388a": "通知を閉じる",
   "8331636ba4228be0": [["agent"], "（共有）"],
   "c153f5c952ec25fd": [["count"], " 台のマシンに対応が必要です"],
@@ -20773,6 +20830,7 @@
   "9d97a7f9e1151ede": "ゴール",
   "a64bf8a49e0b84ca": "作業中",
   "52526cf71920963d": "停滞の可能性",
+  "14782389558c1286": "Queued",
   "9842880493c5d4b3": "待機中",
   "4e36ecfa529e06a6": "承認待ち",
   "853f8ef3cf7eddc8": "入力待ち",
