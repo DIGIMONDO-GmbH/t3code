@@ -2770,6 +2770,7 @@
   "65dacd78e64ee408": "이 브라우저는 이 기기의 스트림을 디코딩할 수 없습니다(WebCodecs 사용 불가).",
   "d3136d981487784d": "DNS 또는 방화벽이 T3 Connect를 차단하고 있을 수 있습니다. 다른 Wi-Fi나 모바일 데이터 같은 다른 네트워크를 사용해 보세요.",
   "6fe2a1d2cdd2b639": "과부하 상태이거나, 절전 중이거나, 네트워크에 연결되어 있지 않을 수 있습니다.",
+  "e8736f47c47b6037": [["tokens"], " · over the ", ["limit"], " character limit"],
   "94bf1f38fc8b649e": [["host"], "이(가) 60초 안에 메시지를 확인하지 않았습니다."],
   "43f8b64a91308514": "Git URL",
   "6e7f53f8debf9323": "URL",
@@ -5677,6 +5678,13 @@
   "41368b7c175d0079": "첨부 파일 열기 또는 공유",
   "ccf2eaa2a0d8c2af": "첨부 파일을 사용할 수 없습니다. 다시 연결한 뒤 시도하세요.",
   "d0014927278c92ef": "소스",
+  "b94dfc607f1455dd": "Status",
+  "36adfe55cc6ea6de": "Labels",
+  "43fd78982dfdb01f": "설명",
+  "e5fd2015280c3ece": ["Sub-issues (", ["count"], ")"],
+  "f3a47f83516118ad": "Blocked by",
+  "f7551c16659295e4": ["Comments (", ["count"], ")"],
+  "d22b4d6374a64e2a": "Open in Linear",
   "88e62b27bfc8fb32": "초안",
   "0fd616f271df36e3": "열림",
   "d373676784a91203": "닫힘",
@@ -5695,7 +5703,6 @@
   "c14ef1651db95d7f": "스레드 열기",
   "9387a8d2fa579d7d": "머신",
   "4430660a0919afca": "스킬",
-  "43fd78982dfdb01f": "설명",
   "0b63f56d3b1ca80b": "이 스킬에 대한 설명이 없습니다.",
   "d42a2b9261acefcf": "지침 보기",
   "1fe759fef6c8ae18": [
@@ -5724,6 +5731,7 @@
     " 열기"
   ],
   "a6376c1c3cd384eb": "첨부 파일 열기",
+  "73186cd41aeecc56": "Snapshot taken when attached; later edits in Linear are not included.",
   "0cd0953bc96d96f1": [
     {
       "i": 1,
@@ -6234,6 +6242,8 @@
     "개까지 넣을 수 있습니다."
   ],
   "4cbc877d12a5a1c1": "보내지 않은 메시지를 복원할 수 없습니다.",
+  "c28130820438d2c2": ["Could not link ", ["issue"]],
+  "52c1c5355d3ba11a": "The thread was created without the issue link.",
   "ef1c884368ed50a4": "메시지를 보낼 수 없습니다.",
   "c47a7c5b9dbf582f": "첨부 파일을 업로드할 수 없습니다.",
   "a4ef3b14c4cb1d21": [
@@ -7285,6 +7295,33 @@
   "bc34dd4771eb7472": "담당자를 변경할 수 없습니다",
   "d37430d49c7b81e2": "담당자",
   "6c153c606975ca7d": "담당자를 변경하려면 이 트래커에 대한 분류 권한이 필요합니다.",
+  "ab0f1b1644c493e7": "Choose a team",
+  "bbe587776ce9ef4f": "Couldn't load teams",
+  "1dfd2abe73f2a1d7": "Nothing to browse",
+  "9484ab51e7a44cff": "Connect Linear in a computer's Settings → Source control & issues to browse its teams.",
+  "efe4a8b5a11b8e49": ["Team ", ["team"]],
+  "ee07a37a7d4fa36f": "다음 페이지를 불러오지 못했습니다.",
+  "10970e64555d9978": "이슈 상태",
+  "33a26666f21be0a0": "Couldn't load this project",
+  "dd8492c4a22336aa": "Couldn't load projects",
+  "77c0f975e83753fb": "Issues",
+  "726443d37e78fba3": "No milestone",
+  "0a7853422483cfd7": "No open issues here.",
+  "2f2a49dad4e6ff41": "No closed issues here.",
+  "5f425b715033110f": "No issues here.",
+  "6fe4f3dc8564a2e4": "이슈 더 불러오는 중",
+  "d39f4427827563b3": "더 불러오기",
+  "ceb3277ddbff1866": "이슈 더 불러오기",
+  "be186309bc160b94": "No projects",
+  "763eb654162c0189": [["team"], " has no projects yet."],
+  "375dc5ddfc390786": [
+    "Completed (",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ")"
+  ],
   "dd633616606eb095": "레이블 검색",
   "fc859072a76ba3d6": "사용자 검색",
   "07c70cd83e3aa30c": "레이블을 불러올 수 없습니다",
@@ -7329,8 +7366,104 @@
       }
     ]
   ],
+  "498fca04e4226b3e": "blocked",
+  "3083abcb9734021f": [
+    [
+      "count",
+      "plural",
+      {
+        "other": [["count"], " sub-issues"]
+      }
+    ]
+  ],
+  "ba1d31504eedd826": "Blocked",
+  "43aa34b36c281a80": "Failed to start the pipeline.",
+  "9bc132050258f90d": ["Could not link ", ["issue"], " to the run"],
+  "6d96e652810e6b8d": "The server refused it.",
+  "39dc57efd22eff02": "파이프라인 시작됨",
+  "0276d7d2ca4ab15c": "곧 스레드 목록에 실행이 표시됩니다.",
+  "5e4052fffe414852": "Run pipeline from issue",
+  "392af72a04702461": "Start pipeline",
+  "36b31b4a4e48790d": "Loading pipelines",
+  "fc6faa24230b4e6a": [["name"], "  ·  Last used"],
+  "ab14ed41160b79f9": "Input",
+  "cf87f4704be9a047": "Preview",
+  "27533bf57faceaa3": "Edit",
+  "69e3454fb533302a": "Pipeline input",
+  "807c762a53c7ce9f": [["size"], " · the first step receives this as text"],
+  "4a60f0faf05b4ef1": "머신",
+  "e7fa4b36cd271dda": "Auto balance",
+  "3142a6397a47397d": "Choose a machine",
+  "36a3e7febd54104c": "Checking machines…",
+  "08c653b6fa9487f0": "Auto balance unavailable. Choose a machine",
+  "ad7df5e49f7a88e1": ["Auto balance · ", ["machine"]],
+  "d4b2f7ee5a355f8b": "작업 영역",
+  "7d0e6942a0aebea3": ["New worktree · ", ["branch"], " from ", ["base"]],
+  "9cc8d01e52d52e70": ["New worktree · ", ["branch"]],
+  "a6f2541ae8f1eda6": ["New worktree from ", ["base"]],
+  "688481c7d3782a33": "새 워크트리",
+  "beb2286a4d9c291d": "Local checkout",
+  "8e76e219de4977a4": "Loading the issue…",
+  "bc55fe6538bbc937": "Pipeline",
+  "199145c6a44dbf64": "파이프라인 불러오는 중…",
+  "b302c6f4d9ec586a": "Couldn't load pipelines.",
+  "5148003a8a8a9842": [
+    "No pipelines on ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ". Choose another machine."
+  ],
+  "d79f92e41ff9eb2a": "No pipelines yet. Create one in T3 Code on your computer.",
+  "a0f6befb29cb6e48": [
+    "\"",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "\" isn't on ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    ", so",
+    " ",
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " is selected."
+  ],
+  "8d1d5f5c9d1b3766": [
+    "\"",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "\" isn't on this machine, so",
+    " ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " is selected."
+  ],
+  "96817932cb3782f8": "Reset edits",
+  "80d58a3fd4e4212a": "Project",
+  "dbd3870631a3dbdf": [
+    "No connected machine can run pipelines for ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "."
+  ],
+  "f6dc5c5e3959fad6": "Steps use their own models. The run takes text only.",
+  "cd80308a83d75e44": ["Browse ", ["containers"]],
+  "ed5840e3875bf147": ["Branch ", ["branch"], ". Copy"],
+  "79e1e315bf9af111": ["Priority ", ["priority"]],
   "49e9fd60a80f16b4": ["이슈 상태, ", ["state"]],
-  "10970e64555d9978": "이슈 상태",
   "dba9c00ab2c89e1a": "알 수 없는 작성자",
   "da726a0e478a93bd": "편집",
   "c250e7baa84197cf": "레이블 추가",
@@ -7396,7 +7529,6 @@
   "c16b049429b1d52c": "나를 멘션함",
   "29d8b88c443dab1f": "최근 업데이트순",
   "b09ad1ea73a1d76c": "최신순",
-  "ee07a37a7d4fa36f": "다음 페이지를 불러오지 못했습니다.",
   "a02c7f95c854e2ce": "이 트래커를 읽을 수 없습니다.",
   "72676bb6ee0259c2": "상태",
   "b41dac24853bef0c": "참여",
@@ -7406,16 +7538,16 @@
   "17aa68259c0c3649": ["담당자: ", ["name"], "…"],
   "bc35c6ff2b81f3f4": "정렬 순서",
   "34d3e322be10a349": "필터 재설정",
+  "30ca3345e705c462": "Issue list",
+  "630907db7ec6bb17": "Show the issue list",
   "5e187b57c02408b8": "나에게 할당된 이슈",
+  "f87367a001c4edad": "Browse projects",
   "4414a8cc89aee2a4": "상태로 필터",
   "f2fd6e03515d9abc": "참여로 필터",
   "7a821793d52b4864": ["레이블 ", ["count"]],
   "4ca6604763ab9ec4": "담당자",
   "259ecde6f0782070": "이슈 정렬",
-  "6fe4f3dc8564a2e4": "이슈 더 불러오는 중",
   "916ef61df1b2381a": "이슈 더 불러오기 재시도",
-  "d39f4427827563b3": "더 불러오기",
-  "ceb3277ddbff1866": "이슈 더 불러오기",
   "dd38bbcbd86d51eb": "이슈를 불러올 수 없습니다",
   "6d1d1257c22978e4": "일치하는 이슈 없음",
   "06f372b474ad4cc7": "환경 오프라인",
@@ -7425,6 +7557,14 @@
   "d499607681259951": "이슈를 불러오려면 다시 연결하세요.",
   "129754340233135d": "이슈를 탐색하려면 환경의 T3 Code 서버를 업데이트하세요.",
   "6302509a41c43566": "이슈를 탐색하려면 설정에서 환경을 추가하세요.",
+  "414f7dcf8026a363": "Could not start a chat",
+  "de113f0c4276f10a": "The draft could not be created.",
+  "6a34ae1b537d12ef": "Start in project",
+  "0f242b72049ea633": "Project to start in",
+  "5916244a2ac06f39": "Choose a project to start in",
+  "bda0259837dd8ba6": "Start chat",
+  "5afcb513d3a036bf": "Start chat in",
+  "f4e2feedac0c7fa1": "Run pipeline",
   "fc6d5dcb13f10325": "이 기기는 이 환경에서 소스 제어를 변경할 수 없습니다.",
   "e3637d4c1e914b96": "변경하려면 다시 연결하세요.",
   "c0a2d58ea50122a3": "트래커가 거부했습니다.",
@@ -9337,7 +9477,6 @@
   "714f96591220a12f": "이 단계 전에 일시 중지",
   "9e5bcb5fa1af931c": "인계 후 압축",
   "f810afe8a63a1b8c": "이 서버는 아직 파이프라인을 지원하지 않습니다. 사용하려면 서버를 업데이트하세요.",
-  "199145c6a44dbf64": "파이프라인 불러오는 중…",
   "7d0982e123664637": "아직 파이프라인이 없습니다.",
   "e98b74aba820f414": "저장소별로 그룹화",
   "ce4805a94237702f": "일치하는 저장소가 하나의 프로젝트로 표시됩니다.",
@@ -9502,9 +9641,7 @@
   "77a5ed2fca169850": "실행 대상",
   "cdb305d7c5065a39": "스레드",
   "9d1b5fc49478c312": "첫 실행에서 시작됨",
-  "d4b2f7ee5a355f8b": "작업 영역",
   "a7b5526677a20ae6": "실행 위치",
-  "688481c7d3782a33": "새 워크트리",
   "40c306c1398a9180": "프로젝트 체크아웃",
   "e5cd49b83744005e": "특정 체크아웃",
   "855b8ea5de8616f2": "체크아웃 경로",
@@ -9615,6 +9752,9 @@
   "080216bcb7953282": "미리 보기 브라우저",
   "cc274ca68179cb42": "에이전트 브라우저 액세스",
   "f10b70ce3d236ea6": "에이전트가 앱 내 미리 보기 브라우저를 사용하도록 허용합니다.",
+  "9276c3e26fe9a56f": "Issues",
+  "239c989eb8cd4696": "Issues from git hosts",
+  "5bcdc0a3b14d9cc1": "List issues from GitHub, GitLab, Azure DevOps, Forgejo and Bitbucket in Issues. Off, Issues shows only Linear and opens on its teams; those hosts are not queried for the list. Agents can still read them.",
   "b6bcd5a674924f68": "풀 리퀘스트",
   "e2c145d54ad3df58": "병합 시 에이전트 크레딧 제거",
   "a3fb8ed4e97fd182": "지원하는 호스트에서 병합 및 스쿼시 메시지에 포함된 에이전트 크레딧을 제거하고 사람 공동 작성자는 유지합니다. 자동 병합에도 적용됩니다. 병합 큐, 스택 병합, 기존 커밋은 제외됩니다.",
@@ -10047,6 +10187,8 @@
   "4dea9f4f2a3499b3": "풀 리퀘스트",
   "71f9ecae9e2b676f": "공동 작성자",
   "0be5e0749250664d": "에이전트 크레딧",
+  "954b58f04afe3ce4": "issues from git hosts",
+  "c76098311d2cfd72": "linear only",
   "2afe441fe47f1267": "기본 브랜치",
   "3a572375d74f0cb9": "자동으로 풀",
   "b97458947ebf9019": "호스트 폴더에 복제",
@@ -10238,7 +10380,6 @@
   "95aa1ee493ef0d9d": "연결된 머신에 확인 중…",
   "eb1ec0903b8ed338": "이 머신에 연결된 머신이 없습니다.",
   "e2037b82572fb3c6": "대화와 코드가 커밋하지 않은 변경 사항까지 함께 이동합니다. 이 사본은 읽기 전용이 됩니다.",
-  "4a60f0faf05b4ef1": "머신",
   "172369da3b8a662e": "아직 연결되지 않음",
   "4fe8a3bf8d87dc66": [
     "이 기기는 ",
@@ -10479,8 +10620,6 @@
   "6977f360fad09092": "이미지가 서버에 업로드되지 않았습니다.",
   "25d28e3c8809987a": "파이프라인을 시작할 수 없음",
   "ed0c251300043946": "파이프라인 실행을 시작할 수 없습니다.",
-  "39dc57efd22eff02": "파이프라인 시작됨",
-  "0276d7d2ca4ab15c": "곧 스레드 목록에 실행이 표시됩니다.",
   "355c1fda8a1cc178": "작업을 대기열에 넣을 수 없습니다",
   "5ed58f4bd714f5b2": "작업을 보낼 편지함에 저장할 수 없습니다.",
   "7787148f1b8bc2dd": "프로젝트 복제가 끝날 때까지 기다리세요.",
@@ -11431,6 +11570,13 @@
   "b457763e63509c34": [["title"], "을(를) 미룰 시점 선택"],
   "898d04352debc06e": "스레드를 엽니다",
   "fe3f31c14de7c45b": [["attempt"], "번째 시도"],
+  "ea326110da7f6753": [
+    "Draft · from ",
+    {
+      "i": 1,
+      "v": "v"
+    }
+  ],
   "a94f4f487f873c7c": "초안",
   "79e1c2414afe8ab5": "다시 연결 시 전송",
   "b0ee53f27b5d15c8": [["branch"], "에서 새 스레드"],
